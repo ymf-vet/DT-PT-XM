@@ -1,0 +1,35 @@
+{
+    "name": "喻式法 · 吃 药 训",
+    "short_name": "喻式法",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#2E7D6B",
+    "theme_color": "#2E7D6B",
+    "description": "喻式法：猫犬养宠本地程序（吃 / 药 / 训）",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

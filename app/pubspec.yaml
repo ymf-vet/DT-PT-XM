@@ -1,0 +1,44 @@
+name: yushi
+description: DT-PT-XM 喻式法 · 猫犬养宠本地程序（吃 / 药 / 训）
+publish_to: none
+version: 1.0.0+8
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  sqflite: ^2.3.0
+  sqflite_common_ffi: 2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.0
+  http: ^1.2.0
+  url_launcher: ^6.3.2
+  web: ^1.1.0
+  crypto: ^3.0.3
+  cryptography: ^2.7.0
+
+dependency_overrides:
+  sqlite3: 2.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  test: ^1.25.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: NotoSansSC
+      fonts:
+        - asset: assets/fonts/NotoSansSC-Regular.ttf
+  assets:
+    - assets/params/dt.json
+    - assets/params/pt.json
+    - assets/params/xm.json
+    - assets/kb/kb.json
+    - assets/exam/questions.json
+    - assets/exam/syllabus.json

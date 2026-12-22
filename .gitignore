@@ -1,0 +1,45 @@
+# 本地工具链（Flutter SDK / Android SDK / JDK，体积大，不入库）
+_toolchain/
+
+# 构建产物与依赖缓存
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/coverage/
+app/android/.gradle/
+app/android/.kotlin/
+app/android/build/
+app/android/app/debug/
+app/android/app/profile/
+app/android/app/release/
+app/android/local.properties
+app/ios/Pods/
+app/ios/.symlinks/
+app/ios/Flutter/ephemeral/
+app/.idea/
+*.iml
+.vscode/
+
+# 本地产物：APK、截图、打包结果、内网部署测试包与日志
+dist/*.apk
+dist/screens/
+dist/manifest.json
+dist/params-pack.json
+dist/_m.js
+dist/deploy/test/
+dist/deploy/keys/
+dist/deploy/srv/
+dist/deploy/test_run.log
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.log
+
+# 官方考试大纲 PDF：仅本地构建解析用，不随仓库分发
+docs/exam/*.pdf

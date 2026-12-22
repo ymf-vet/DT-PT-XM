@@ -1,0 +1,1061 @@
+{
+  "version": "dt-0.4.0",
+  "source": "12-饲疗 D.1.2 / D.1.3 / D.5.5 / E.9 / F.4 / F.5.5 / F.6 / F.7.1 / F.7.2 / F.8.4 / F.8.5",
+  "transition": {
+    "dog": {
+      "days_min": 7,
+      "days_max": 10,
+      "v_max_pct_per_day": 10,
+      "ref": "12-饲疗 F.7.1"
+    },
+    "cat": {
+      "days_min": 7,
+      "days_max": 14,
+      "v_max_pct_per_day": 8,
+      "ref": "12-饲疗 F.7.1"
+    },
+    "schedule": [
+      {
+        "day": "1-3",
+        "old_pct": 80,
+        "new_pct": 20
+      },
+      {
+        "day": "4-6",
+        "old_pct": 50,
+        "new_pct": 50
+      },
+      {
+        "day": "7-9",
+        "old_pct": 20,
+        "new_pct": 80
+      },
+      {
+        "day": "10",
+        "old_pct": 0,
+        "new_pct": 100
+      }
+    ],
+    "ref_schedule": "12-饲疗 2853 附近（犬例 T=10 d，10%/日）"
+  },
+  "dog": {
+    "S0": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_classes": {
+      "small": {
+        "label": "小型犬（<10 kg）",
+        "weight_max": 10,
+        "roles": {
+          "jun": [
+            40,
+            50
+          ],
+          "chen": [
+            15,
+            25
+          ],
+          "zuo": [
+            10,
+            15
+          ],
+          "shi": [
+            0,
+            5
+          ]
+        },
+        "protein_pct_dm": [
+          22,
+          30
+        ],
+        "fat_pct_dm": [
+          15,
+          25
+        ],
+        "fiber_pct_dm": [
+          3,
+          8
+        ],
+        "dm_pct_bw": [
+          3.5,
+          5.0
+        ],
+        "meals_per_day": [
+          2,
+          3
+        ],
+        "flavor_matrix": {
+          "sour": 0.05,
+          "bitter": 0.05,
+          "sweet": 0.45,
+          "pungent": 0.08,
+          "salty": 0.12
+        },
+        "flavor_note": "D.1.2.1 小型犬 E 类（冷/热性积聚 → 偏凉平）",
+        "ref": "12-饲疗 D.1.2.1"
+      },
+      "medium": {
+        "label": "中型犬（10–25 kg）",
+        "weight_max": 25,
+        "roles": {
+          "jun": [
+            40,
+            50
+          ],
+          "chen": [
+            15,
+            25
+          ],
+          "zuo": [
+            10,
+            15
+          ],
+          "shi": [
+            0,
+            5
+          ]
+        },
+        "protein_pct_dm": [
+          22,
+          28
+        ],
+        "fat_pct_dm": [
+          10,
+          18
+        ],
+        "fiber_pct_dm": [
+          3,
+          8
+        ],
+        "dm_pct_bw": [
+          2.5,
+          3.5
+        ],
+        "meals_per_day": [
+          2,
+          2
+        ],
+        "flavor_matrix": {
+          "sweet": 0.55,
+          "pungent": 0.15,
+          "salty": 0.15,
+          "sour": 0.08,
+          "bitter": 0.07
+        },
+        "flavor_note": "D.1.2.1 中型犬 E 类（平性甘味为主轴，佐以辛味行气）",
+        "ref": "12-饲疗 D.1.2.1"
+      },
+      "large": {
+        "label": "大型犬（>25 kg）",
+        "weight_max": null,
+        "roles": {
+          "jun": [
+            40,
+            50
+          ],
+          "chen": [
+            15,
+            25
+          ],
+          "zuo": [
+            10,
+            15
+          ],
+          "shi": [
+            0,
+            5
+          ]
+        },
+        "protein_pct_dm": [
+          25,
+          30
+        ],
+        "fat_pct_dm": [
+          10,
+          18
+        ],
+        "fiber_pct_dm": [
+          3,
+          8
+        ],
+        "dm_pct_bw": [
+          2.0,
+          3.0
+        ],
+        "meals_per_day": [
+          2,
+          3
+        ],
+        "gdv": {
+          "single_meal_max_pct": 35,
+          "exercise_gap_min": 60,
+          "immediate_water_max_ml": 200,
+          "aerated_feed_max_pct": 10
+        },
+        "flavor_matrix": {
+          "sour": 0.05,
+          "bitter": 0.05,
+          "sweet": 0.45,
+          "pungent": 0.08,
+          "salty": 0.12
+        },
+        "flavor_note": "D.1.2.1 大型犬（GDV 风险，缓原则）",
+        "ref": "12-饲疗 D.1.2.1"
+      }
+    }
+  },
+  "cat": {
+    "S0": [
+      0.2,
+      -0.1,
+      0.5
+    ],
+    "hard_limits": {
+      "taurine_mg_per_day_min": 200,
+      "taurine_mg_per_day_target": [
+        400,
+        600
+      ],
+      "carbs_pct_dm_max": 10,
+      "wetter_food_pct_min": 50
+    },
+    "roles": {
+      "jun": [
+        45,
+        55
+      ],
+      "chen": [
+        10,
+        30
+      ],
+      "zuo": [
+        0,
+        5
+      ],
+      "shi": [
+        0,
+        5
+      ]
+    },
+    "protein_pct_dm": [
+      30,
+      40
+    ],
+    "fat_pct_dm": [
+      15,
+      25
+    ],
+    "carb_pct_dm_max": 10,
+    "dm_pct_bw": [
+      4,
+      6
+    ],
+    "meals_per_day": [
+      3,
+      5
+    ],
+    "flavor_matrix": {
+      "sour": 0.07,
+      "bitter": 0.05,
+      "sweet": 0.6,
+      "pungent": 0.08,
+      "salty": 0.2
+    },
+    "flavor_note": "12-饲疗 D.1.3.1 家猫 E 类（平性·甘味·咸味核心三角，忌过温过辛）",
+    "ref": "12-饲疗 D.1.3.1"
+  },
+  "bayes_example": {
+    "note": "12-饲疗 F.8.5 算例③：猫舍 CKD 猫饮水量",
+    "mu0": 60,
+    "sig0": 8,
+    "n": 6,
+    "xbar": 72,
+    "sig_obs": 6,
+    "mu_post": 70.97,
+    "sig_post": 2.34
+  },
+  "recheck": {
+    "unit": "day",
+    "source": "E.1.4 有效期（COMP 域默认 30 d）",
+    "ref": "12-饲疗 E.1.4：COMP 默认 30 d；附加失效触发：主证变更、BCS 跨档、预警≥2级",
+    "default_days": 30,
+    "by_level": {
+      "RED": 0,
+      "YELLOW": 30,
+      "GREEN": 30,
+      "GRAY": 0
+    },
+    "rule": "COMP 域饲疗单默认有效期 30 日；红/灰卡不设复查提醒"
+  },
+  "revision": "dt-0.4.0: 补全伴侣动物饲疗（年龄/体况/季节修正、饮水与能量、五味目标、食材库、CKD、GDV、禁忌饲料、硬约束与监测）",
+  "modifiers": {
+    "age_stage": {
+      "juvenile": {
+        "label": "幼年",
+        "dmi_mult": [
+          1.3,
+          2.0
+        ],
+        "cp_mult": [
+          1.2,
+          1.4
+        ],
+        "note": "幼龄/育成：单位体重能量×1.3–2.0、蛋白×1.2–1.4；骨骼 Ca/P；开食缓进；少量多餐防低血糖",
+        "ref": "12-饲疗 F.6.1 / E.9.1"
+      },
+      "adult": {
+        "label": "成年",
+        "dmi_mult": [
+          1.0,
+          1.0
+        ],
+        "cp_mult": [
+          1.0,
+          1.0
+        ],
+        "note": "成年维持：按体型档日常结构",
+        "ref": "12-饲疗 F.6.1"
+      },
+      "senior": {
+        "label": "老年",
+        "dmi_mult": [
+          0.8,
+          0.9
+        ],
+        "ich_shift": [
+          0.2,
+          0.4
+        ],
+        "note": "老龄：能量×0.8–0.9、优质易消化蛋白；I_CH 偏温 +0.2~+0.4；肾气养正；监测 BCS/肌少",
+        "ref": "12-饲疗 F.6.1"
+      }
+    },
+    "body_condition": {
+      "thin": {
+        "bcs": [
+          1,
+          3
+        ],
+        "note": "偏瘦：先查原因（寄生虫/牙病/慢性病/应激），增加能量与优质蛋白，少量多餐",
+        "ref": "12-饲疗 D.1.2.1 / F.6.2"
+      },
+      "ideal": {
+        "bcs": [
+          4,
+          5
+        ],
+        "note": "理想体况：维持现有结构与体重，每周同秤同时段称重",
+        "ref": "12-饲疗 D.1.2.1 / D.1.3.1"
+      },
+      "overweight": {
+        "bcs": [
+          6,
+          9
+        ],
+        "cat_weight_loss_pct_per_week": [
+          0.5,
+          1.0
+        ],
+        "cat_weight_loss_hard_max_pct": 2.0,
+        "note": "偏胖：定时定量、禁自由采食、纤维↑、甘味↓；猫减重 0.5–1%/周（硬上限 2%/周，H18），禁绝食",
+        "ref": "12-饲疗 F.6.2 / H18 / E.9.3"
+      }
+    },
+    "season": {
+      "none": {
+        "label": "不分季节",
+        "ich_delta": 0,
+        "dmi_pct": [
+          0,
+          0
+        ],
+        "organ": "—",
+        "note": "按日常维护执行",
+        "ref": "12-饲疗 F.6.3"
+      },
+      "spring": {
+        "label": "春",
+        "ich_delta": -0.1,
+        "dmi_pct": [
+          0,
+          0
+        ],
+        "organ": "肝",
+        "note": "春养肝：I_CH −0.1；增白鱼/减羊肉（小型犬）、茴香少量疏肝；逐步恢复户外",
+        "ref": "12-饲疗 F.6.3 / D.1.2.1"
+      },
+      "summer": {
+        "label": "夏",
+        "ich_delta": -0.2,
+        "dmi_pct": [
+          -20,
+          -5
+        ],
+        "organ": "心·脾",
+        "note": "夏养心脾：I_CH −0.2；日粮量 −5~−20%；减脂肪、增鱼类；避开高温时段",
+        "ref": "12-饲疗 F.6.3 / D.1.2.1"
+      },
+      "autumn": {
+        "label": "秋",
+        "ich_delta": 0.1,
+        "dmi_pct": [
+          5,
+          8
+        ],
+        "organ": "肺",
+        "note": "秋养肺：I_CH +0.1；日粮 +5–8%；增燕麦/鱼油；强化运动储备",
+        "ref": "12-饲疗 F.6.3 / D.1.2.1"
+      },
+      "winter": {
+        "label": "冬",
+        "ich_delta": 0.3,
+        "dmi_pct": [
+          10,
+          20
+        ],
+        "organ": "肾",
+        "note": "冬养肾：I_CH +0.2~+0.4；日粮 +10–20%；增温性蛋白/骨汤；水温≥0°C",
+        "ref": "12-饲疗 F.6.3 / D.1.2.1"
+      }
+    }
+  },
+  "water": {
+    "dog_ml_per_kg": [
+      50,
+      70
+    ],
+    "cat_dry_ml_per_kg": [
+      60,
+      80
+    ],
+    "cat_wet_ml_per_kg": [
+      20,
+      40
+    ],
+    "cat_ckd_early_min_ml_per_kg": 60,
+    "cat_ckd_late_min_ml_per_kg": 80,
+    "low_warning": {
+      "dog": 30,
+      "cat": 40
+    },
+    "note": "自由饮水可得性=1（H12）；猫优先湿粮>50%，多放水碗/流动水；观察日尿团≥3–4 个",
+    "ref": "12-饲疗 D.1.2.1 / D.1.3.1 / F.6.2 / H12"
+  },
+  "energy": {
+    "rer_formula": "70 × BW^0.75 kcal/天",
+    "note": "静息代谢率（Kleiber 公式）；实际能量需求按年龄阶段/体况/活动量修正",
+    "ref": "08-药疗 1.1.1 / 12-饲疗 D.1.2.1"
+  },
+  "flavor_groups": {
+    "order": [
+      "sour",
+      "bitter",
+      "sweet",
+      "pungent",
+      "salty"
+    ],
+    "labels": {
+      "sour": "酸",
+      "bitter": "苦",
+      "sweet": "甘",
+      "pungent": "辛",
+      "salty": "咸"
+    },
+    "tolerance": {
+      "sweet": 0.06,
+      "sour": 0.04,
+      "bitter": 0.04,
+      "pungent": 0.04,
+      "salty": 0.04
+    },
+    "groups": {
+      "G6": {
+        "name": "杂食·平补（幼犬、成犬）",
+        "v": [
+          0.02,
+          0.05,
+          0.78,
+          0.05,
+          0.1
+        ]
+      },
+      "G7": {
+        "name": "杂食·温阳养正（老龄犬、寒虚）",
+        "v": [
+          0.02,
+          0.04,
+          0.76,
+          0.07,
+          0.11
+        ]
+      },
+      "G8": {
+        "name": "肉食·平补（猫日常、犬生鲜）",
+        "v": [
+          0.02,
+          0.04,
+          0.72,
+          0.05,
+          0.17
+        ]
+      },
+      "G10": {
+        "name": "肉食·凉润养正（猫CKD、肾阴虚）",
+        "v": [
+          0.03,
+          0.05,
+          0.68,
+          0.05,
+          0.19
+        ]
+      },
+      "G10b": {
+        "name": "肉食·疏肝酸化（猫FIC/泌尿处方）",
+        "v": [
+          0.08,
+          0.05,
+          0.63,
+          0.05,
+          0.19
+        ]
+      },
+      "G11": {
+        "name": "肉食·减重高蛋白",
+        "v": [
+          0.03,
+          0.05,
+          0.66,
+          0.05,
+          0.24
+        ]
+      }
+    },
+    "ref": "12-饲疗 F.5.5 五味目标向量（20 组）"
+  },
+  "foods": {
+    "dog_small": [
+      {
+        "name": "鸡胸肉（水煮）",
+        "theta": 0.3,
+        "flavor": "甘",
+        "role": "君",
+        "share": "25–35%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "白鱼（低脂）",
+        "theta": -0.3,
+        "flavor": "甘·咸",
+        "role": "君/臣",
+        "share": "15–20%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "羊肉",
+        "theta": 0.8,
+        "flavor": "甘·咸",
+        "role": "臣",
+        "share": "限量 10%",
+        "tags": [
+          "winter"
+        ],
+        "note": "冬季限量"
+      },
+      {
+        "name": "南瓜泥",
+        "theta": 0.1,
+        "flavor": "甘",
+        "role": "臣",
+        "share": "8–12%",
+        "tags": [
+          "general",
+          "stool"
+        ]
+      },
+      {
+        "name": "燕麦（熟）",
+        "theta": 0.5,
+        "flavor": "甘",
+        "role": "臣",
+        "share": "10–15%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "绿叶菜（菠菜/西兰花）",
+        "theta": -0.4,
+        "flavor": "甘·苦",
+        "role": "佐",
+        "share": "5–10%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "蓝莓",
+        "theta": -0.3,
+        "flavor": "甘·酸",
+        "role": "佐/使",
+        "share": "<5%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "ω-3 鱼油",
+        "theta": -0.2,
+        "flavor": "甘",
+        "role": "佐",
+        "share": "0.5–1 ml/日",
+        "tags": [
+          "general",
+          "skin",
+          "joint"
+        ]
+      },
+      {
+        "name": "益生菌粉",
+        "theta": 0.0,
+        "flavor": "—",
+        "role": "使",
+        "share": "<1%",
+        "tags": [
+          "general",
+          "stool"
+        ]
+      }
+    ],
+    "dog_medium": [
+      {
+        "name": "鸡肉（熟）",
+        "theta": 0.3,
+        "flavor": "甘·咸",
+        "role": "君",
+        "share": "25–35%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "鳕鱼/三文鱼",
+        "theta": -0.3,
+        "flavor": "甘·咸",
+        "role": "君/臣",
+        "share": "15–25%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "羊肉（熟）",
+        "theta": 0.6,
+        "flavor": "甘·咸",
+        "role": "臣",
+        "share": "10–15%",
+        "tags": [
+          "winter"
+        ]
+      },
+      {
+        "name": "南瓜泥",
+        "theta": 0.1,
+        "flavor": "甘",
+        "role": "臣/使",
+        "share": "8–12%",
+        "tags": [
+          "general",
+          "stool"
+        ]
+      },
+      {
+        "name": "燕麦/全谷物",
+        "theta": 0.5,
+        "flavor": "甘",
+        "role": "臣",
+        "share": "10–15%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "绿叶菜",
+        "theta": -0.4,
+        "flavor": "甘·苦",
+        "role": "佐",
+        "share": "5–10%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "鱼油",
+        "theta": -0.2,
+        "flavor": "甘",
+        "role": "佐",
+        "share": "0.5–1 g/日",
+        "tags": [
+          "general",
+          "skin",
+          "joint"
+        ]
+      },
+      {
+        "name": "益生菌",
+        "theta": 0.0,
+        "flavor": "—",
+        "role": "使",
+        "share": "<1%",
+        "tags": [
+          "general",
+          "stool"
+        ]
+      }
+    ],
+    "dog_large": [
+      {
+        "name": "鸡肉/羊肉（熟）",
+        "theta": 0.3,
+        "flavor": "甘·咸",
+        "role": "君",
+        "share": "25–35%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "鳕鱼/三文鱼",
+        "theta": -0.3,
+        "flavor": "甘·咸",
+        "role": "君/臣",
+        "share": "15–25%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "南瓜泥",
+        "theta": 0.1,
+        "flavor": "甘",
+        "role": "臣",
+        "share": "8–12%",
+        "tags": [
+          "general",
+          "stool"
+        ]
+      },
+      {
+        "name": "燕麦/全谷物",
+        "theta": 0.5,
+        "flavor": "甘",
+        "role": "臣",
+        "share": "10–15%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "鱼油（EPA+DHA）",
+        "theta": -0.2,
+        "flavor": "甘",
+        "role": "佐",
+        "share": "1–3 g/10kg·日",
+        "tags": [
+          "joint",
+          "senior",
+          "skin"
+        ]
+      },
+      {
+        "name": "绿贻贝粉",
+        "theta": 0.1,
+        "flavor": "咸",
+        "role": "佐",
+        "share": "0.5–1 g/kg·日",
+        "tags": [
+          "joint",
+          "senior"
+        ],
+        "note": "肾·筋骨"
+      },
+      {
+        "name": "姜黄粉",
+        "theta": 0.6,
+        "flavor": "辛·苦",
+        "role": "佐",
+        "share": "50–100 mg/kg·日",
+        "tags": [
+          "joint"
+        ],
+        "note": "活血通络；与 NSAID 联用须兽医确认"
+      },
+      {
+        "name": "骨汤（软骨素来源）",
+        "theta": 0.3,
+        "flavor": "甘·咸",
+        "role": "佐/使",
+        "share": "50–100 ml/日",
+        "tags": [
+          "joint",
+          "senior"
+        ]
+      },
+      {
+        "name": "益生菌",
+        "theta": 0.0,
+        "flavor": "—",
+        "role": "使",
+        "share": "<1%",
+        "tags": [
+          "general",
+          "stool"
+        ]
+      }
+    ],
+    "cat": [
+      {
+        "name": "鸡肉/火鸡肉",
+        "theta": 0.2,
+        "flavor": "甘",
+        "role": "君",
+        "share": "45–55%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "鳕鱼/三文鱼",
+        "theta": -0.3,
+        "flavor": "甘·咸",
+        "role": "君/臣",
+        "share": "20–30%",
+        "tags": [
+          "general",
+          "skin"
+        ]
+      },
+      {
+        "name": "兔肉",
+        "theta": -0.4,
+        "flavor": "甘",
+        "role": "臣",
+        "share": "10–15%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "鸭肉",
+        "theta": -0.2,
+        "flavor": "甘",
+        "role": "臣",
+        "share": "10–20%",
+        "tags": [
+          "general"
+        ]
+      },
+      {
+        "name": "动物内脏（少量）",
+        "theta": 0.5,
+        "flavor": "甘·咸",
+        "role": "佐",
+        "share": "<5%",
+        "tags": [
+          "general"
+        ],
+        "note": "限量，避免维A过量"
+      },
+      {
+        "name": "牛磺酸",
+        "theta": 0.0,
+        "flavor": "—",
+        "role": "使",
+        "share": "400–600 mg/日",
+        "tags": [
+          "general",
+          "kidney",
+          "urinary"
+        ],
+        "note": "硬下限 200 mg/日"
+      },
+      {
+        "name": "益生菌（猫株）",
+        "theta": 0.0,
+        "flavor": "—",
+        "role": "使",
+        "share": "0.5–1 g/日",
+        "tags": [
+          "general",
+          "stool"
+        ]
+      },
+      {
+        "name": "鱼油",
+        "theta": -0.2,
+        "flavor": "甘",
+        "role": "佐",
+        "share": "0.5–1.5 g/日",
+        "tags": [
+          "general",
+          "skin",
+          "kidney"
+        ]
+      },
+      {
+        "name": "猫肾脏处方湿粮",
+        "theta": -0.2,
+        "flavor": "甘·咸",
+        "role": "君",
+        "share": "按兽医处方",
+        "tags": [
+          "kidney"
+        ],
+        "note": "磷<0.6/<0.4% DM 分期；需兽医确认"
+      },
+      {
+        "name": "猫泌尿道处方湿粮",
+        "theta": -0.1,
+        "flavor": "酸·甘·咸",
+        "role": "君",
+        "share": "按兽医处方",
+        "tags": [
+          "urinary"
+        ],
+        "note": "非结晶性 FIC 适用性须兽医确认"
+      },
+      {
+        "name": "猫减重处方湿粮",
+        "theta": -0.1,
+        "flavor": "甘·咸",
+        "role": "君",
+        "share": "按兽医处方",
+        "tags": [
+          "weight"
+        ],
+        "note": "减重期高蛋白须肾功正常＋月度 SDMA"
+      }
+    ]
+  },
+  "ckd": {
+    "early": {
+      "stage": "1–2期",
+      "phosphorus_pct_dm_max": 0.6,
+      "protein_pct_dm": [
+        28,
+        32
+      ],
+      "water_ml_per_kg_min": 60,
+      "ich": [
+        -0.3,
+        0
+      ],
+      "note": "早期 CKD：磷<0.6% DM；蛋白 28–32% DM；水 >60 ml/kg·日；偏凉平",
+      "ref": "12-饲疗 D.1.3.1 / F.6.2"
+    },
+    "late": {
+      "stage": "3–4期",
+      "phosphorus_pct_dm_max": 0.4,
+      "protein_pct_dm": [
+        20,
+        26
+      ],
+      "water_ml_per_kg_min": 80,
+      "ich": [
+        -0.4,
+        -0.1
+      ],
+      "note": "晚期 CKD：磷<0.4% DM；蛋白 20–26% DM；水 >80 ml/kg·日；凉性为主",
+      "ref": "12-饲疗 D.1.3.1 / F.6.2"
+    },
+    "danger": {
+      "phosphorus_pct_dm": 1.0,
+      "protein_pct_dm_lt": 18,
+      "water_ml_per_kg_lt": 40,
+      "ref": "12-饲疗 D.1.3.1"
+    },
+    "note": "猫 CKD 分期须由兽医结合 SDMA/肌酐确定；本卡片只给区间与方向，不替代处方",
+    "ref": "12-饲疗 D.1.3.1 猫 CKD 专属饲疗参数表"
+  },
+  "taboo_foods": {
+    "dog": [
+      {
+        "name": "葡萄、葡萄干",
+        "why": "急性肾损伤（机制未明）",
+        "ref": "12-饲疗 D.5.5 / F.4.2"
+      },
+      {
+        "name": "木糖醇",
+        "why": "急性低血糖、肝损伤（犬尤甚）",
+        "ref": "12-饲疗 D.5.5 / D.1.6"
+      },
+      {
+        "name": "巧克力（可可碱）",
+        "why": "中枢神经毒性",
+        "ref": "12-饲疗 D.5.5 / D.1.6"
+      },
+      {
+        "name": "洋葱、大蒜（大量）",
+        "why": "有机硫化物溶血（Heinz 小体）",
+        "ref": "12-饲疗 D.5.5 / 08-药疗 B.7.3"
+      },
+      {
+        "name": "生豆类（未熟制）",
+        "why": "植物凝集素、胰蛋白酶抑制剂",
+        "ref": "12-饲疗 D.5.5"
+      }
+    ],
+    "cat": [
+      {
+        "name": "洋葱、大蒜（大量）",
+        "why": "有机硫化物溶血（Heinz 小体）",
+        "ref": "12-饲疗 D.5.5 / 08-药疗 B.7.3"
+      },
+      {
+        "name": "葡萄、葡萄干",
+        "why": "急性肾损伤（机制未明）",
+        "ref": "12-饲疗 D.5.5"
+      },
+      {
+        "name": "巧克力（可可碱）",
+        "why": "中枢神经毒性",
+        "ref": "12-饲疗 D.5.5 / D.1.6"
+      },
+      {
+        "name": "对乙酰氨基酚（人用退烧药）",
+        "why": "UGT 缺陷→高铁/亚硫酸血红蛋白血症（F01）",
+        "ref": "12-饲疗 F.4.2 / 08-药疗 B.7.3"
+      },
+      {
+        "name": "拟除虫菊酯（犬用驱虫滴剂误用）",
+        "why": "猫代谢慢，神经毒性（F08）",
+        "ref": "12-饲疗 F.4.2"
+      },
+      {
+        "name": "单一大量鱼类（长期）",
+        "why": "维生素E/硫胺素缺乏",
+        "ref": "12-饲疗 D.5.5"
+      }
+    ]
+  },
+  "hard_limits_common": {
+    "H07": "大型犬：单次<35% 日粮；饭后运动>60min；饭后即刻饮水<200ml（否决）",
+    "H09": "禁忌饲料命中=0（D.5.5＋F01–F16）（否决）",
+    "H12": "自由饮水可得性=1；水质达标（否决）",
+    "H17": "妊娠禁忌本草（活血破气类）命中=0；辛温使料限量（否决）",
+    "H18": "猫减重速率≤1%/周（硬上限2%/周）；禁绝食（超限停限饲＋转诊）",
+    "H22": "一次只改一个变量：转群/搬家/免疫期不得同步换料（推迟换料）",
+    "ref": "12-饲疗 F.7.2 H01–H26"
+  },
+  "monitoring": {
+    "daily": "采食量、粪便评分/性状、饮水量、精神状态；猫另看尿团数与大小（目标≥3–4/日）",
+    "weekly": "体重（同秤同时段）、BCS、被毛光泽、行为/运动表现；减重猫每周称重",
+    "monthly": "再辨证、I_CH 复核、BCS/SDMA（肾病/减重猫）",
+    "ref": "12-饲疗 E.9 / F.6 / E.1.4"
+  }
+}

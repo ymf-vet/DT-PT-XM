@@ -1,0 +1,560 @@
+{
+  "version": "sources-0.1.0",
+  "updated": "2026-12-20",
+  "purpose": "DT-PT-XM 养宠知识库（kb.json）的外部参考资料源清单：来源、许可、可达性、用途与引用纪律。",
+  "probe_method": "2026-12-20 在本机用 curl 探测（-L -m 8~10，桌面 UA）；维基百科在沙箱内 curl 不通，改用内置网页抓取（WebFetch）经 zh.wikipedia.org/w/api.php 读取。",
+  "citation_policy": {
+    "rule": "只做摘要改写，不整篇抄录；每条条目必须保留 source / url / ref 三个溯源字段。",
+    "license_field": "kb.json 每条新增 license 字段：CC BY-SA 4.0 | 改写引用 | 原文节号 | 常识",
+    "no_dose": "知识库任何字段都不出现剂量数字（与药疗公众端红线一致）。",
+    "conflict": "与三册内核卡面冲突时，以内核卡面为准；知识库只是科普参考，不替代执业兽医。",
+    "msd_chinese": "已核实（2026-12-20）：默沙东诊疗手册有人医官方中文版（www.msdmanuals.cn / www.msdmanuals.com/zh），但兽医版 MSD Veterinary Manual 官方无中文（/veterinary 404、无宠物板块）。兽医条目一律以英文版摘要改写并署名+原链接，不伪称中文版；人医中文版仅作人兽共患病对照。"
+  },
+  "kb_fields": [
+    "id",
+    "cat",
+    "title",
+    "aliases",
+    "species",
+    "summary",
+    "signs",
+    "red_flags",
+    "do",
+    "dont",
+    "source",
+    "url",
+    "ref",
+    "license"
+  ],
+  "categories": [
+    "毒物",
+    "传染病",
+    "寄生虫",
+    "急症",
+    "症状",
+    "疾病",
+    "营养",
+    "养护",
+    "行为",
+    "读卡"
+  ],
+  "fetch_pages": {
+    "msd_vet": [
+      "https://www.msdvetmanual.com/toxicology/toxicoses-from-human-analgesics/toxicoses-from-human-analgesics-in-animals",
+      "https://www.msdvetmanual.com/toxicology/toxicoses-from-human-antidepressants-anxiolytics-and-sleep-aids/toxicoses-in-animals-from-human-antidepressants-anxiolytics-and-sleep-aids",
+      "https://www.msdvetmanual.com/toxicology/toxicoses-from-human-cold-and-allergy-medications/toxicoses-in-animals-from-human-cold-and-allergy-medications",
+      "https://www.msdvetmanual.com/toxicology/toxicoses-from-human-recreational-drugs/toxicoses-in-animals-from-amphetamines-and-adhd-drugs-in-animals",
+      "https://www.msdvetmanual.com/toxicology/toxicoses-from-human-recreational-drugs/toxicosis-in-dogs-and-cats-from-tetrahydrocannabinol-thc",
+      "https://www.msdvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-household-cleaners-and-personal-care-products-in-animals",
+      "https://www.msdvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals",
+      "https://www.msdvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicosis-from-mothballs-in-animals",
+      "https://www.msdvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-alcohols-in-animals",
+      "https://www.msdvetmanual.com/toxicology/toxicoses-from-human-vitamins-minerals-and-dietary-supplements/toxicoses-in-animals-from-human-multivitamins-and-supplements",
+      "https://www.msdvetmanual.com/toxicology/zinc-toxicosis/zinc-toxicosis-in-animals",
+      "https://www.msdvetmanual.com/toxicology/lead-poisoning/lead-poisoning-in-animals",
+      "https://www.msdvetmanual.com/toxicology/rodenticide-poisoning/anticoagulant-rodenticide-poisoning-in-animals",
+      "https://www.msdvetmanual.com/toxicology/rodenticide-poisoning/cholecalciferol-vitamin-d3-poisoning-in-animals",
+      "https://www.msdvetmanual.com/toxicology/rodenticide-poisoning/bromethalin-poisoning-in-animals",
+      "https://www.msdvetmanual.com/toxicology/metaldehyde-poisoning/metaldehyde-poisoning-in-animals",
+      "https://www.msdvetmanual.com/toxicology/snakebite/snakebites-in-animals",
+      "https://www.msdvetmanual.com/toxicology/bites-and-stings-from-spiders-scorpions-and-insects/wasp-bee-and-ant-stings-to-animals",
+      "https://www.msdvetmanual.com/toxicology/toad-poisoning/toad-poisoning-in-dogs-and-cats",
+      "https://www.msdvetmanual.com/toxicology/poisonous-mushrooms/overview-of-mushrooms-toxic-to-animals",
+      "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+      "https://www.msdvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+      "https://www.msdvetmanual.com/toxicology/fluoride-poisoning/fluoride-poisoning-in-animals",
+      "https://www.msdvetmanual.com/toxicology/sodium-ion-toxicosis/sodium-ion-toxicosis-in-animals",
+      "https://www.msdvetmanual.com/toxicology/insecticide-and-acaricide-organic-toxicity/plant-derived-insecticide-toxicosis-in-animals",
+      "https://www.msdvetmanual.com/toxicology/rodenticide-poisoning/phosphide-zinc-magnesium-aluminum-poisoning-in-animals",
+      "https://www.msdvetmanual.com/toxicology/rodenticide-poisoning/strychnine-poisoning-in-animals",
+      "https://www.msdvetmanual.com/toxicology/toxicology-introduction/principles-of-toxicosis-treatment-in-animals",
+      "https://www.msdvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-corrosive-agents-in-animals",
+      "https://www.msdvetmanual.com/toxicology/petroleum-product-poisoning/petroleum-product-poisoning-in-animals"
+    ],
+    "aspca_poison": [
+      "https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets",
+      "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants"
+    ]
+  },
+  "sources": [
+    {
+      "id": "zhwiki",
+      "name": "中文维基百科",
+      "home": "https://zh.wikipedia.org/",
+      "api": "https://zh.wikipedia.org/w/api.php",
+      "license": "CC BY-SA 4.0",
+      "tier": "铺量",
+      "use": "primary",
+      "reachable": true,
+      "probe": "沙箱内 curl 返回 000；WebFetch 走 api.php（prop=extracts&explaintext&exintro&variant=zh-cn）可用",
+      "best_for": [
+        "毒物",
+        "传染病",
+        "寄生虫",
+        "急症",
+        "症状",
+        "疾病",
+        "营养",
+        "行为",
+        "养护"
+      ],
+      "citation": "摘要改写 + 署名「维基百科（CC BY-SA）」+ 原条目链接",
+      "notes": "中文维基以人医/通用条目为主，宠物专属词条（如「猫糖尿病」）常缺失，需映射到通用条目（如「糖尿病」）；缺失条目不得硬编链接。"
+    },
+    {
+      "id": "msd_vet",
+      "name": "MSD Veterinary Manual（默沙东兽医手册，英文）",
+      "home": "https://www.msdvetmanual.com/",
+      "owner_pages": [
+        "https://www.msdvetmanual.com/dog-owners",
+        "https://www.msdvetmanual.com/cat-owners"
+      ],
+      "toxicology_index": "https://www.msdvetmanual.com/toxicology",
+      "license": "专有版权（改写引用）",
+      "tier": "权威补核心",
+      "use": "primary",
+      "reachable": true,
+      "probe": "200（dog-owners 1.48 MB；sitemap 列出 109 个 toxicology 条目）",
+      "best_for": [
+        "毒物",
+        "急症"
+      ],
+      "citation": "摘要改写 + 署名「MSD Veterinary Manual（改写）」+ 原页面链接",
+      "notes": "全英文；只取核心毒物/急症条目，逐条翻译改写，不整篇搬运。"
+    },
+    {
+      "id": "aspca_poison",
+      "name": "ASPCA Animal Poison Control（美国防止虐待动物协会毒物控制中心）",
+      "home": "https://www.aspca.org/pet-care/animal-poison-control",
+      "pages": {
+        "people_foods": "https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets",
+        "toxic_plants": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants"
+      },
+      "license": "专有版权（改写引用）",
+      "tier": "权威补核心",
+      "use": "primary",
+      "reachable": true,
+      "probe": "200（people-foods 78.9 KB，正文可提取）",
+      "best_for": [
+        "毒物"
+      ],
+      "citation": "摘要改写 + 署名「ASPCA Animal Poison Control（改写）」+ 原页面链接",
+      "notes": "人用食物清单（酒精/酵母面团/咖啡因/柑橘/乳制品/坚果/椰子/生肉生蛋生骨/高盐）与有毒植物库；热线电话不写入条目。"
+    },
+    {
+      "id": "pet_poison_helpline",
+      "name": "Pet Poison Helpline",
+      "home": "https://www.petpoisonhelpline.com/",
+      "license": "专有版权（改写引用）",
+      "tier": "权威补核心",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "毒物"
+      ],
+      "citation": "摘要改写 + 署名 + 原链接",
+      "notes": "毒物条目交叉核对用。"
+    },
+    {
+      "id": "wsava",
+      "name": "WSAVA Global Guidelines（世界小动物兽医协会全球指南）",
+      "home": "https://wsava.org/global-guidelines/",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "营养",
+        "养护"
+      ],
+      "citation": "改写 + 署名 + 原链接",
+      "notes": "营养、疫苗、牙科、疼痛管理；部分指南有中译版。"
+    },
+    {
+      "id": "aaha",
+      "name": "AAHA（美国动物医院协会）指南",
+      "home": "https://www.aaha.org/",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "疾病",
+        "养护"
+      ],
+      "citation": "改写 + 署名 + 原链接",
+      "notes": "糖尿病、牙科、老年照护、疫苗等临床指南。"
+    },
+    {
+      "id": "aafp",
+      "name": "AAFP（美国猫科执业医师协会）指南",
+      "home": "https://catvets.com/guidelines/",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "行为",
+        "疾病",
+        "养护"
+      ],
+      "citation": "改写 + 署名 + 原链接",
+      "notes": "猫专属：环境需求、逆转录病毒、糖尿病、老年猫。"
+    },
+    {
+      "id": "cornell_feline",
+      "name": "Cornell Feline Health Center（康奈尔猫科健康中心）",
+      "home": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "疾病",
+        "养护"
+      ],
+      "citation": "改写 + 署名 + 原链接"
+    },
+    {
+      "id": "cornell_baker",
+      "name": "Cornell Baker Institute（康奈尔贝克动物健康研究所）",
+      "home": "https://www.vet.cornell.edu/departments-centers-and-institutes/baker-institute",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "传染病",
+        "疾病"
+      ],
+      "citation": "改写 + 署名 + 原链接"
+    },
+    {
+      "id": "vca",
+      "name": "VCA Hospitals · Know Your Pet",
+      "home": "https://vcahospitals.com/know-your-pet",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "症状",
+        "疾病",
+        "养护"
+      ],
+      "citation": "改写 + 署名 + 原链接",
+      "notes": "兽医撰写的科普文章库，量大，适合症状/疾病条目交叉核对。"
+    },
+    {
+      "id": "icatcare",
+      "name": "International Cat Care",
+      "home": "https://icatcare.org/",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "行为",
+        "养护"
+      ],
+      "citation": "改写 + 署名 + 原链接"
+    },
+    {
+      "id": "osu_indoor_pet",
+      "name": "Ohio State Indoor Pet Initiative（室内宠物计划）",
+      "home": "https://indoorpet.osu.edu/",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "行为"
+      ],
+      "citation": "改写 + 署名 + 原链接",
+      "notes": "猫/犬环境丰容与行为问题，对应 XM 相牧行为条目。"
+    },
+    {
+      "id": "rspca",
+      "name": "RSPCA（英国皇家防止虐待动物协会）",
+      "home": "https://www.rspca.org.uk/adviceandwelfare/pets",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "行为",
+        "养护"
+      ],
+      "citation": "改写 + 署名 + 原链接"
+    },
+    {
+      "id": "bluecross",
+      "name": "Blue Cross（英国蓝十字）",
+      "home": "https://www.bluecross.org.uk/pet-advice",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "行为",
+        "养护"
+      ],
+      "citation": "改写 + 署名 + 原链接"
+    },
+    {
+      "id": "cats_protection",
+      "name": "Cats Protection（英国猫保护协会）",
+      "home": "https://www.cats.org.uk/advice",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "行为",
+        "养护"
+      ],
+      "citation": "改写 + 署名 + 原链接"
+    },
+    {
+      "id": "pdsa",
+      "name": "PDSA（英国人民兽医药房）",
+      "home": "https://www.pdsa.org.uk/pet-help-and-advice",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200（首次 17 s 超时，复测 2.0 s 通过）",
+      "best_for": [
+        "症状",
+        "养护"
+      ],
+      "citation": "改写 + 署名 + 原链接"
+    },
+    {
+      "id": "who_rabies",
+      "name": "WHO · Rabies",
+      "home": "https://www.who.int/health-topics/rabies",
+      "license": "CC BY-NC-SA 3.0 IGO（改写引用）",
+      "tier": "中文官方口径",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "传染病"
+      ],
+      "citation": "改写 + 署名 + 原链接"
+    },
+    {
+      "id": "chinacdc",
+      "name": "中国疾病预防控制中心",
+      "home": "https://www.chinacdc.cn/",
+      "license": "官方公开信息（改写引用）",
+      "tier": "中文官方口径",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "传染病",
+        "寄生虫"
+      ],
+      "citation": "改写 + 署名 + 原链接",
+      "notes": "狂犬病暴露处置、弓形虫、包虫病等人兽共患病。"
+    },
+    {
+      "id": "moa",
+      "name": "中华人民共和国农业农村部",
+      "home": "http://www.moa.gov.cn/",
+      "license": "官方公开信息（改写引用）",
+      "tier": "中文官方口径",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "养护",
+        "营养"
+      ],
+      "citation": "改写 + 署名 + 原链接",
+      "notes": "《宠物饲料卫生规定》《兽药管理条例》、狂犬病防治。"
+    },
+    {
+      "id": "gov_cn",
+      "name": "中国政府网",
+      "home": "https://www.gov.cn/",
+      "license": "官方公开信息（改写引用）",
+      "tier": "中文官方口径",
+      "use": "reference",
+      "reachable": true,
+      "probe": "200",
+      "best_for": [
+        "养护"
+      ],
+      "citation": "原文链接"
+    },
+    {
+      "id": "msd_cn",
+      "name": "默沙东诊疗手册中文版（人医）",
+      "home": "https://www.msdmanuals.cn/home",
+      "license": "专有版权（改写引用）",
+      "tier": "对照",
+      "use": "reference",
+      "reachable": true,
+      "probe": "200；/veterinary 404，/home/healthy-pets 404（无宠物板块）",
+      "best_for": [
+        "传染病"
+      ],
+      "citation": "改写 + 署名 + 原链接",
+      "notes": "无宠物板块；仅可作人兽共患病的人医侧对照，不进宠物条目。"
+    },
+    {
+      "id": "cdc_healthypets",
+      "name": "CDC · Healthy Pets, Healthy People",
+      "home": "https://www.cdc.gov/healthypets/",
+      "license": "公有领域（美国联邦政府作品）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": false,
+      "probe": "403（本机被拒，需换网络/UA）",
+      "best_for": [
+        "传染病",
+        "寄生虫"
+      ],
+      "citation": "改写 + 署名 + 原链接"
+    },
+    {
+      "id": "pmc",
+      "name": "PubMed Central（PMC）",
+      "home": "https://pmc.ncbi.nlm.nih.gov/",
+      "license": "按单篇许可（多为 CC BY）",
+      "tier": "学术",
+      "use": "reference",
+      "reachable": false,
+      "probe": "连接失败（沙箱内不可达）",
+      "best_for": [
+        "疾病",
+        "营养"
+      ],
+      "citation": "按单篇许可署名"
+    },
+    {
+      "id": "avma",
+      "name": "AVMA（美国兽医协会）",
+      "home": "https://www.avma.org/",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": false,
+      "probe": "403（本机被拒）",
+      "best_for": [
+        "养护"
+      ],
+      "citation": "改写 + 署名 + 原链接"
+    },
+    {
+      "id": "vin_veterinary_partner",
+      "name": "Veterinary Partner（VIN）",
+      "home": "https://veterinarypartner.vin.com/",
+      "license": "专有版权（改写引用）",
+      "tier": "指南类",
+      "use": "secondary",
+      "reachable": false,
+      "probe": "超时（本机不可达）",
+      "best_for": [
+        "症状",
+        "疾病"
+      ],
+      "citation": "改写 + 署名 + 原链接"
+    },
+    {
+      "id": "ivdc",
+      "name": "中国兽医药品监察所",
+      "home": "https://www.ivdc.org.cn/",
+      "license": "官方公开信息",
+      "tier": "中文官方口径",
+      "use": "reference",
+      "reachable": false,
+      "probe": "000（本机不通）",
+      "best_for": [
+        "养护"
+      ],
+      "citation": "原文链接"
+    },
+    {
+      "id": "cadc",
+      "name": "中国动物疫病预防控制中心",
+      "home": "http://www.cadc.net.cn/",
+      "license": "官方公开信息",
+      "tier": "中文官方口径",
+      "use": "reference",
+      "reachable": false,
+      "probe": "000（本机不通）",
+      "best_for": [
+        "传染病"
+      ],
+      "citation": "原文链接"
+    },
+    {
+      "id": "plumbs",
+      "name": "Plumb's Veterinary Drugs / BSAVA 小动物处方集",
+      "home": "https://www.plumbs.com/",
+      "license": "付费专有",
+      "tier": "禁用",
+      "use": "rejected",
+      "reachable": false,
+      "probe": "付费墙",
+      "best_for": [],
+      "citation": "不进入公众端",
+      "notes": "含剂量，违反「药疗公众端永久不出剂量」红线；只可作内部核对。"
+    },
+    {
+      "id": "baike",
+      "name": "百度百科",
+      "home": "https://baike.baidu.com/",
+      "license": "版权不明",
+      "tier": "禁用",
+      "use": "rejected",
+      "reachable": false,
+      "probe": "403",
+      "best_for": [],
+      "citation": "不采用",
+      "notes": "质量参差、署名与许可不清，不作 source。"
+    },
+    {
+      "id": "social_media",
+      "name": "小红书 / 公众号 / 知乎等未署名内容",
+      "home": "",
+      "license": "不明",
+      "tier": "禁用",
+      "use": "rejected",
+      "reachable": null,
+      "probe": "未测",
+      "best_for": [],
+      "citation": "不采用",
+      "notes": "最多当选题线索，不作依据。"
+    },
+    {
+      "id": "brand_sites",
+      "name": "宠物食品/药企品牌中文站（皇家、希尔斯等）",
+      "home": "",
+      "license": "商业内容",
+      "tier": "禁用",
+      "use": "rejected",
+      "reachable": false,
+      "probe": "royalcanin.com/cn 404；zoetis.cn 000",
+      "best_for": [],
+      "citation": "不采用",
+      "notes": "商业软文为主，不作 source。"
+    }
+  ]
+}

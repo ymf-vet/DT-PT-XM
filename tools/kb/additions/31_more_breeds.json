@@ -1,0 +1,1677 @@
+{
+ "entries": [
+  {
+   "id": "breed-dog-shepherd_white",
+   "cat": "品种",
+   "title": "瑞士白色牧羊犬",
+   "aliases": [
+    "瑞士白色牧羊犬",
+    "白牧",
+    "瑞士白牧"
+   ],
+   "species": "dog",
+   "summary": "白色被毛的牧羊犬，聪明温顺、需要运动。 体型：大型；常见寿命：10–13 年。",
+   "signs": [
+    "髋关节发育不良",
+    "皮肤过敏",
+    "耳道问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "规律运动与脑力任务",
+    "清洁耳道、梳毛",
+    "控重"
+   ],
+   "dont": [
+    "不要忽略耳臭与抓耳",
+    "不要让幼犬过度跳跃"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/White_Shepherd",
+   "ref": "瑞士白色牧羊犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-collie_rough",
+   "cat": "品种",
+   "title": "苏格兰牧羊犬（长毛）",
+   "aliases": [
+    "苏格兰牧羊犬（长毛）",
+    "苏牧",
+    "Collie"
+   ],
+   "species": "dog",
+   "summary": "长毛、聪慧温顺的牧羊犬，被毛护理量大。 体型：大型；常见寿命：10–14 年。",
+   "signs": [
+    "髋关节问题",
+    "眼疾（CEA）",
+    "祖先遗传性过敏"
+   ],
+   "red_flags": [],
+   "do": [
+    "大量梳毛与眼周护理",
+    "规律运动",
+    "眼病筛查"
+   ],
+   "dont": [
+    "不要忽略眼部不适",
+    "不要让长毛打结"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Rough_Collie",
+   "ref": "苏格兰牧羊犬（长毛）品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-shetland",
+   "cat": "品种",
+   "title": "喜乐蒂牧羊犬",
+   "aliases": [
+    "喜乐蒂牧羊犬",
+    "喜乐蒂",
+    "Sheltie"
+   ],
+   "species": "dog",
+   "summary": "像缩小版苏牧，敏感聪明、爱叫。 体型：小型；常见寿命：12–15 年。",
+   "signs": [
+    "眼疾",
+    "髋关节问题",
+    "叫唤/胆小"
+   ],
+   "red_flags": [],
+   "do": [
+    "早期社会化与安静训练",
+    "定期梳毛",
+    "关注眼睛与甲状腺"
+   ],
+   "dont": [
+    "不要让其长期焦虑独处",
+    "不要惩罚式训练敏感犬"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Shetland_Sheepdog",
+   "ref": "喜乐蒂牧羊犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-papillon",
+   "cat": "品种",
+   "title": "蝴蝶犬",
+   "aliases": [
+    "蝴蝶犬",
+    "蝴蝶犬",
+    "Papillon"
+   ],
+   "species": "dog",
+   "summary": "大耳朵像蝴蝶的活泼小型犬，聪明易训。 体型：玩具型；常见寿命：12–16 年。",
+   "signs": [
+    "髌骨脱位",
+    "牙齿问题",
+    "低血糖（幼犬）"
+   ],
+   "red_flags": [],
+   "do": [
+    "少量多餐",
+    "胸背带",
+    "口腔护理"
+   ],
+   "dont": [
+    "不要让幼犬空腹过久",
+    "不要忽略后肢弹跳"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Papillon_dog",
+   "ref": "蝴蝶犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-cavalier",
+   "cat": "品种",
+   "title": "骑士查理王小猎犬",
+   "aliases": [
+    "骑士查理王小猎犬",
+    "骑士",
+    "Cavalier"
+   ],
+   "species": "dog",
+   "summary": "性格极其亲人的小型垂耳犬，心脏问题需关注。 体型：小型；常见寿命：10–14 年。",
+   "signs": [
+    "二尖瓣心脏问题",
+    "脊髓空洞症",
+    "耳部问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "定期心脏筛查",
+    "耳道清洁",
+    "控制体重"
+   ],
+   "dont": [
+    "不要忽略咳嗽与活动不耐受",
+    "不要抓挠耳部不管"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Cavalier_King_Charles_Spaniel",
+   "ref": "骑士查理王小猎犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-cocker_spaniel",
+   "cat": "品种",
+   "title": "可卡犬",
+   "aliases": [
+    "可卡犬",
+    "可卡",
+    "Cocker Spaniel"
+   ],
+   "species": "dog",
+   "summary": "长耳活泼的猎犬，耳朵与皮肤需重点护理。 体型：中型；常见寿命：12–15 年。",
+   "signs": [
+    "耳道感染",
+    "皮肤过敏",
+    "眼部问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "定期耳道清洁与干燥",
+    "梳毛",
+    "控重"
+   ],
+   "dont": [
+    "不要让耳朵长期潮湿",
+    "不要忽略耳臭与甩头"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Cocker_Spaniel",
+   "ref": "可卡犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-springer_spaniel",
+   "cat": "品种",
+   "title": "英国史宾格犬",
+   "aliases": [
+    "英国史宾格犬",
+    "史宾格",
+    "Springer Spaniel"
+   ],
+   "species": "dog",
+   "summary": "精力充沛的猎犬，需要大量运动与嗅闻游戏。 体型：中型；常见寿命：12–14 年。",
+   "signs": [
+    "耳道问题",
+    "髋关节问题",
+    "活动量不足导致破坏"
+   ],
+   "red_flags": [],
+   "do": [
+    "充足运动与嗅闻任务",
+    "耳道护理",
+    "控重"
+   ],
+   "dont": [
+    "不要长时间圈养不运动",
+    "不要忽略耳部感染"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/English_Springer_Spaniel",
+   "ref": "英国史宾格犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-vizsla",
+   "cat": "品种",
+   "title": "维兹拉犬",
+   "aliases": [
+    "维兹拉犬",
+    "维兹拉",
+    "Vizsla"
+   ],
+   "species": "dog",
+   "summary": "短毛、温柔粘人的猎犬，运动需求高。 体型：大型；常见寿命：12–14 年。",
+   "signs": [
+    "髋关节问题",
+    "皮肤过敏",
+    "分离焦虑"
+   ],
+   "red_flags": [],
+   "do": [
+    "大量运动",
+    "陪伴与训练",
+    "控重"
+   ],
+   "dont": [
+    "不要长期独处",
+    "不要忽略焦虑破坏行为"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Vizsla",
+   "ref": "维兹拉犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-weimaraner",
+   "cat": "品种",
+   "title": "威玛猎犬",
+   "aliases": [
+    "威玛猎犬",
+    "威玛",
+    "Weimaraner"
+   ],
+   "species": "dog",
+   "summary": "银灰短毛猎犬，活跃聪明、需强运动。 体型：大型；常见寿命：10–13 年。",
+   "signs": [
+    "胃扭转倾向",
+    "髋关节问题",
+    "分离焦虑"
+   ],
+   "red_flags": [],
+   "do": [
+    "分餐、饭后静息",
+    "大量运动",
+    "训练与陪伴"
+   ],
+   "dont": [
+    "饭后不要剧烈运动",
+    "不要让其无聊独处"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Weimaraner",
+   "ref": "威玛猎犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-pointer",
+   "cat": "品种",
+   "title": "德国短毛指示犬",
+   "aliases": [
+    "德国短毛指示犬",
+    "指示犬",
+    "Pointer"
+   ],
+   "species": "dog",
+   "summary": "嗅觉与指示本能强的猎犬，精力旺盛。 体型：大型；常见寿命：12–14 年。",
+   "signs": [
+    "髋关节问题",
+    "皮肤问题",
+    "耳道问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "大量户外运动",
+    "训练",
+    "控重"
+   ],
+   "dont": [
+    "不要缺乏运动",
+    "不要忽略耳部异常"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/German_Shorthaired_Pointer",
+   "ref": "德国短毛指示犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-setter_irish",
+   "cat": "品种",
+   "title": "爱尔兰雪达犬",
+   "aliases": [
+    "爱尔兰雪达犬",
+    "爱尔兰雪达",
+    "Irish Setter"
+   ],
+   "species": "dog",
+   "summary": "红棕长毛、性格开朗的猎犬。 体型：大型；常见寿命：11–15 年。",
+   "signs": [
+    "髋关节问题",
+    "胃扭转",
+    "皮肤问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "充足运动",
+    "梳毛",
+    "分餐"
+   ],
+   "dont": [
+    "饭后不要剧烈运动",
+    "不要忽略腹部胀痛"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Irish_Setter",
+   "ref": "爱尔兰雪达犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-bloodhound",
+   "cat": "品种",
+   "title": "寻血猎犬",
+   "aliases": [
+    "寻血猎犬",
+    "寻血",
+    "Bloodhound"
+   ],
+   "species": "dog",
+   "summary": "嗅觉极强、性格温顺的大型猎犬，耳朵长。 体型：大型；常见寿命：10–12 年。",
+   "signs": [
+    "耳道感染",
+    "胃扭转",
+    "髋关节问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "耳道清洁",
+    "分餐",
+    "控重"
+   ],
+   "dont": [
+    "不要忽略耳臭",
+    "饭后不要剧烈活动"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Bloodhound",
+   "ref": "寻血猎犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-basenji",
+   "cat": "品种",
+   "title": "巴仙吉犬",
+   "aliases": [
+    "巴仙吉犬",
+    "巴仙吉",
+    "Basenji"
+   ],
+   "species": "dog",
+   "summary": "不爱吠叫的古老犬种，爱干净像猫。 体型：小型；常见寿命：12–16 年。",
+   "signs": [
+    "遗传性肾病（Fanconi）",
+    "髌骨脱位",
+    "眼疾"
+   ],
+   "red_flags": [],
+   "do": [
+    "定期肾功能检查",
+    "规律运动",
+    "清理被毛"
+   ],
+   "dont": [
+    "不要忽略多饮多尿",
+    "不要认为『不叫』就没有需求"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Basenji",
+   "ref": "巴仙吉犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-xh_terrier",
+   "cat": "品种",
+   "title": "西藏梗/拉萨犬类",
+   "aliases": [
+    "西藏梗/拉萨犬类",
+    "藏梗",
+    "拉萨犬"
+   ],
+   "species": "dog",
+   "summary": "长毛小型伴侣犬，独立温顺，被毛需梳理。 体型：小型；常见寿命：12–16 年。",
+   "signs": [
+    "眼部疾病",
+    "关节问题",
+    "皮肤问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "定期梳毛与眼部清洁",
+    "控重",
+    "适量运动"
+   ],
+   "dont": [
+    "不要忽略流泪与眼红",
+    "不要让被毛打结遮眼"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": null,
+   "ref": "西藏梗/拉萨犬类品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-lhasa",
+   "cat": "品种",
+   "title": "拉萨犬",
+   "aliases": [
+    "拉萨犬",
+    "拉萨",
+    "Lhasa Apso"
+   ],
+   "species": "dog",
+   "summary": "长毛覆盖的古老伴侣犬，警觉独立。 体型：小型；常见寿命：12–15 年。",
+   "signs": [
+    "眼部问题",
+    "皮肤问题",
+    "肾发育不良风险"
+   ],
+   "red_flags": [],
+   "do": [
+    "眼部清洁",
+    "梳毛",
+    "定期体检"
+   ],
+   "dont": [
+    "不要忽略眼部分泌物",
+    "不要让被毛遮眼"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Lhasa_Apso",
+   "ref": "拉萨犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-american_bulldog",
+   "cat": "品种",
+   "title": "美国恶霸犬",
+   "aliases": [
+    "美国恶霸犬",
+    "恶霸",
+    "American Bully"
+   ],
+   "species": "dog",
+   "summary": "体格结实、对家人温和的伴侣犬，需稳定社会化。 体型：中型；常见寿命：10–13 年。",
+   "signs": [
+    "髋关节问题",
+    "皮肤褶皱感染",
+    "呼吸问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "从小社会化",
+    "保持凉爽",
+    "控重"
+   ],
+   "dont": [
+    "高温天不要剧烈活动",
+    "不要忽略呼吸杂音"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/American_Bully",
+   "ref": "美国恶霸犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-dogo_argentino",
+   "cat": "品种",
+   "title": "阿根廷杜高犬",
+   "aliases": [
+    "阿根廷杜高犬",
+    "杜高",
+    "Dogo Argentino"
+   ],
+   "species": "dog",
+   "summary": "白色短毛猎犬，力量强、需要严格训练。 体型：大型；常见寿命：9–12 年。",
+   "signs": [
+    "髋关节问题",
+    "听力问题（白毛相关）",
+    "皮肤过敏"
+   ],
+   "red_flags": [],
+   "do": [
+    "早期社会化与训练",
+    "控重",
+    "皮肤护理"
+   ],
+   "dont": [
+    "不要让未受训犬与陌生犬无监督接触",
+    "不要忽略皮肤红肿"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Dogo_Argentino",
+   "ref": "阿根廷杜高犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-beauceron",
+   "cat": "品种",
+   "title": "博斯隆犬",
+   "aliases": [
+    "博斯隆犬",
+    "博斯隆",
+    "Beauceron"
+   ],
+   "species": "dog",
+   "summary": "法国大型牧羊犬，聪明警觉，需要运动与任务。 体型：大型；常见寿命：10–12 年。",
+   "signs": [
+    "髋关节问题",
+    "胃扭转",
+    "眼疾"
+   ],
+   "red_flags": [],
+   "do": [
+    "运动与训练",
+    "分餐",
+    "定期体检"
+   ],
+   "dont": [
+    "饭后不要剧烈运动",
+    "不要忽略步态异常"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Beauceron",
+   "ref": "博斯隆犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-briard",
+   "cat": "品种",
+   "title": "布里牧羊犬",
+   "aliases": [
+    "布里牧羊犬",
+    "布里",
+    "Briard"
+   ],
+   "species": "dog",
+   "summary": "长毛大型牧羊犬，忠诚稳重。 体型：大型；常见寿命：10–12 年。",
+   "signs": [
+    "髋关节问题",
+    "胃扭转",
+    "眼疾"
+   ],
+   "red_flags": [],
+   "do": [
+    "大量梳毛",
+    "分餐",
+    "运动"
+   ],
+   "dont": [
+    "不要让长毛打结",
+    "饭后不要剧烈活动"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Briard",
+   "ref": "布里牧羊犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-portuguese_water",
+   "cat": "品种",
+   "title": "葡萄牙水犬",
+   "aliases": [
+    "葡萄牙水犬",
+    "葡水",
+    "Portuguese Water Dog"
+   ],
+   "species": "dog",
+   "summary": "水性卷毛犬，聪明活泼，需要运动。 体型：中型；常见寿命：11–13 年。",
+   "signs": [
+    "髋关节问题",
+    "眼疾",
+    "毛发护理"
+   ],
+   "red_flags": [],
+   "do": [
+    "定期修剪梳毛",
+    "运动",
+    "眼病筛查"
+   ],
+   "dont": [
+    "不要把被毛剃光暴晒",
+    "不要忽略耳部潮湿"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Portuguese_Water_Dog",
+   "ref": "葡萄牙水犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-lagotto",
+   "cat": "品种",
+   "title": "拉戈托罗马涅罗犬",
+   "aliases": [
+    "拉戈托罗马涅罗犬",
+    "拉戈托",
+    "Lagotto"
+   ],
+   "species": "dog",
+   "summary": "卷毛寻松露犬，友好活跃。 体型：中型；常见寿命：14–16 年。",
+   "signs": [
+    "髋关节问题",
+    "癫痫",
+    "眼疾"
+   ],
+   "red_flags": [],
+   "do": [
+    "规律运动与嗅闻",
+    "梳毛",
+    "定期体检"
+   ],
+   "dont": [
+    "不要忽略抽搐",
+    "不要让耳道潮湿"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Lagotto_Romagnolo",
+   "ref": "拉戈托罗马涅罗犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-kuvasz",
+   "cat": "品种",
+   "title": "库瓦兹犬",
+   "aliases": [
+    "库瓦兹犬",
+    "库瓦兹",
+    "Kuvasz"
+   ],
+   "species": "dog",
+   "summary": "匈牙利白色护卫犬，独立忠诚。 体型：大型；常见寿命：10–12 年。",
+   "signs": [
+    "髋关节问题",
+    "耳道问题",
+    "胃扭转"
+   ],
+   "red_flags": [],
+   "do": [
+    "早期社会化",
+    "分餐",
+    "耳道护理"
+   ],
+   "dont": [
+    "不要放任护卫本能",
+    "饭后不要剧烈活动"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Kuvasz",
+   "ref": "库瓦兹犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-greater_swiss",
+   "cat": "品种",
+   "title": "大瑞士山地犬",
+   "aliases": [
+    "大瑞士山地犬",
+    "大瑞士",
+    "Greater Swiss Mountain Dog"
+   ],
+   "species": "dog",
+   "summary": "温和强壮的山地犬，寿命偏短。 体型：大型；常见寿命：8–11 年。",
+   "signs": [
+    "胃扭转",
+    "髋关节问题",
+    "眼疾"
+   ],
+   "red_flags": [],
+   "do": [
+    "分餐、饭后静息",
+    "控重",
+    "定期体检"
+   ],
+   "dont": [
+    "饭后不要剧烈运动",
+    "不要忽略跛行"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Greater_Swiss_Mountain_Dog",
+   "ref": "大瑞士山地犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-pyrenees",
+   "cat": "品种",
+   "title": "大白熊犬",
+   "aliases": [
+    "大白熊犬",
+    "大白熊",
+    "Great Pyrenees"
+   ],
+   "species": "dog",
+   "summary": "白色巨型护卫犬，温和沉稳。 体型：巨型；常见寿命：10–12 年。",
+   "signs": [
+    "髋关节问题",
+    "胃扭转",
+    "热应激"
+   ],
+   "red_flags": [],
+   "do": [
+    "凉爽环境",
+    "分餐",
+    "大量梳毛"
+   ],
+   "dont": [
+    "高温天不要剧烈活动",
+    "饭后不要剧烈运动"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Great_Pyrenees",
+   "ref": "大白熊犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-bearded_collie",
+   "cat": "品种",
+   "title": "长须牧羊犬",
+   "aliases": [
+    "长须牧羊犬",
+    "长须",
+    "Bearded Collie"
+   ],
+   "species": "dog",
+   "summary": "长毛活泼的牧羊犬，性格开朗。 体型：中型；常见寿命：12–14 年。",
+   "signs": [
+    "髋关节问题",
+    "眼疾",
+    "皮肤问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "大量梳毛",
+    "运动",
+    "眼病筛查"
+   ],
+   "dont": [
+    "不要让长毛打结",
+    "不要长期无聊"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Bearded_Collie",
+   "ref": "长须牧羊犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-borzoi",
+   "cat": "品种",
+   "title": "俄罗斯猎狼犬",
+   "aliases": [
+    "俄罗斯猎狼犬",
+    "猎狼",
+    "Borzoi"
+   ],
+   "species": "dog",
+   "summary": "身细腿长的视觉猎犬，安静优雅。 体型：大型；常见寿命：10–12 年。",
+   "signs": [
+    "胃扭转",
+    "髋关节问题",
+    "心脏问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "分餐",
+    "适度运动",
+    "定期体检"
+   ],
+   "dont": [
+    "饭后不要剧烈奔跑",
+    "不要忽略心脏异常"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Borzoi",
+   "ref": "俄罗斯猎狼犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-greyhound",
+   "cat": "品种",
+   "title": "灵缇",
+   "aliases": [
+    "灵缇",
+    "格力犬",
+    "Greyhound"
+   ],
+   "species": "dog",
+   "summary": "速度极快的视觉猎犬，安静亲人。 体型：大型；常见寿命：10–14 年。",
+   "signs": [
+    "胃扭转",
+    "骨关节问题",
+    "麻醉敏感（个体差异）"
+   ],
+   "red_flags": [],
+   "do": [
+    "分餐、饭后静息",
+    "温和运动",
+    "就医时告知犬种"
+   ],
+   "dont": [
+    "饭后不要剧烈运动",
+    "不要忽略腹部胀痛"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Greyhound",
+   "ref": "灵缇品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-whippet",
+   "cat": "品种",
+   "title": "惠比特犬",
+   "aliases": [
+    "惠比特犬",
+    "惠比特",
+    "Whippet"
+   ],
+   "species": "dog",
+   "summary": "小号灵缇，安静敏捷，适合室内。 体型：中小型；常见寿命：12–15 年。",
+   "signs": [
+    "胃扭转",
+    "关节问题",
+    "怕冷"
+   ],
+   "red_flags": [],
+   "do": [
+    "保暖",
+    "分餐",
+    "适度奔跑"
+   ],
+   "dont": [
+    "寒冷天不要久留户外",
+    "饭后不要剧烈运动"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Whippet",
+   "ref": "惠比特犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-saluki",
+   "cat": "品种",
+   "title": "萨路基犬",
+   "aliases": [
+    "萨路基犬",
+    "萨路基",
+    "Saluki"
+   ],
+   "species": "dog",
+   "summary": "古老的视觉猎犬，独立优雅。 体型：大型；常见寿命：12–16 年。",
+   "signs": [
+    "髋关节问题",
+    "心脏问题",
+    "怕冷"
+   ],
+   "red_flags": [],
+   "do": [
+    "保暖",
+    "适度运动",
+    "定期体检"
+   ],
+   "dont": [
+    "不要强迫召回式训练",
+    "不要忽略心脏异常"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Saluki",
+   "ref": "萨路基犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-jack_russell",
+   "cat": "品种",
+   "title": "杰克罗素梗",
+   "aliases": [
+    "杰克罗素梗",
+    "杰克罗素",
+    "Jack Russell"
+   ],
+   "species": "dog",
+   "summary": "精力旺盛的小型梗犬，聪明爱跳。 体型：小型；常见寿命：13–16 年。",
+   "signs": [
+    "髌骨脱位",
+    "聋（部分个体）",
+    "活动量不足导致破坏"
+   ],
+   "red_flags": [],
+   "do": [
+    "大量运动与脑力游戏",
+    "早期训练",
+    "控重"
+   ],
+   "dont": [
+    "不要缺少运动",
+    "不要忽略听力问题"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Jack_Russell_Terrier",
+   "ref": "杰克罗素梗品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-cairn_terrier",
+   "cat": "品种",
+   "title": "凯恩梗",
+   "aliases": [
+    "凯恩梗",
+    "凯恩",
+    "Cairn Terrier"
+   ],
+   "species": "dog",
+   "summary": "活泼独立的小型梗犬。 体型：小型；常见寿命：12–16 年。",
+   "signs": [
+    "皮肤过敏",
+    "髌骨脱位",
+    "眼部问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "梳毛",
+    "运动与训练",
+    "控重"
+   ],
+   "dont": [
+    "不要忽略瘙痒",
+    "不要让被毛打结"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Cairn_Terrier",
+   "ref": "凯恩梗品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-scottish_terrier",
+   "cat": "品种",
+   "title": "苏格兰梗",
+   "aliases": [
+    "苏格兰梗",
+    "苏梗",
+    "Scottish Terrier"
+   ],
+   "species": "dog",
+   "summary": "短腿长身的小型梗犬，独立沉稳。 体型：小型；常见寿命：11–14 年。",
+   "signs": [
+    "膀胱肿瘤风险",
+    "皮肤问题",
+    "膝关节问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "定期体检与泌尿检查",
+    "梳毛",
+    "控重"
+   ],
+   "dont": [
+    "不要忽略血尿",
+    "不要让其跳高处"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Scottish_Terrier",
+   "ref": "苏格兰梗品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-bull_terrier",
+   "cat": "品种",
+   "title": "牛头梗",
+   "aliases": [
+    "牛头梗",
+    "牛头梗",
+    "Bull Terrier"
+   ],
+   "species": "dog",
+   "summary": "蛋形头的活泼梗犬，需稳定训练。 体型：中型；常见寿命：10–14 年。",
+   "signs": [
+    "心脏问题",
+    "皮肤过敏",
+    "聋"
+   ],
+   "red_flags": [],
+   "do": [
+    "定期心脏检查",
+    "皮肤护理",
+    "社会化训练"
+   ],
+   "dont": [
+    "不要忽略皮肤红肿",
+    "不要让未受训犬无监督接触"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Bull_Terrier",
+   "ref": "牛头梗品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-boston_terrier",
+   "cat": "品种",
+   "title": "波士顿梗",
+   "aliases": [
+    "波士顿梗",
+    "波士顿梗",
+    "Boston Terrier"
+   ],
+   "species": "dog",
+   "summary": "短头小型犬，友善整洁，怕热。 体型：小型；常见寿命：11–15 年。",
+   "signs": [
+    "短头呼吸问题",
+    "眼部问题",
+    "心脏杂音"
+   ],
+   "red_flags": [],
+   "do": [
+    "凉爽环境",
+    "眼部护理",
+    "控重"
+   ],
+   "dont": [
+    "高温天不要外出",
+    "不要忽略呼吸杂音"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Boston_Terrier",
+   "ref": "波士顿梗品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-belgian_malinois",
+   "cat": "品种",
+   "title": "比利时马林诺斯犬",
+   "aliases": [
+    "比利时马林诺斯犬",
+    "马犬",
+    "Malinois"
+   ],
+   "species": "dog",
+   "summary": "极高驱力的工作犬，需要专业训练与任务。 体型：大型；常见寿命：10–14 年。",
+   "signs": [
+    "髋关节问题",
+    "活动量不足导致行为问题",
+    "胃扭转"
+   ],
+   "red_flags": [],
+   "do": [
+    "大量运动与工作任务",
+    "专业训练",
+    "分餐"
+   ],
+   "dont": [
+    "不要作为普通家庭犬随意养",
+    "不要忽视其工作需求"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Malinois_dog",
+   "ref": "比利时马林诺斯犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-tibetan_mastiff",
+   "cat": "品种",
+   "title": "藏獒",
+   "aliases": [
+    "藏獒",
+    "藏獒",
+    "Tibetan Mastiff"
+   ],
+   "species": "dog",
+   "summary": "高原巨型护卫犬，独立威严。 体型：巨型；常见寿命：10–12 年。",
+   "signs": [
+    "髋关节问题",
+    "热应激",
+    "皮肤问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "凉爽环境",
+    "早期社会化",
+    "控重"
+   ],
+   "dont": [
+    "高温天不要剧烈活动",
+    "不要放任护卫本能"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Tibetan_Mastiff",
+   "ref": "藏獒品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-dog-xolo",
+   "cat": "品种",
+   "title": "墨西哥无毛犬",
+   "aliases": [
+    "墨西哥无毛犬",
+    "无毛犬",
+    "Xoloitzcuintli"
+   ],
+   "species": "dog",
+   "summary": "古老的无毛/短毛犬种，性格安静。 体型：中小型；常见寿命：13–18 年。",
+   "signs": [
+    "皮肤问题",
+    "牙齿问题",
+    "怕冷"
+   ],
+   "red_flags": [],
+   "do": [
+    "保暖",
+    "皮肤清洁",
+    "口腔护理"
+   ],
+   "dont": [
+    "不要暴晒",
+    "不要忽略牙齿问题"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Mexican_Hairless_dog",
+   "ref": "墨西哥无毛犬品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-devon_rex",
+   "cat": "品种",
+   "title": "德文卷毛猫",
+   "aliases": [
+    "德文卷毛猫",
+    "德文卷毛",
+    "Devon Rex"
+   ],
+   "species": "cat",
+   "summary": "大耳卷毛的活泼猫种，粘人爱攀爬。 体型：小型；常见寿命：12–16 年。",
+   "signs": [
+    "皮肤油脂与耳垢",
+    "心脏问题",
+    "怕冷"
+   ],
+   "red_flags": [],
+   "do": [
+    "定期清洁皮肤与耳道",
+    "保暖",
+    "心脏筛查"
+   ],
+   "dont": [
+    "不要让皮肤长期不洁",
+    "不要忽略心脏异常"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Devon_Rex",
+   "ref": "德文卷毛猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-cornish_rex",
+   "cat": "品种",
+   "title": "柯尼斯卷毛猫",
+   "aliases": [
+    "柯尼斯卷毛猫",
+    "柯尼斯卷毛",
+    "Cornish Rex"
+   ],
+   "species": "cat",
+   "summary": "短卷毛的纤细猫种，活泼亲人。 体型：小型；常见寿命：12–16 年。",
+   "signs": [
+    "皮肤油脂",
+    "怕冷",
+    "心脏问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "保暖",
+    "皮肤护理",
+    "心脏筛查"
+   ],
+   "dont": [
+    "不要在寒冷环境久留",
+    "不要忽略皮肤异常"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Cornish_Rex",
+   "ref": "柯尼斯卷毛猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-abyssinian",
+   "cat": "品种",
+   "title": "阿比西尼亚猫",
+   "aliases": [
+    "阿比西尼亚猫",
+    "阿比",
+    "Abyssinian"
+   ],
+   "species": "cat",
+   "summary": "短毛野性花纹的活泼猫种，精力旺盛。 体型：中型；常见寿命：12–16 年。",
+   "signs": [
+    "牙龈炎/牙周病",
+    "肾淀粉样变",
+    "心脏问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "口腔护理",
+    "定期肾检",
+    "互动运动"
+   ],
+   "dont": [
+    "不要忽略口臭与牙龈红肿",
+    "不要长时间无聊"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Abyssinian_cat",
+   "ref": "阿比西尼亚猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-somali",
+   "cat": "品种",
+   "title": "索马里猫",
+   "aliases": [
+    "索马里猫",
+    "索马里",
+    "Somali"
+   ],
+   "species": "cat",
+   "summary": "阿比的长毛版，聪明活跃。 体型：中型；常见寿命：12–16 年。",
+   "signs": [
+    "牙龈炎",
+    "肾问题",
+    "毛球"
+   ],
+   "red_flags": [],
+   "do": [
+    "口腔护理",
+    "梳毛",
+    "定期体检"
+   ],
+   "dont": [
+    "不要忽略口臭",
+    "不要让长毛打结"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Somali_cat",
+   "ref": "索马里猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-russian_blue",
+   "cat": "品种",
+   "title": "俄罗斯蓝猫",
+   "aliases": [
+    "俄罗斯蓝猫",
+    "俄蓝",
+    "Russian Blue"
+   ],
+   "species": "cat",
+   "summary": "短毛银灰、性格安静内向的猫种，寿命较长。 体型：中型；常见寿命：15–20 年。",
+   "signs": [
+    "肥胖倾向",
+    "相对遗传病少"
+   ],
+   "red_flags": [],
+   "do": [
+    "控重",
+    "安静环境",
+    "规律体检"
+   ],
+   "dont": [
+    "不要过度打扰",
+    "不要过量喂食"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Russian_Blue",
+   "ref": "俄罗斯蓝猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-burmese",
+   "cat": "品种",
+   "title": "缅甸猫",
+   "aliases": [
+    "缅甸猫",
+    "缅甸猫",
+    "Burmese"
+   ],
+   "species": "cat",
+   "summary": "圆润短毛、极其粘人的猫种。 体型：中型；常见寿命：14–18 年。",
+   "signs": [
+    "糖尿病倾向",
+    "心脏问题",
+    "口炎"
+   ],
+   "red_flags": [],
+   "do": [
+    "控重与饮食管理",
+    "口腔护理",
+    "定期体检"
+   ],
+   "dont": [
+    "不要忽略多饮多尿",
+    "不要忽略牙龈炎"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Burmese_cat",
+   "ref": "缅甸猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-tonkinese",
+   "cat": "品种",
+   "title": "东奇尼猫",
+   "aliases": [
+    "东奇尼猫",
+    "东奇尼",
+    "Tonkinese"
+   ],
+   "species": "cat",
+   "summary": "暹罗与缅因短毛混血，活泼粘人。 体型：中型；常见寿命：12–16 年。",
+   "signs": [
+    "口炎",
+    "心脏问题",
+    "眼部问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "口腔护理",
+    "定期体检",
+    "互动"
+   ],
+   "dont": [
+    "不要忽略口臭",
+    "不要长时间独处"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Tonkinese_cat",
+   "ref": "东奇尼猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-turkish_angora",
+   "cat": "品种",
+   "title": "土耳其安哥拉猫",
+   "aliases": [
+    "土耳其安哥拉猫",
+    "安哥拉",
+    "Turkish Angora"
+   ],
+   "species": "cat",
+   "summary": "长毛优雅、活泼好动，白色个体需注意听力。 体型：中型；常见寿命：12–18 年。",
+   "signs": [
+    "听力问题（白猫）",
+    "心脏问题",
+    "毛球"
+   ],
+   "red_flags": [],
+   "do": [
+    "梳毛",
+    "听力观察",
+    "心脏筛查"
+   ],
+   "dont": [
+    "不要忽略对呼唤无反应",
+    "不要让长毛打结"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Turkish_Angora",
+   "ref": "土耳其安哥拉猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-turkish_van",
+   "cat": "品种",
+   "title": "土耳其梵猫",
+   "aliases": [
+    "土耳其梵猫",
+    "梵猫",
+    "Turkish Van"
+   ],
+   "species": "cat",
+   "summary": "爱水、白身带色斑的长毛猫。 体型：中大型；常见寿命：12–17 年。",
+   "signs": [
+    "心脏问题",
+    "皮肤问题",
+    "毛球"
+   ],
+   "red_flags": [],
+   "do": [
+    "梳毛",
+    "心脏筛查",
+    "皮肤观察"
+   ],
+   "dont": [
+    "不要忽略心脏异常",
+    "不要让毛打结"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Turkish_Van",
+   "ref": "土耳其梵猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-norwegian_forest",
+   "cat": "品种",
+   "title": "挪威森林猫",
+   "aliases": [
+    "挪威森林猫",
+    "挪威森林",
+    "Norwegian Forest"
+   ],
+   "species": "cat",
+   "summary": "长毛大型猫种，适应寒冷、性格温和。 体型：大型；常见寿命：14–16 年。",
+   "signs": [
+    "肥厚型心肌病（HCM）",
+    "髋关节问题",
+    "毛球"
+   ],
+   "red_flags": [],
+   "do": [
+    "定期心脏筛查",
+    "大量梳毛",
+    "控重"
+   ],
+   "dont": [
+    "不要忽略心脏检查",
+    "不要忽略毛球"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Norwegian_Forest_cat",
+   "ref": "挪威森林猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-siberian",
+   "cat": "品种",
+   "title": "西伯利亚森林猫",
+   "aliases": [
+    "西伯利亚森林猫",
+    "西伯利亚猫",
+    "Siberian"
+   ],
+   "species": "cat",
+   "summary": "俄罗斯长毛大型猫，亲人健壮。 体型：大型；常见寿命：12–18 年。",
+   "signs": [
+    "心脏问题",
+    "髋关节问题",
+    "毛球"
+   ],
+   "red_flags": [],
+   "do": [
+    "心脏筛查",
+    "梳毛",
+    "控重"
+   ],
+   "dont": [
+    "不要忽略心脏异常",
+    "不要忽略毛球"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Siberian_cat",
+   "ref": "西伯利亚森林猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-egyptian_mau",
+   "cat": "品种",
+   "title": "埃及猫",
+   "aliases": [
+    "埃及猫",
+    "埃及猫",
+    "Egyptian Mau"
+   ],
+   "species": "cat",
+   "summary": "斑点短毛、最快的家猫之一，敏感活泼。 体型：中型；常见寿命：12–16 年。",
+   "signs": [
+    "心脏问题",
+    "口炎",
+    "怕生"
+   ],
+   "red_flags": [],
+   "do": [
+    "安静环境与互动",
+    "口腔护理",
+    "心脏筛查"
+   ],
+   "dont": [
+    "不要强抱敏感个体",
+    "不要忽略口臭"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Egyptian_Mau",
+   "ref": "埃及猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-ragamuffin",
+   "cat": "品种",
+   "title": "拉格玛芬猫",
+   "aliases": [
+    "拉格玛芬猫",
+    "拉格玛芬",
+    "Ragamuffin"
+   ],
+   "species": "cat",
+   "summary": "长毛亲人的大型猫种，性格温顺。 体型：大型；常见寿命：12–16 年。",
+   "signs": [
+    "心脏问题",
+    "毛球",
+    "肥胖"
+   ],
+   "red_flags": [],
+   "do": [
+    "梳毛",
+    "控重",
+    "心脏筛查"
+   ],
+   "dont": [
+    "不要忽略体重增长",
+    "不要让长毛打结"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Ragamuffin_cat",
+   "ref": "拉格玛芬猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-himalayan",
+   "cat": "品种",
+   "title": "喜马拉雅猫",
+   "aliases": [
+    "喜马拉雅猫",
+    "喜马拉雅",
+    "Himalayan"
+   ],
+   "species": "cat",
+   "summary": "波斯与暹罗特征的长毛重点色猫，扁脸。 体型：中型；常见寿命：12–16 年。",
+   "signs": [
+    "短头呼吸问题",
+    "泪痕",
+    "多囊肾"
+   ],
+   "red_flags": [],
+   "do": [
+    "面部清洁",
+    "凉爽环境",
+    "肾脏筛查"
+   ],
+   "dont": [
+    "高温天不要剧烈活动",
+    "不要忽略呼吸杂音"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Himalayan_cat",
+   "ref": "喜马拉雅猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-chartreux",
+   "cat": "品种",
+   "title": "沙特尔猫",
+   "aliases": [
+    "沙特尔猫",
+    "沙特尔",
+    "Chartreux"
+   ],
+   "species": "cat",
+   "summary": "蓝灰短毛、性格安静的猫种。 体型：中型；常见寿命：12–15 年。",
+   "signs": [
+    "髌骨脱位",
+    "口炎",
+    "心脏问题"
+   ],
+   "red_flags": [],
+   "do": [
+    "控重",
+    "口腔护理",
+    "关节观察"
+   ],
+   "dont": [
+    "不要忽略跛行",
+    "不要忽略口臭"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Chartreux",
+   "ref": "沙特尔猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-japanese_bobtail",
+   "cat": "品种",
+   "title": "日本短尾猫",
+   "aliases": [
+    "日本短尾猫",
+    "短尾猫",
+    "Japanese Bobtail"
+   ],
+   "species": "cat",
+   "summary": "短尾的活泼猫种，性格外向。 体型：中型；常见寿命：12–16 年。",
+   "signs": [
+    "心脏问题",
+    "口炎",
+    "相对健康"
+   ],
+   "red_flags": [],
+   "do": [
+    "互动运动",
+    "口腔护理",
+    "定期体检"
+   ],
+   "dont": [
+    "不要忽略口臭",
+    "不要长时间独处"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Japanese_Bobtail",
+   "ref": "日本短尾猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  },
+  {
+   "id": "breed-cat-manx",
+   "cat": "品种",
+   "title": "马恩岛猫",
+   "aliases": [
+    "马恩岛猫",
+    "马恩岛猫",
+    "Manx"
+   ],
+   "species": "cat",
+   "summary": "短尾或无尾的猫种，需注意脊椎问题。 体型：中型；常见寿命：12–15 年。",
+   "signs": [
+    "马恩岛综合征（脊柱）",
+    "关节问题",
+    "便秘"
+   ],
+   "red_flags": [],
+   "do": [
+    "观察排便与步态",
+    "控重",
+    "关节护理"
+   ],
+   "dont": [
+    "不要忽略后肢无力",
+    "不要忽略便秘"
+   ],
+   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
+   "url": "https://en.wikipedia.org/wiki/Manx_cat",
+   "ref": "马恩岛猫品种标准与常见遗传易感",
+   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+  }
+ ]
+}

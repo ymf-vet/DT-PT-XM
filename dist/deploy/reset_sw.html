@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>reset service worker</title>
+<script>
+  // 内网实测：清掉旧版 Web 资源缓存，确保加载到刚上传的 main.dart.js。
+  Promise.all([
+    navigator.serviceWorker && navigator.serviceWorker.getRegistrations
+      ? navigator.serviceWorker.getRegistrations().then(function (rs) {
+          return Promise.all(rs.map(function (r) { return r.unregister(); }));
+        })
+      : Promise.resolve(),
+    window.caches && caches.keys
+      ? caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); })
+      : Promise.resolve()
+  ]).then(function () {
+    document.title = 'service worker cleared';
+  });
+</script>
+<p>service worker / cache cleared</p>

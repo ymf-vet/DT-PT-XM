@@ -1,0 +1,1144 @@
+{
+  "version": "exam-preview-0.1.0",
+  "disclaimer": "非官方执业兽医考试模拟预览；题目由内置养宠知识库改写，仅供学习与复习，不替代真题、诊断或执业兽医意见。",
+  "questions": [
+    {
+      "id": "exam-fpl",
+      "category": "传染病",
+      "prompt": "关于「猫瘟（猫泛白细胞减少症 FPV）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "每天大量运动",
+        "观察排便与步态",
+        "立刻就医（需隔离、补液）",
+        "定期大量梳毛"
+      ],
+      "answer": 2,
+      "explain": "猫泛白细胞减少症病毒（FPV，与犬细小同属食肉动物原细小病毒）传染性强，幼猫死亡率高；疫苗可防。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/食肉动物原细小病毒）",
+      "ref": "fpl"
+    },
+    {
+      "id": "exam-vaccine",
+      "category": "养护",
+      "prompt": "关于「疫苗」，下列哪项是该条目的建议做法？",
+      "options": [
+        "四脚着地时奖励",
+        "把零食计入日粮",
+        "提前考察寄养环境",
+        "按兽医程序接种，带免疫本"
+      ],
+      "answer": 3,
+      "explain": "疫苗是预防猫瘟、犬细小、犬瘟热、狂犬病等重病的关键；幼宠按程序首免，成宠定期加强。（依据：传染病常识）",
+      "ref": "vaccine"
+    },
+    {
+      "id": "exam-breed-dog-labrador",
+      "category": "品种",
+      "prompt": "关于「拉布拉多寻回犬」，下列哪项是该条目的建议做法？",
+      "options": [
+        "立即急诊",
+        "必须由兽医评估后使用",
+        "定期修剪梳毛",
+        "严格控制食量、保持体况评分理想带"
+      ],
+      "answer": 3,
+      "explain": "性格温顺友善、聪明易训，是最常见的家庭犬之一；食欲旺盛、易发胖。 体型：中大型；常见寿命：10–12 年。（依据：品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）｜https://en.wikipedia.org/wiki/Labrador_Retriever）",
+      "ref": "breed-dog-labrador"
+    },
+    {
+      "id": "exam-flea",
+      "category": "寄生虫",
+      "prompt": "关于「跳蚤」，下列哪项是该条目的建议做法？",
+      "options": [
+        "少食多餐、喂后保持直立",
+        "就医检查口腔与腹部",
+        "按颜色行动，不跨级",
+        "按体重选正规驱虫药（滴剂/口服）"
+      ],
+      "answer": 3,
+      "explain": "跳蚤是吸血外寄生虫，可致瘙痒、过敏性皮炎，也是绦虫的中间宿主。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/蚤）",
+      "ref": "flea"
+    },
+    {
+      "id": "exam-heatstroke",
+      "category": "急症",
+      "prompt": "关于「中暑 / 热应激」，下列哪项是该条目的建议做法？",
+      "options": [
+        "立刻移到阴凉通风处，用常温湿毛巾敷全身、风扇吹，尽快送医",
+        "立即就医",
+        "尽早就医评估",
+        "定期用体况评分与体重双轨记录"
+      ],
+      "answer": 0,
+      "explain": "高温高湿环境下散热失败可致中暑；短头犬猫、肥胖、心肺病风险更高。中暑是急症。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/中暑）",
+      "ref": "heatstroke"
+    },
+    {
+      "id": "exam-acetaminophen",
+      "category": "毒物",
+      "prompt": "关于「对乙酰氨基酚（扑热息痛 / 泰诺）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "立刻就医",
+        "控制体重、适度运动",
+        "立刻停用并带去宠物医院，带上药盒/成分表",
+        "就医检查耳道/耳镜"
+      ],
+      "answer": 2,
+      "explain": "对乙酰氨基酚是人用退烧止痛药，猫因 UGT 代谢缺陷可致高铁血红蛋白血症，属绝对禁忌；犬少量也可能中毒。（依据：08-药疗 B.7.3）",
+      "ref": "acetaminophen"
+    },
+    {
+      "id": "exam-life-stage_newborn",
+      "category": "生命周期",
+      "prompt": "关于「新生期（0–2 周）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "提供安静温暖、无穿风的窝",
+        "保暖",
+        "观察精神与食欲",
+        "心脏筛查"
+      ],
+      "answer": 0,
+      "explain": "刚出生到睁眼前：只能靠母犬/母猫和主人维持体温、吃到初乳。（依据：通用兽医常识 / MSD Veterinary Manual（英文版）/ 默沙东诊疗手册（人医中文版可参考通用护理）｜https://www.msdvetmanual.com/）",
+      "ref": "life-stage_newborn"
+    },
+    {
+      "id": "exam-pancreatitis",
+      "category": "疾病",
+      "prompt": "关于「胰腺炎」，下列哪项是该条目的建议做法？",
+      "options": [
+        "尽早就医（补液、止痛、止吐需兽医）",
+        "保持空气清新，避免烟味/粉尘",
+        "先把宠物移开、开窗通风（别用吸尘器）",
+        "与兽医共同评估生活质量"
+      ],
+      "answer": 0,
+      "explain": "胰腺炎是胰腺自身消化引起的炎症，常见于高脂饮食后；表现为呕吐、腹痛、不吃。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/胰腺炎）",
+      "ref": "pancreatitis"
+    },
+    {
+      "id": "exam-vomiting",
+      "category": "症状",
+      "prompt": "关于「呕吐」，下列哪项是该条目的建议做法？",
+      "options": [
+        "立即就医",
+        "记下产品和量，立刻联系兽医",
+        "保持安静、限制活动，尽快送医",
+        "先停食数小时（幼宠除外），少量给水"
+      ],
+      "answer": 3,
+      "explain": "呕吐是常见症状，原因从吃太快到异物、中毒、传染病都有可能；频繁呕吐或伴精神差要就医。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/呕吐）",
+      "ref": "vomiting"
+    },
+    {
+      "id": "exam-obesity",
+      "category": "营养",
+      "prompt": "关于「肥胖与体况评分（BCS）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "尽早就医查耳道与神经",
+        "用镊子贴近皮肤垂直拔出，不要捏碎",
+        "不要长期自行给",
+        "定量喂食、减少零食、增加活动"
+      ],
+      "answer": 3,
+      "explain": "体况评分（BCS 1–9）是判断胖瘦的常用方法；肥胖增加关节、糖尿病、心肺负担。猫减重速度要慢。（依据：12-饲疗 D.1.3.1 / H18）",
+      "ref": "obesity"
+    },
+    {
+      "id": "exam-fear_trauma",
+      "category": "行为",
+      "prompt": "关于「恐惧 / 创伤史（禁洪水法）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "立即急诊",
+        "正规全价日粮",
+        "从远处低强度开始，愿意接近就奖励",
+        "立即就医"
+      ],
+      "answer": 2,
+      "explain": "有恐惧/创伤史的犬猫，训练只能用系统脱敏 + 反条件化；洪水法（强行暴露）禁止。（依据：13-相牧 F.6 G09）",
+      "ref": "fear_trauma"
+    },
+    {
+      "id": "exam-four_colors",
+      "category": "读卡",
+      "prompt": "关于「红 / 黄 / 绿 / 灰 四色」，下列哪项是该条目的建议做法？",
+      "options": [
+        "用药前确认品种/品系风险",
+        "控制体重",
+        "就医评估",
+        "按颜色行动，不跨级"
+      ],
+      "answer": 3,
+      "explain": "红=立刻停用/就医，只显示红线与就医指引；黄=可在家观察/慎做，需复评；绿=按此做；灰=不可信/不适用，数字遮住。（依据：00_设计总纲 §7.2）",
+      "ref": "four_colors"
+    },
+    {
+      "id": "exam-cpv",
+      "category": "传染病",
+      "prompt": "关于「犬细小病毒（CPV）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "尽早就医评估",
+        "就医检查口腔",
+        "立刻就医（通常需住院）",
+        "保留蘑菇样本或拍照"
+      ],
+      "answer": 2,
+      "explain": "犬细小病毒 2 型传染性强，经粪便直接或间接传播；未免疫幼犬症状最重，肠炎型表现为严重呕吐和出血性腹泻。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/犬细小病毒）",
+      "ref": "cpv"
+    },
+    {
+      "id": "exam-deworm",
+      "category": "养护",
+      "prompt": "关于「驱虫（体内外）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "按体重选药、按说明给药",
+        "命中即停并休整",
+        "提高能量与蛋白",
+        "用宠物专用牙膏和牙刷逐步训练刷牙"
+      ],
+      "answer": 0,
+      "explain": "体内外驱虫是常规养护；幼宠更频繁，成宠按产品说明和风险定期。（依据：养护常识）",
+      "ref": "deworm"
+    },
+    {
+      "id": "exam-breed-dog-golden",
+      "category": "品种",
+      "prompt": "关于「金毛寻回犬」，下列哪项是该条目的建议做法？",
+      "options": [
+        "定期梳毛与耳道清洁",
+        "就医确诊",
+        "禁食禁水，尽快就医",
+        "I_CH 不在带内时先调食材结构"
+      ],
+      "answer": 0,
+      "explain": "温顺耐心、亲和力强，适合家庭；被毛浓密，需规律梳理。 体型：大型；常见寿命：10–12 年。（依据：品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）｜https://en.wikipedia.org/wiki/Golden_Retriever）",
+      "ref": "breed-dog-golden"
+    },
+    {
+      "id": "exam-tick",
+      "category": "寄生虫",
+      "prompt": "关于「蜱虫」，下列哪项是该条目的建议做法？",
+      "options": [
+        "每日称重记录",
+        "用镊子贴近皮肤垂直拔出，不要捏碎",
+        "找出并远离过敏原",
+        "提高能量与蛋白"
+      ],
+      "answer": 1,
+      "explain": "蜱虫叮咬可传播多种病原（如巴贝斯虫、莱姆病等），户外草丛是高发地。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/蜱）",
+      "ref": "tick"
+    },
+    {
+      "id": "exam-hypoglycemia",
+      "category": "急症",
+      "prompt": "关于「低血糖」，下列哪项是该条目的建议做法？",
+      "options": [
+        "立刻就医；意识清醒时可涂少量糖水在牙龈上并马上送医",
+        "尽早就医检查",
+        "I_CH 不在带内时先调食材结构",
+        "尽早就医评估"
+      ],
+      "answer": 0,
+      "explain": "幼犬幼猫、糖尿病用药后、长时间不吃可发生低血糖，表现为虚弱、抽搐。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/低血糖）",
+      "ref": "hypoglycemia"
+    },
+    {
+      "id": "exam-chocolate",
+      "category": "毒物",
+      "prompt": "关于「巧克力 / 可可碱」，下列哪项是该条目的建议做法？",
+      "options": [
+        "就医做甲状腺功能检查",
+        "睡前互动玩耍",
+        "记下巧克力种类、大致重量、吃的时间",
+        "就医确诊"
+      ],
+      "answer": 2,
+      "explain": "巧克力含可可碱和咖啡因，犬猫代谢慢，可致呕吐、心率加快、抽搐；黑巧和烘焙巧克力风险最高。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/可可碱）",
+      "ref": "chocolate"
+    },
+    {
+      "id": "exam-life-stage_weaning",
+      "category": "生命周期",
+      "prompt": "关于「断奶期（3–8 周）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "用胸背带代替项圈",
+        "保持安静、头略低",
+        "渐进引入适龄幼宠粮",
+        "移开周围尖锐物，垫软物保护头部，记录发作时长"
+      ],
+      "answer": 2,
+      "explain": "从母乳过渡到固体食物，是消化与行为适应并行的阶段。（依据：通用兽医常识 / MSD Veterinary Manual（英文版）/ 默沙东诊疗手册（人医中文版可参考通用护理）｜https://www.msdvetmanual.com/）",
+      "ref": "life-stage_weaning"
+    },
+    {
+      "id": "exam-ckd",
+      "category": "疾病",
+      "prompt": "关于「猫慢性肾病（CKD）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "从小稳定社会化",
+        "定期查肌酐/SDMA/尿蛋白",
+        "先确定用途再定计划",
+        "立即清洗并就医"
+      ],
+      "answer": 1,
+      "explain": "猫 CKD 是常见老年病，早期多无症状；多喝水、湿粮、控制磷和蛋白是管理重点，需兽医分期。（依据：12-饲疗 D.1.3.1 猫 CKD 专属饲疗参数）",
+      "ref": "ckd"
+    },
+    {
+      "id": "exam-diarrhea",
+      "category": "症状",
+      "prompt": "关于「腹泻」，下列哪项是该条目的建议做法？",
+      "options": [
+        "必须由兽医评估后使用",
+        "猫砂盆数量 n+1、每日清理",
+        "立即急诊",
+        "记录粪便性状（Bristol 评分）"
+      ],
+      "answer": 3,
+      "explain": "腹泻可由换粮太快、吃坏、寄生虫、传染病等引起；带血、带黏液或伴呕吐发热要就医。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/腹泻）",
+      "ref": "diarrhea"
+    },
+    {
+      "id": "exam-taurine",
+      "category": "营养",
+      "prompt": "关于「牛磺酸（猫必需）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "清洁并擦干褶皱",
+        "尽早就医定位原因",
+        "选合格全价猫粮，或按兽医建议补充",
+        "少量误食先观察并联系兽医"
+      ],
+      "answer": 2,
+      "explain": "猫不能自行合成足够牛磺酸，必须从食物获取；缺乏可致视网膜病变和心肌病。（依据：12-饲疗 D.1.3.1 / H04）",
+      "ref": "taurine"
+    },
+    {
+      "id": "exam-separation",
+      "category": "行为",
+      "prompt": "关于「分离焦虑」，下列哪项是该条目的建议做法？",
+      "options": [
+        "口腔护理",
+        "短时间离开→逐渐延长",
+        "保持安静、轻抚喉部",
+        "凉爽环境"
+      ],
+      "answer": 1,
+      "explain": "分离焦虑表现为主人离开后吠叫、破坏、乱尿、过度舔舐；需要渐进式独处训练，不能靠惩罚。（依据：13-相牧 F.5.1）",
+      "ref": "separation"
+    },
+    {
+      "id": "exam-grade",
+      "category": "读卡",
+      "prompt": "关于「置信级 B / C / D」，下列哪项是该条目的建议做法？",
+      "options": [
+        "看依据栏的出处与置信级",
+        "立即清洗并就医",
+        "就医确诊",
+        "选适口与消化率好的日粮"
+      ],
+      "answer": 0,
+      "explain": "B 级可给数值或区间并标出处；C 级只给区间或方向并标“待本地校准”；D 级不出数字只出方向。药疗剂量永不显示。（依据：00_设计总纲 §7.3）",
+      "ref": "grade"
+    },
+    {
+      "id": "exam-cdv",
+      "category": "传染病",
+      "prompt": "关于「犬瘟热（CDV）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "立刻就医",
+        "立刻就医拍片确认位置",
+        "梳毛",
+        "尽早就医"
+      ],
+      "answer": 3,
+      "explain": "犬瘟热是副黏病毒科的单链 RNA 病毒，感染犬科等动物（对家猫无影响）；可致发热、呼吸道、消化道和神经症状。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/犬瘟热）",
+      "ref": "cdv"
+    },
+    {
+      "id": "exam-periodontal",
+      "category": "养护",
+      "prompt": "关于「牙周病 / 口腔护理」，下列哪项是该条目的建议做法？",
+      "options": [
+        "平时放着让猫熟悉",
+        "保暖与少量多餐",
+        "用宠物专用牙膏和牙刷逐步训练刷牙",
+        "按日程逐日提高新粮占比"
+      ],
+      "answer": 2,
+      "explain": "牙菌斑矿化成牙结石后刺激牙龈，发展为牙周炎：口臭、牙龈出血、牙齿松动、疼痛不吃；严重可影响心肾，需定期检查、洁牙和日常刷牙。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/牙周病）",
+      "ref": "periodontal"
+    },
+    {
+      "id": "exam-breed-dog-german_shepherd",
+      "category": "品种",
+      "prompt": "关于「德国牧羊犬」，下列哪项是该条目的建议做法？",
+      "options": [
+        "看到 H 编号就按红线执行",
+        "提前办健康证明",
+        "立刻送医，路上保暖、保持安静",
+        "规律运动与脑力任务"
+      ],
+      "answer": 3,
+      "explain": "聪明忠诚、工作能力强的护卫犬，需要充足运动与训练。 体型：大型；常见寿命：9–13 年。（依据：品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）｜https://en.wikipedia.org/wiki/German_Shepherd_Dog）",
+      "ref": "breed-dog-german_shepherd"
+    },
+    {
+      "id": "exam-ear_mite",
+      "category": "寄生虫",
+      "prompt": "关于「耳螨」，下列哪项是该条目的建议做法？",
+      "options": [
+        "先切断电源（拔插头/关总闸）再靠近",
+        "找出触发点，降低暴露",
+        "按医嘱定期预防",
+        "就医镜检确认，按医嘱用耳药"
+      ],
+      "answer": 3,
+      "explain": "耳螨在耳道内寄生，可致剧烈耳痒、深褐色耳垢；猫更常见，犬猫可互相传染。（依据：寄生虫常识）",
+      "ref": "ear_mite"
+    },
+    {
+      "id": "exam-dehydration",
+      "category": "急症",
+      "prompt": "关于「脱水」，下列哪项是该条目的建议做法？",
+      "options": [
+        "少量多次补水或就医补液",
+        "仅按兽医指示使用",
+        "从小稳定社会化",
+        "立即送急诊"
+      ],
+      "answer": 0,
+      "explain": "呕吐、腹泻、饮水不足可致脱水；皮肤回弹变慢、眼窝凹陷是常见信号。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/脱水）",
+      "ref": "dehydration"
+    },
+    {
+      "id": "exam-xylitol",
+      "category": "毒物",
+      "prompt": "关于「木糖醇」，下列哪项是该条目的建议做法？",
+      "options": [
+        "立刻联系兽医，说明吃了什么、多少",
+        "分餐、饭后避免剧烈运动",
+        "增加饮水、湿粮，减少应激",
+        "定期用体况评分与体重双轨记录"
+      ],
+      "answer": 0,
+      "explain": "木糖醇是常见代糖（无糖口香糖、糕点、部分牙膏），对犬可致急性低血糖和肝损伤；猫的记载较少但仍应避免。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/木糖醇）",
+      "ref": "xylitol"
+    },
+    {
+      "id": "exam-life-stage_socialization",
+      "category": "生命周期",
+      "prompt": "关于「社会化关键期」，下列哪项是该条目的建议做法？",
+      "options": [
+        "高柜加锁",
+        "用逗猫棒代替手",
+        "按程序免疫与驱虫",
+        "用正向方式接触不同人、声音、环境"
+      ],
+      "answer": 3,
+      "explain": "幼年早期对人和环境的正面接触，决定一生的性格底色。（依据：通用兽医常识 / MSD Veterinary Manual（英文版）/ 默沙东诊疗手册（人医中文版可参考通用护理）｜https://www.msdvetmanual.com/）",
+      "ref": "life-stage_socialization"
+    },
+    {
+      "id": "exam-diabetes",
+      "category": "疾病",
+      "prompt": "关于「糖尿病」，下列哪项是该条目的建议做法？",
+      "options": [
+        "严格控量、规律运动",
+        "尽早就医查血糖/尿糖",
+        "少量误食先观察、联系兽医",
+        "控制体重、规律运动"
+      ],
+      "answer": 1,
+      "explain": "糖尿病是胰岛素不足或作用障碍导致的高血糖：多饮、多尿、多食却变瘦；猫多见，需兽医诊断并长期管理饮食、体重和用药。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/糖尿病）",
+      "ref": "diabetes"
+    },
+    {
+      "id": "exam-cough",
+      "category": "症状",
+      "prompt": "关于「咳嗽」，下列哪项是该条目的建议做法？",
+      "options": [
+        "按医嘱定期预防",
+        "尽早就医确诊",
+        "记录咳嗽时间与诱因（运动/兴奋/夜间）",
+        "均衡日粮"
+      ],
+      "answer": 2,
+      "explain": "咳嗽可能来自呼吸道感染、异物、心脏病（尤其老年犬）、气管塌陷等；持续咳嗽要查原因。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/咳嗽）",
+      "ref": "cough"
+    },
+    {
+      "id": "exam-water",
+      "category": "营养",
+      "prompt": "关于「饮水与泌尿健康」，下列哪项是该条目的建议做法？",
+      "options": [
+        "定期大量梳毛",
+        "安静环境与互动",
+        "远离并就医",
+        "干粮→湿粮同步提水"
+      ],
+      "answer": 3,
+      "explain": "猫天生饮水少，干粮为主时易缺水；增加饮水（湿粮、流动水、多水碗）有助于泌尿和肾脏健康。（依据：12-饲疗 D.1.3.1）",
+      "ref": "water"
+    },
+    {
+      "id": "exam-jumping",
+      "category": "行为",
+      "prompt": "关于「扑人 / 跳扑」，下列哪项是该条目的建议做法？",
+      "options": [
+        "分餐、饭后静息、避免大量饮水后运动",
+        "先保证主粮角色占比",
+        "保持安静、头略低",
+        "四脚着地时奖励"
+      ],
+      "answer": 3,
+      "explain": "犬扑人多为寻求关注；正确做法是忽略扑跳、奖励四脚着地，而不是打骂。（依据：13-相牧 F.5.1）",
+      "ref": "jumping"
+    },
+    {
+      "id": "exam-gates",
+      "category": "读卡",
+      "prompt": "关于「G 闸门（G0–G6）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "渐进引导进笼",
+        "点开“依据”看命中了哪道门",
+        "先隔离观察",
+        "就医排查"
+      ],
+      "answer": 1,
+      "explain": "药疗的合规门：G0 身份/体重是否在登记范围；G1 法规禁用（公众端不存清单）；G2 种属禁忌；G3 剂量链（公众端不出）；G4–G6 视情况。（依据：08-药疗 A.6.5）",
+      "ref": "gates"
+    },
+    {
+      "id": "exam-fip",
+      "category": "传染病",
+      "prompt": "关于「猫传染性腹膜炎（FIP）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "最后一步用已会的动作收尾",
+        "移到温暖处、用干毛巾包裹",
+        "尽早就医确诊",
+        "尽早就医，做血液/影像/积液检查"
+      ],
+      "answer": 3,
+      "explain": "FIP 由猫冠状病毒变异引起，属免疫介导的致死性疾病；分湿性（积液）和干性（器官肉芽肿）。确诊困难，需兽医综合判断。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/猫传染性腹膜炎）",
+      "ref": "fip"
+    },
+    {
+      "id": "exam-litter_box",
+      "category": "养护",
+      "prompt": "关于「猫砂与猫砂盆」，下列哪项是该条目的建议做法？",
+      "options": [
+        "每天铲屎、定期彻底更换",
+        "在安全距离用正向训练建立信任",
+        "延续正向训练",
+        "标记后 0.5 秒内给奖励"
+      ],
+      "answer": 0,
+      "explain": "猫砂是猫砂盆里的吸水颗粒；猫对砂盆数量（建议 n+1）、大小、位置、猫砂种类和清洁度敏感，管理不当可致乱尿或憋尿。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/猫砂）",
+      "ref": "litter_box"
+    },
+    {
+      "id": "exam-breed-dog-french_bulldog",
+      "category": "品种",
+      "prompt": "关于「法国斗牛犬」，下列哪项是该条目的建议做法？",
+      "options": [
+        "就医",
+        "保持凉爽、避免高温高湿外出",
+        "选合适脂肪水平的全价粮",
+        "先确定用途再定计划"
+      ],
+      "answer": 1,
+      "explain": "短头扁脸、性格开朗安静，适合城市公寓，但呼吸道结构脆弱。 体型：小型；常见寿命：10–12 年。（依据：品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）｜https://en.wikipedia.org/wiki/French_Bulldog）",
+      "ref": "breed-dog-french_bulldog"
+    },
+    {
+      "id": "exam-toxoplasma",
+      "category": "寄生虫",
+      "prompt": "关于「弓形虫」，下列哪项是该条目的建议做法？",
+      "options": [
+        "规律运动、稳定规则训练",
+        "清理猫砂戴手套、及时清、事后洗手",
+        "早期社会化",
+        "就医排查"
+      ],
+      "answer": 1,
+      "explain": "弓形虫以猫为终宿主，猫通过粪便排出卵囊；人感染多来自未熟肉类，猫粪需注意卫生（孕妇尤其）。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/弓形虫）",
+      "ref": "toxoplasma"
+    },
+    {
+      "id": "exam-seizure",
+      "category": "急症",
+      "prompt": "关于「抽搐 / 癫痫发作」，下列哪项是该条目的建议做法？",
+      "options": [
+        "移开周围尖锐物，垫软物保护头部，记录发作时长",
+        "记下成分和数量，立刻联系兽医",
+        "保持安静、减少搬动并立即送医",
+        "收好线绳、塑料袋、小物件"
+      ],
+      "answer": 0,
+      "explain": "抽搐可由癫痫、中毒、低血糖、低血钙、脑部疾病等引起；单次发作和持续发作处理不同。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/癫痫）",
+      "ref": "seizure"
+    },
+    {
+      "id": "exam-onion",
+      "category": "毒物",
+      "prompt": "关于「洋葱 / 大蒜 / 葱属」，下列哪项是该条目的建议做法？",
+      "options": [
+        "就医评估手术复位",
+        "记录吃的量和时间，联系兽医",
+        "立刻就医",
+        "慢慢眨眼并移开视线"
+      ],
+      "answer": 1,
+      "explain": "洋葱、大蒜（大量）含有机硫化物，可致红细胞氧化损伤（Heinz 小体溶血）；猫的红细胞更敏感。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/洋葱）",
+      "ref": "onion"
+    },
+    {
+      "id": "exam-life-stage_puppy_kitten",
+      "category": "生命周期",
+      "prompt": "关于「幼年期（2–6 月）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "少量多餐的幼宠粮",
+        "兽医评估后使用",
+        "平时练习触碰与进箱",
+        "同步驱蚤与驱绦虫"
+      ],
+      "answer": 0,
+      "explain": "快速生长、好奇心强，是建立规则与饮食基础的阶段。（依据：通用兽医常识 / MSD Veterinary Manual（英文版）/ 默沙东诊疗手册（人医中文版可参考通用护理）｜https://www.msdvetmanual.com/）",
+      "ref": "life-stage_puppy_kitten"
+    },
+    {
+      "id": "exam-hyperthyroid",
+      "category": "疾病",
+      "prompt": "关于「猫甲状腺功能亢进（甲亢）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "就医检查耳道",
+        "定期肾功能检查",
+        "尽早就医查甲状腺激素",
+        "记下产品和量，立刻联系兽医"
+      ],
+      "answer": 2,
+      "explain": "猫甲亢多见于中老年猫，甲状腺激素过多导致代谢加快：多吃却变瘦、好动、爱叫、毛乱，可伴心脏和肾脏负担；需兽医确诊并治疗。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/甲状腺功能亢进）",
+      "ref": "hyperthyroid"
+    },
+    {
+      "id": "exam-fever",
+      "category": "症状",
+      "prompt": "关于「发热」，下列哪项是该条目的建议做法？",
+      "options": [
+        "用常温清水冲淋降温（不要冰敷）",
+        "检查口腔与牙齿",
+        "定期心脏检查",
+        "用体温计测肛温并记录"
+      ],
+      "answer": 3,
+      "explain": "犬猫正常体温比人高（约 38–39.5°C），发热常提示感染或炎症；需结合精神、食欲判断。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/发热）",
+      "ref": "fever"
+    },
+    {
+      "id": "exam-senior",
+      "category": "营养",
+      "prompt": "关于「老年犬猫照护」，下列哪项是该条目的建议做法？",
+      "options": [
+        "找出触发点，降低暴露",
+        "立刻就医，说明鼠药类型（看包装）",
+        "保留鼠药包装，立刻联系兽医",
+        "每 6–12 个月体检"
+      ],
+      "answer": 3,
+      "explain": "老年犬猫代谢变慢、慢病增多；建议定期体检（血常规、生化、尿检、血压），关注体重、饮水、活动变化。（依据：12-饲疗 D.1.3.1）",
+      "ref": "senior"
+    },
+    {
+      "id": "exam-barking",
+      "category": "行为",
+      "prompt": "关于「吠叫」，下列哪项是该条目的建议做法？",
+      "options": [
+        "就医确诊",
+        "找出触发点，降低暴露",
+        "早期社会化",
+        "保持安静、通风，立刻送医"
+      ],
+      "answer": 1,
+      "explain": "吠叫原因多样（警戒、无聊、恐惧、寻求关注）；先找原因，再训练替代行为，不打骂。（依据：13-相牧 F.5.1）",
+      "ref": "barking"
+    },
+    {
+      "id": "exam-replay",
+      "category": "读卡",
+      "prompt": "关于「回放与哈希」，下列哪项是该条目的建议做法？",
+      "options": [
+        "用“重算校验”验证卡是否可信",
+        "严格控重、避免跳跃与爬楼梯",
+        "增加饮水、湿粮和适量运动",
+        "按法规与意愿选择火化或善后"
+      ],
+      "answer": 0,
+      "explain": "每张卡带输入哈希与载荷哈希；同输入+同参数包+同内核重算应得同一哈希，不一致说明版本变了，卡应标灰。（依据：00_设计总纲 §4）",
+      "ref": "replay"
+    },
+    {
+      "id": "exam-fiv",
+      "category": "传染病",
+      "prompt": "关于「猫免疫缺陷病毒（FIV）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "就医确诊",
+        "用湿布擦净口腔和嘴角（不要往嘴里冲水）",
+        "就医做 FIV/FeLV 检测",
+        "就医规范检测"
+      ],
+      "answer": 2,
+      "explain": "FIV 主要经打架时含病毒唾液经伤口传播，不传人；感染猫可能长期无症状，但免疫力下降。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/猫免疫缺陷病毒）",
+      "ref": "fiv"
+    },
+    {
+      "id": "exam-enrichment",
+      "category": "养护",
+      "prompt": "关于「环境丰容」，下列哪项是该条目的建议做法？",
+      "options": [
+        "立即就医",
+        "定期心脏筛查",
+        "提供抓板、猫爬架、嗅闻垫、益智玩具",
+        "选择完整均衡日粮"
+      ],
+      "answer": 2,
+      "explain": "环境丰容是给宠物提供可探索、可抓咬、可攀爬的刺激环境，减少无聊和应激；对室内猫和独处时间长的犬尤其重要。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/环境丰容）",
+      "ref": "enrichment"
+    },
+    {
+      "id": "exam-breed-dog-pug",
+      "category": "品种",
+      "prompt": "关于「巴哥犬」，下列哪项是该条目的建议做法？",
+      "options": [
+        "记录咳嗽时间与诱因（运动/兴奋/夜间）",
+        "清洁面部褶皱并保持干燥",
+        "就医排查心肺",
+        "按体况评分控制食量"
+      ],
+      "answer": 1,
+      "explain": "面部褶皱、性格憨厚亲人，同样是短头犬，呼吸与眼部需特别照护。 体型：小型；常见寿命：12–15 年。（依据：品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）｜https://en.wikipedia.org/wiki/Pug）",
+      "ref": "breed-dog-pug"
+    },
+    {
+      "id": "exam-roundworm",
+      "category": "寄生虫",
+      "prompt": "关于「蛔虫 / 体内寄生虫」，下列哪项是该条目的建议做法？",
+      "options": [
+        "分餐、饭后静息",
+        "就医检查口腔与腹部",
+        "记录发作时间和表现（可录像）",
+        "按体重和年龄规律驱虫（幼宠更频繁）"
+      ],
+      "answer": 3,
+      "explain": "幼犬幼猫常见蛔虫等体内寄生虫，可致腹胀、腹泻、生长慢；定期驱虫是常规养护。（依据：寄生虫常识）",
+      "ref": "roundworm"
+    },
+    {
+      "id": "exam-urinary_block",
+      "category": "急症",
+      "prompt": "关于「猫下泌尿道疾病 / 尿闭」，下列哪项是该条目的建议做法？",
+      "options": [
+        "移离并就医",
+        "立刻就医（可能需要导尿）",
+        "用干净纱布持续压迫",
+        "严格控制食量、保持体况评分理想带"
+      ],
+      "answer": 1,
+      "explain": "猫下泌尿道疾病（FIC/结石/栓子）可致排尿困难；公猫完全尿闭可在 24–48 小时内危及生命，属急症。（依据：临床常识）",
+      "ref": "urinary_block"
+    },
+    {
+      "id": "exam-grape",
+      "category": "毒物",
+      "prompt": "关于「葡萄 / 葡萄干」，下列哪项是该条目的建议做法？",
+      "options": [
+        "凉爽环境、规律梳毛",
+        "选全价猫粮或均衡自制配方",
+        "按程序免疫与驱虫",
+        "立刻联系兽医，说明吃了多少颗"
+      ],
+      "answer": 3,
+      "explain": "葡萄和葡萄干在犬可致急性肾损伤，机制未明，少量也可能出事；猫的记载较少但同样避免。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/葡萄）",
+      "ref": "grape"
+    },
+    {
+      "id": "exam-life-stage_neuter",
+      "category": "生命周期",
+      "prompt": "关于「青春期与绝育」，下列哪项是该条目的建议做法？",
+      "options": [
+        "选合格全价猫粮，或按兽医建议补充",
+        "与兽医按体型性别讨论绝育时机",
+        "保留包装、成分表和呕吐物",
+        "控制体重与规律运动"
+      ],
+      "answer": 1,
+      "explain": "性成熟前后，需要决定是否绝育以及如何应对发情行为。（依据：通用兽医常识 / MSD Veterinary Manual（英文版）/ 默沙东诊疗手册（人医中文版可参考通用护理）｜https://www.msdvetmanual.com/）",
+      "ref": "life-stage_neuter"
+    },
+    {
+      "id": "exam-asthma",
+      "category": "疾病",
+      "prompt": "关于「猫哮喘」，下列哪项是该条目的建议做法？",
+      "options": [
+        "妊娠期任何用药先问兽医",
+        "观察频率与分泌物",
+        "减少粉尘/烟味，换低尘猫砂",
+        "安装防护网/限位器"
+      ],
+      "answer": 2,
+      "explain": "猫哮喘是气道炎症和高反应：阵发性咳嗽、喘、张口呼吸、蹲伏伸颈，可能由粉尘、香烟、猫砂粉尘、花粉诱发；严重发作可致命。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/哮喘）",
+      "ref": "asthma"
+    },
+    {
+      "id": "exam-jaundice",
+      "category": "症状",
+      "prompt": "关于「黄疸」，下列哪项是该条目的建议做法？",
+      "options": [
+        "就医",
+        "找出并远离过敏原",
+        "梳毛",
+        "尽早就医查血常规/生化/影像"
+      ],
+      "answer": 3,
+      "explain": "黄疸是胆红素升高导致皮肤、眼白、牙龈发黄，可见于肝胆疾病、溶血（如洋葱中毒）等。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/黄疸）",
+      "ref": "jaundice"
+    },
+    {
+      "id": "exam-dairy",
+      "category": "营养",
+      "prompt": "关于「牛奶与乳制品（乳糖不耐）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "立即就医",
+        "规律运动与脑力任务",
+        "严格限制活动并就医",
+        "日常饮水用清水"
+      ],
+      "answer": 3,
+      "explain": "多数犬猫断奶后乳糖酶不足，喝牛奶易腹胀、腹泻；少量酸奶/奶酪也可能引起肠胃不适，不能替代饮水或主食。（依据：ASPCA Animal Poison Control（改写）｜https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets）",
+      "ref": "dairy"
+    },
+    {
+      "id": "exam-litter",
+      "category": "行为",
+      "prompt": "关于「乱尿 / 猫砂盆问题」，下列哪项是该条目的建议做法？",
+      "options": [
+        "用宠物专用牙膏和牙刷逐步训练刷牙",
+        "猫砂盆数量 n+1、每日清理",
+        "每天铲屎、定期彻底更换",
+        "短头猫保持凉爽、清洁面部"
+      ],
+      "answer": 1,
+      "explain": "猫乱尿先排除疾病（下泌尿道、肾病），再看猫砂盆数量（n+1）、位置、清洁度与应激。（依据：12-饲疗 E.9.4 / 13-相牧）",
+      "ref": "litter"
+    },
+    {
+      "id": "exam-five_flavors",
+      "category": "读卡",
+      "prompt": "关于「五味向量（酸苦甘辛咸）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "规律运动与嗅闻",
+        "分餐",
+        "立即就医",
+        "I_CH 不在带内时先调食材结构"
+      ],
+      "answer": 3,
+      "explain": "吃模块把性味量化成五味占比（酸/苦/甘/辛/咸），每种体型或疾病有目标带与容差：甘 ±0.06，其余 ±0.04。（依据：喻式法原文册（节号））",
+      "ref": "five_flavors"
+    },
+    {
+      "id": "exam-felv",
+      "category": "传染病",
+      "prompt": "关于「猫白血病病毒（FeLV）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "定期梳毛与眼部清洁",
+        "7–10 天渐进混合",
+        "就医评估手术复位",
+        "就医做 FeLV 检测"
+      ],
+      "answer": 3,
+      "explain": "FeLV 是感染猫的逆转录病毒，经唾液、鼻分泌物传播；可致免疫抑制、贫血和肿瘤。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/猫白血病病毒）",
+      "ref": "felv"
+    },
+    {
+      "id": "exam-grooming",
+      "category": "养护",
+      "prompt": "关于「日常梳毛与洗澡」，下列哪项是该条目的建议做法？",
+      "options": [
+        "立刻就医，避免直接闻呕吐物",
+        "立刻就医拍片确认位置",
+        "记录食量与体重",
+        "按毛长定期梳理"
+      ],
+      "answer": 3,
+      "explain": "梳毛能及时发现皮肤问题、减少毛球；洗澡频率因品种与生活方式而异，不必过勤。（依据：通用兽医常识 / 默沙东兽医手册（英文版））",
+      "ref": "grooming"
+    },
+    {
+      "id": "exam-breed-dog-chihuahua",
+      "category": "品种",
+      "prompt": "关于「吉娃娃」，下列哪项是该条目的建议做法？",
+      "options": [
+        "记下药名和片数，立刻就医",
+        "少量多餐、避免长时间空腹",
+        "从远处低强度开始，愿意接近就奖励",
+        "用常温清水冲淋降温（不要冰敷）"
+      ],
+      "answer": 1,
+      "explain": "体型极小、性格勇敢粘人，寿命较长，但易低血糖与气管塌陷。 体型：玩具型；常见寿命：12–20 年。（依据：品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）｜https://en.wikipedia.org/wiki/Chihuahua_(dog)）",
+      "ref": "breed-dog-chihuahua"
+    },
+    {
+      "id": "exam-lice",
+      "category": "寄生虫",
+      "prompt": "关于「虱（虱子）」，下列哪项是该条目的建议做法？",
+      "options": [
+        "移到温暖处、用干毛巾包裹",
+        "尽早就医评估",
+        "选择合规日粮",
+        "就医确认并选择合适驱虫药"
+      ],
+      "answer": 3,
+      "explain": "虱子寄生在毛发上吸血，犬猫感染后瘙痒、抓挠、脱毛、皮肤粗糙，严重时贫血；幼宠和体弱宠物更易中招。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/虱）",
+      "ref": "lice"
+    }
+  ],
+  "pairs": [
+    {
+      "left": "猫瘟（猫泛白细胞减少症 FPV）",
+      "right": "高热、精神极差",
+      "category": "传染病",
+      "ref": "fpl"
+    },
+    {
+      "left": "疫苗",
+      "right": "（接种后）短暂精神差、食欲差",
+      "category": "养护",
+      "ref": "vaccine"
+    },
+    {
+      "left": "拉布拉多寻回犬",
+      "right": "肥胖倾向明显",
+      "category": "品种",
+      "ref": "breed-dog-labrador"
+    },
+    {
+      "left": "跳蚤",
+      "right": "抓挠、啃咬",
+      "category": "寄生虫",
+      "ref": "flea"
+    },
+    {
+      "left": "中暑 / 热应激",
+      "right": "剧烈喘气、流涎",
+      "category": "急症",
+      "ref": "heatstroke"
+    },
+    {
+      "left": "对乙酰氨基酚（扑热息痛 / 泰诺）",
+      "right": "牙龈/舌头变棕或发紫",
+      "category": "毒物",
+      "ref": "acetaminophen"
+    },
+    {
+      "left": "新生期（0–2 周）",
+      "right": "无法自主有效调温",
+      "category": "生命周期",
+      "ref": "life-stage_newborn"
+    },
+    {
+      "left": "胰腺炎",
+      "right": "呕吐、不吃",
+      "category": "疾病",
+      "ref": "pancreatitis"
+    },
+    {
+      "left": "呕吐",
+      "right": "吐出食物/黄水/泡沫",
+      "category": "症状",
+      "ref": "vomiting"
+    },
+    {
+      "left": "肥胖与体况评分（BCS）",
+      "right": "摸不到肋骨",
+      "category": "营养",
+      "ref": "obesity"
+    },
+    {
+      "left": "恐惧 / 创伤史（禁洪水法）",
+      "right": "躲避、发抖、夹尾巴",
+      "category": "行为",
+      "ref": "fear_trauma"
+    },
+    {
+      "left": "红 / 黄 / 绿 / 灰 四色",
+      "right": "红卡：不显示方案",
+      "category": "读卡",
+      "ref": "four_colors"
+    },
+    {
+      "left": "犬细小病毒（CPV）",
+      "right": "剧烈呕吐",
+      "category": "传染病",
+      "ref": "cpv"
+    },
+    {
+      "left": "驱虫（体内外）",
+      "right": "（驱虫后）短暂软便",
+      "category": "养护",
+      "ref": "deworm"
+    },
+    {
+      "left": "金毛寻回犬",
+      "right": "肿瘤（淋巴瘤、血管肉瘤）发病偏高",
+      "category": "品种",
+      "ref": "breed-dog-golden"
+    },
+    {
+      "left": "蜱虫",
+      "right": "皮肤上吸附的小虫",
+      "category": "寄生虫",
+      "ref": "tick"
+    },
+    {
+      "left": "低血糖",
+      "right": "虚弱、走路晃",
+      "category": "急症",
+      "ref": "hypoglycemia"
+    },
+    {
+      "left": "巧克力 / 可可碱",
+      "right": "呕吐、腹泻",
+      "category": "毒物",
+      "ref": "chocolate"
+    },
+    {
+      "left": "断奶期（3–8 周）",
+      "right": "母乳抗体逐步减少",
+      "category": "生命周期",
+      "ref": "life-stage_weaning"
+    },
+    {
+      "left": "猫慢性肾病（CKD）",
+      "right": "多饮多尿",
+      "category": "疾病",
+      "ref": "ckd"
+    },
+    {
+      "left": "腹泻",
+      "right": "便稀、次数多",
+      "category": "症状",
+      "ref": "diarrhea"
+    },
+    {
+      "left": "牛磺酸（猫必需）",
+      "right": "（缺乏）视力下降、心脏问题",
+      "category": "营养",
+      "ref": "taurine"
+    },
+    {
+      "left": "分离焦虑",
+      "right": "主人出门后吠叫/嚎叫",
+      "category": "行为",
+      "ref": "separation"
+    },
+    {
+      "left": "置信级 B / C / D",
+      "right": "B：可给数字",
+      "category": "读卡",
+      "ref": "grade"
+    },
+    {
+      "left": "犬瘟热（CDV）",
+      "right": "发热、精神差",
+      "category": "传染病",
+      "ref": "cdv"
+    },
+    {
+      "left": "牙周病 / 口腔护理",
+      "right": "口臭、牙黄/牙结石",
+      "category": "养护",
+      "ref": "periodontal"
+    },
+    {
+      "left": "德国牧羊犬",
+      "right": "髋关节/肘关节发育不良",
+      "category": "品种",
+      "ref": "breed-dog-german_shepherd"
+    },
+    {
+      "left": "耳螨",
+      "right": "频繁甩头、挠耳朵",
+      "category": "寄生虫",
+      "ref": "ear_mite"
+    },
+    {
+      "left": "脱水",
+      "right": "皮肤捏起回弹慢",
+      "category": "急症",
+      "ref": "dehydration"
+    },
+    {
+      "left": "木糖醇",
+      "right": "吃后 30 分钟内虚弱、走路不稳",
+      "category": "毒物",
+      "ref": "xylitol"
+    },
+    {
+      "left": "社会化关键期",
+      "right": "犬约 3–14 周、猫约 2–7 周为敏感窗口",
+      "category": "生命周期",
+      "ref": "life-stage_socialization"
+    },
+    {
+      "left": "糖尿病",
+      "right": "多饮多尿",
+      "category": "疾病",
+      "ref": "diabetes"
+    },
+    {
+      "left": "咳嗽",
+      "right": "干咳、湿咳",
+      "category": "症状",
+      "ref": "cough"
+    },
+    {
+      "left": "饮水与泌尿健康",
+      "right": "尿团小、少",
+      "category": "营养",
+      "ref": "water"
+    },
+    {
+      "left": "扑人 / 跳扑",
+      "right": "进门扑人",
+      "category": "行为",
+      "ref": "jumping"
+    },
+    {
+      "left": "G 闸门（G0–G6）",
+      "right": "G0 fail → 灰卡",
+      "category": "读卡",
+      "ref": "gates"
+    },
+    {
+      "left": "猫传染性腹膜炎（FIP）",
+      "right": "反复发热、体重下降",
+      "category": "传染病",
+      "ref": "fip"
+    },
+    {
+      "left": "猫砂与猫砂盆",
+      "right": "在砂盆外排尿/排便",
+      "category": "养护",
+      "ref": "litter_box"
+    },
+    {
+      "left": "法国斗牛犬",
+      "right": "短头气道综合征（BOAS）",
+      "category": "品种",
+      "ref": "breed-dog-french_bulldog"
+    },
+    {
+      "left": "弓形虫",
+      "right": "多数猫无症状",
+      "category": "寄生虫",
+      "ref": "toxoplasma"
+    }
+  ]
+}

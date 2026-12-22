@@ -1,0 +1,477 @@
+[
+ {
+  "id": "chocolate",
+  "wiki_title": "可可碱",
+  "cat": "毒物"
+ },
+ {
+  "id": "xylitol",
+  "wiki_title": "木糖醇",
+  "cat": "毒物"
+ },
+ {
+  "id": "onion",
+  "wiki_title": "洋葱",
+  "cat": "毒物"
+ },
+ {
+  "id": "grape",
+  "wiki_title": "葡萄",
+  "cat": "毒物"
+ },
+ {
+  "id": "lily",
+  "wiki_title": "百合属",
+  "cat": "毒物"
+ },
+ {
+  "id": "ethylene_glycol",
+  "wiki_title": "乙二醇",
+  "cat": "毒物"
+ },
+ {
+  "id": "organophosphate",
+  "wiki_title": "有机磷酸酯中毒",
+  "cat": "毒物"
+ },
+ {
+  "id": "avocado",
+  "wiki_title": "鳄梨",
+  "cat": "毒物"
+ },
+ {
+  "id": "nicotine",
+  "wiki_title": "尼古丁",
+  "cat": "毒物"
+ },
+ {
+  "id": "carbon_monoxide",
+  "wiki_title": "一氧化碳中毒",
+  "cat": "毒物"
+ },
+ {
+  "id": "oleander",
+  "wiki_title": "夹竹桃",
+  "cat": "毒物"
+ },
+ {
+  "id": "castor_bean",
+  "wiki_title": "蓖麻",
+  "cat": "毒物"
+ },
+ {
+  "id": "sago_palm",
+  "wiki_title": "苏铁",
+  "cat": "毒物"
+ },
+ {
+  "id": "colchicum",
+  "wiki_title": "秋水仙",
+  "cat": "毒物"
+ },
+ {
+  "id": "lily_of_valley",
+  "wiki_title": "铃兰",
+  "cat": "毒物"
+ },
+ {
+  "id": "narcissus",
+  "wiki_title": "水仙",
+  "cat": "毒物"
+ },
+ {
+  "id": "mercury",
+  "wiki_title": "汞",
+  "cat": "毒物"
+ },
+ {
+  "id": "fpl",
+  "wiki_title": "食肉动物原细小病毒",
+  "cat": "传染病"
+ },
+ {
+  "id": "cpv",
+  "wiki_title": "犬细小病毒",
+  "cat": "传染病"
+ },
+ {
+  "id": "cdv",
+  "wiki_title": "犬瘟热",
+  "cat": "传染病"
+ },
+ {
+  "id": "fip",
+  "wiki_title": "猫传染性腹膜炎",
+  "cat": "传染病"
+ },
+ {
+  "id": "fiv",
+  "wiki_title": "猫免疫缺陷病毒",
+  "cat": "传染病"
+ },
+ {
+  "id": "felv",
+  "wiki_title": "猫白血病病毒",
+  "cat": "传染病"
+ },
+ {
+  "id": "rabies",
+  "wiki_title": "狂犬病",
+  "cat": "传染病"
+ },
+ {
+  "id": "lepto",
+  "wiki_title": "钩端螺旋体病",
+  "cat": "传染病"
+ },
+ {
+  "id": "lyme",
+  "wiki_title": "莱姆病",
+  "cat": "传染病"
+ },
+ {
+  "id": "flea",
+  "wiki_title": "蚤",
+  "cat": "寄生虫"
+ },
+ {
+  "id": "tick",
+  "wiki_title": "蜱",
+  "cat": "寄生虫"
+ },
+ {
+  "id": "toxoplasma",
+  "wiki_title": "弓形虫",
+  "cat": "寄生虫"
+ },
+ {
+  "id": "lice",
+  "wiki_title": "虱",
+  "cat": "寄生虫"
+ },
+ {
+  "id": "demodex",
+  "wiki_title": "蠕形螨",
+  "cat": "寄生虫"
+ },
+ {
+  "id": "heatstroke",
+  "wiki_title": "中暑",
+  "cat": "急症"
+ },
+ {
+  "id": "hypoglycemia",
+  "wiki_title": "低血糖",
+  "cat": "急症"
+ },
+ {
+  "id": "dehydration",
+  "wiki_title": "脱水",
+  "cat": "急症"
+ },
+ {
+  "id": "seizure",
+  "wiki_title": "癫痫",
+  "cat": "急症"
+ },
+ {
+  "id": "shock",
+  "wiki_title": "休克",
+  "cat": "急症"
+ },
+ {
+  "id": "dyspnea",
+  "wiki_title": "呼吸困难",
+  "cat": "急症"
+ },
+ {
+  "id": "burns",
+  "wiki_title": "烧伤",
+  "cat": "急症"
+ },
+ {
+  "id": "electrocution",
+  "wiki_title": "触电",
+  "cat": "急症"
+ },
+ {
+  "id": "drowning",
+  "wiki_title": "溺水",
+  "cat": "急症"
+ },
+ {
+  "id": "dka",
+  "wiki_title": "糖尿病酮症酸中毒",
+  "cat": "急症"
+ },
+ {
+  "id": "vomiting",
+  "wiki_title": "呕吐",
+  "cat": "症状"
+ },
+ {
+  "id": "diarrhea",
+  "wiki_title": "腹泻",
+  "cat": "症状"
+ },
+ {
+  "id": "cough",
+  "wiki_title": "咳嗽",
+  "cat": "症状"
+ },
+ {
+  "id": "fever",
+  "wiki_title": "发热",
+  "cat": "症状"
+ },
+ {
+  "id": "jaundice",
+  "wiki_title": "黄疸",
+  "cat": "症状"
+ },
+ {
+  "id": "anemia",
+  "wiki_title": "贫血",
+  "cat": "症状"
+ },
+ {
+  "id": "constipation",
+  "wiki_title": "便秘",
+  "cat": "症状"
+ },
+ {
+  "id": "hematochezia",
+  "wiki_title": "便血",
+  "cat": "症状"
+ },
+ {
+  "id": "hematuria",
+  "wiki_title": "血尿",
+  "cat": "症状"
+ },
+ {
+  "id": "anorexia",
+  "wiki_title": "食欲不振",
+  "cat": "症状"
+ },
+ {
+  "id": "weight_loss",
+  "wiki_title": "消瘦",
+  "cat": "症状"
+ },
+ {
+  "id": "lameness",
+  "wiki_title": "跛行",
+  "cat": "症状"
+ },
+ {
+  "id": "pruritus",
+  "wiki_title": "瘙痒",
+  "cat": "症状"
+ },
+ {
+  "id": "conjunctivitis",
+  "wiki_title": "结膜炎",
+  "cat": "症状"
+ },
+ {
+  "id": "halitosis",
+  "wiki_title": "口臭",
+  "cat": "症状"
+ },
+ {
+  "id": "abdominal_pain",
+  "wiki_title": "腹痛",
+  "cat": "症状"
+ },
+ {
+  "id": "abdominal_distension",
+  "wiki_title": "腹胀",
+  "cat": "症状"
+ },
+ {
+  "id": "ataxia",
+  "wiki_title": "共济失调",
+  "cat": "症状"
+ },
+ {
+  "id": "tremor",
+  "wiki_title": "震颤",
+  "cat": "症状"
+ },
+ {
+  "id": "coma",
+  "wiki_title": "昏迷",
+  "cat": "症状"
+ },
+ {
+  "id": "pancreatitis",
+  "wiki_title": "胰腺炎",
+  "cat": "疾病"
+ },
+ {
+  "id": "diabetes",
+  "wiki_title": "糖尿病",
+  "cat": "疾病"
+ },
+ {
+  "id": "hyperthyroid",
+  "wiki_title": "甲状腺功能亢进",
+  "cat": "疾病"
+ },
+ {
+  "id": "asthma",
+  "wiki_title": "哮喘",
+  "cat": "疾病"
+ },
+ {
+  "id": "epilepsy",
+  "wiki_title": "癫痫",
+  "cat": "疾病"
+ },
+ {
+  "id": "cataract",
+  "wiki_title": "白内障",
+  "cat": "疾病"
+ },
+ {
+  "id": "glaucoma",
+  "wiki_title": "青光眼",
+  "cat": "疾病"
+ },
+ {
+  "id": "heart_failure",
+  "wiki_title": "心力衰竭",
+  "cat": "疾病"
+ },
+ {
+  "id": "cystitis",
+  "wiki_title": "膀胱炎",
+  "cat": "疾病"
+ },
+ {
+  "id": "pneumonia",
+  "wiki_title": "肺炎",
+  "cat": "疾病"
+ },
+ {
+  "id": "bronchitis",
+  "wiki_title": "支气管炎",
+  "cat": "疾病"
+ },
+ {
+  "id": "rhinitis",
+  "wiki_title": "鼻炎",
+  "cat": "疾病"
+ },
+ {
+  "id": "otitis_media",
+  "wiki_title": "中耳炎",
+  "cat": "疾病"
+ },
+ {
+  "id": "dermatitis",
+  "wiki_title": "皮炎",
+  "cat": "疾病"
+ },
+ {
+  "id": "osteoarthritis",
+  "wiki_title": "骨关节炎",
+  "cat": "疾病"
+ },
+ {
+  "id": "protein",
+  "wiki_title": "蛋白质",
+  "cat": "营养"
+ },
+ {
+  "id": "arginine",
+  "wiki_title": "精氨酸",
+  "cat": "营养"
+ },
+ {
+  "id": "vitamin_a",
+  "wiki_title": "维生素A",
+  "cat": "营养"
+ },
+ {
+  "id": "vitamin_d",
+  "wiki_title": "维生素D",
+  "cat": "营养"
+ },
+ {
+  "id": "fiber",
+  "wiki_title": "膳食纤维",
+  "cat": "营养"
+ },
+ {
+  "id": "fat",
+  "wiki_title": "脂肪",
+  "cat": "营养"
+ },
+ {
+  "id": "probiotics",
+  "wiki_title": "益生菌",
+  "cat": "营养"
+ },
+ {
+  "id": "periodontal",
+  "wiki_title": "牙周病",
+  "cat": "养护"
+ },
+ {
+  "id": "litter_box",
+  "wiki_title": "猫砂",
+  "cat": "养护"
+ },
+ {
+  "id": "enrichment",
+  "wiki_title": "环境丰容",
+  "cat": "养护"
+ },
+ {
+  "id": "stress",
+  "wiki_title": "应激",
+  "cat": "行为"
+ },
+ {
+  "id": "operant",
+  "wiki_title": "操作性条件反射",
+  "cat": "行为"
+ },
+ {
+  "id": "reinforcement",
+  "wiki_title": "强化",
+  "cat": "行为"
+ },
+ {
+  "id": "clicker",
+  "wiki_title": "响片训练",
+  "cat": "行为"
+ },
+ {
+  "id": "fear",
+  "wiki_title": "恐惧",
+  "cat": "行为"
+ },
+ {
+  "id": "pica",
+  "wiki_title": "异食癖",
+  "cat": "行为"
+ },
+ {
+  "id": "coprophagia",
+  "wiki_title": "食粪",
+  "cat": "行为"
+ },
+ {
+  "id": "kneading",
+  "wiki_title": "踩奶",
+  "cat": "行为"
+ },
+ {
+  "id": "catnip",
+  "wiki_title": "猫薄荷",
+  "cat": "行为"
+ }
+]
