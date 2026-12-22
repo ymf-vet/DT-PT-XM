@@ -1,5 +1,8 @@
 # DT-PT-XM · 喻式法
 
+**Related projects**: [QiyangAuto](https://github.com/ymf-vet/QiyangAuto) (animal microclimate engine) · [Xu-Qiyang-Guangxiang](https://github.com/ymf-vet/Xu-Qiyang-Guangxiang) (plant decision engine)
+
+
 面向猫犬的公众养宠程序（吃 / 药 / 训）。理论来源：喻马分三张物种通用单——DT 饲疗（U-DTC）、PT 药疗（UPS）、XM 相牧（UXMC）。
 
 > 当前版本 **v1.0.0**（2026-12-22）· 212 项测试全过 · Android APK 已在 Android 16 / 15 真机实测 · Web 版已在浏览器实测（含一键更新）
