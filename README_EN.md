@@ -5,6 +5,7 @@ An offline-first, evidence-linked pet-care companion for dogs and cats, covering
 species-general sheets of Yu Ma Fen (喻马分): U-DTC, UPS and UXMC.
 
 > **Status:** v1.0.0 · 212 tests passing · Android APK verified on Android 16 and Android 15 devices · Web build verified in Chrome (incl. one-click update)
+> **Download:** [v1.0.0 Release · APK](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.0) (sha256 `4de6c1a0c70140730866941e8622c14a853353f34d0dd5aee56cfe2c8b0148a6`)
 > Release notes: [CHANGELOG.md](CHANGELOG.md) · Licences: [LICENSE](LICENSE) / [NOTICE.md](NOTICE.md)
 > Usage guide: [English](USAGE_EN.md) / [中文](USAGE.md) · 中文文档：[README.md](README.md)
 
@@ -49,7 +50,7 @@ livestock background):
 
 ## Quick start
 
-**Android:** download `yushi-1.0.0-release.apk` from the repository's Releases page and sideload
+**Android:** download `yushi-1.0.0-release.apk` from the [v1.0.0 Release](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.0) page and sideload
 it ("install unknown apps" must be allowed). The current build uses an Android debug certificate.
 
 **Web:** `cd app && flutter pub get && flutter run -d chrome`, or build with

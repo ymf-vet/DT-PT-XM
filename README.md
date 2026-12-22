@@ -2,10 +2,10 @@
 
 **Related projects**: [QiyangAuto](https://github.com/ymf-vet/QiyangAuto) (animal microclimate engine) · [Xu-Qiyang-Guangxiang](https://github.com/ymf-vet/Xu-Qiyang-Guangxiang) (plant decision engine)
 
-
 面向猫犬的公众养宠程序（吃 / 药 / 训）。理论来源：喻马分三张物种通用单——DT 饲疗（U-DTC）、PT 药疗（UPS）、XM 相牧（UXMC）。
 
 > 当前版本 **v1.0.0**（2026-12-22）· 212 项测试全过 · Android APK 已在 Android 16 / 15 真机实测 · Web 版已在浏览器实测（含一键更新）
+> **下载**：[v1.0.0 Release · APK](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.0)（sha256 `4de6c1a0c70140730866941e8622c14a853353f34d0dd5aee56cfe2c8b0148a6`）
 > English: [README_EN.md](README_EN.md) · 使用手册：[中文](USAGE.md) / [English](USAGE_EN.md) · 更新记录见 [`CHANGELOG.md`](CHANGELOG.md) · 许可见 [`LICENSE`](LICENSE) / [`NOTICE.md`](NOTICE.md)
 
 ## 与喻马分的关系
@@ -18,7 +18,7 @@
 
 ## 快速开始
 
-**直接用（Android）**：到本仓库的 Releases 页下载 `yushi-1.0.0-release.apk` 侧载安装
+**直接用（Android）**：到 [v1.0.0 Release](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.0) 下载 `yushi-1.0.0-release.apk` 侧载安装
 （允许「安装未知来源应用」；当前为 debug 证书签名）。
 
 **用浏览器**：`cd app && flutter pub get && flutter run -d chrome`，或 `flutter build web` 后托管 `build/web`。

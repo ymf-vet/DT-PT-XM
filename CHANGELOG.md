@@ -7,7 +7,7 @@
 - **版本统一**：pubspec `1.0.0+8`、`kAppVersion=1.0.0`；dist 只保留 `yushi-1.0.0-release.apk`。
 - **一键安装**：APK 侧载，系统内点开即可安装（手册里写明「允许安装未知来源应用」步骤）。
 - **一键更新**：
-  - 首页右上角「检查参数包更新」+ 手册页同名入口；A 通道参数包热更（`manifest.json` + `params-pack.json`，Ed25519 签名，`params-1.0.0`），manifest 地址与公钥构建时注入（`YUSHI_UPDATE_MANIFEST` / `YUSHI_UPDATE_PUBKEY`）。**参数包托管在仓库 `update/` 目录**，发布 APK 内置 `https://raw.githubusercontent.com/ymf-vet/DT-PT-XM/main/update/manifest.json`；后续参数包更新直接替换 `update/` 下两个文件并推送即可，App 内「一键更新」生效（本机自测仍可用 `http://127.0.0.1:8933/update/manifest.json` + `adb reverse tcp:8933 tcp:8933`）。
+  - 首页右上角「检查参数包更新」+ 手册页同名入口；A 通道参数包热更（`manifest.json` + `params-pack.json`，Ed25519 签名，正式包 **`params-1.1.0`**），manifest 地址与公钥构建时注入（`YUSHI_UPDATE_MANIFEST` / `YUSHI_UPDATE_PUBKEY`）。**参数包托管在仓库 `update/` 目录**，发布 APK 内置 `https://raw.githubusercontent.com/ymf-vet/DT-PT-XM/main/update/manifest.json`；后续参数包更新直接替换 `update/` 下两个文件并推送即可，App 内「一键更新」生效（本机自测仍可用 `http://127.0.0.1:8933/update/manifest.json` + `adb reverse tcp:8933 tcp:8933`）。
   - 实测：已是最新（params-1.0.0）→ 更新到 params-1.0.0 → 回滚提示；Android 真机与 Web 浏览器均验证（Web 端要求托管端允许 CORS 或同源部署，建议 HTTPS）。
   - 程序本体：启动静默检查 GitHub Releases（`ymf-vet/DT-PT-XM`），发现新版本首页提示条 → 查看 → 下载覆盖安装。
 - **一键卸载**：新增「使用手册」页 →「一键卸载」→ Android 原生通道 `yushi/uninstall` 调 `ACTION_DELETE` 跳到系统卸载确认界面；Web/其他平台复制包名 `com.yushi.yushi` 并给出手动路径。
@@ -24,6 +24,14 @@
 - **许可证**：代码由 MIT 改为 **Apache License 2.0**（含专利授权）；知识库数据仍按 CC BY-SA 4.0，字体/第三方资源声明见 `NOTICE.md`。此前以 MIT 发布的版本仍按当时许可使用。
 - **家畜科普（新增）**：知识库新增「家畜」分类与 `livestock` 物种，12 条条目覆盖鸡/鸭/鹅/牛/羊/猪及反刍饲料红线、热应激、休药期与食品安全、蛋壳质量、日粮渐变、生物安全；**不出剂量、不替代执业兽医与休药期规定**。知识库 `kb-0.9.0`（583 条 / 12 类）→ `kb-1.0.0`（**595 条 / 13 类**），统一包 `params-1.0.0` → **`params-1.1.0`**（仓库 `update/` 已重签）。UI 对 `livestock` 显示「家畜」标签与绿色图标。
 - **发布材料**：官方考试大纲 PDF 移出仓库（仅本地构建解析用，`.gitignore` 已排除），避免第三方版权风险；真题题库保留并保留 NOTICE 非官方声明。中英文 README 与使用手册补齐「与喻马分的关系」说明；测试设备与测试账号信息统一以 Android 版本 / 占位值表述，不点名具体机型。
+- **文档定型**：使用说明统一命名 `USAGE.md` / `USAGE_EN.md`（不使用 "Manual"）；知识库来源构成按条目 `license` 字段校准为 197（CC BY-SA，含 104 品种）/ 29（改写引用）/ 58（原文节号）/ 288（常识·MSD 英文改写）/ 23（常识，含家畜 12）= **595 条**；解释器 part 场景文件数更正为 6 个。
+
+## v1.0.0 发布上线（2026-12-22）
+
+- **GitHub 发布**：仓库 [`ymf-vet/DT-PT-XM`](https://github.com/ymf-vet/DT-PT-XM) 已推送；Release **[v1.0.0](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.0)** 已创建，附件 `yushi-1.0.0-release.apk`（61,092,784 字节，sha256 `4de6c1a0c70140730866941e8622c14a853353f34d0dd5aee56cfe2c8b0148a6`）。
+  - 本机 `git push` 受代理 TLS 限制不通，改用 GitHub REST API（Git Data API 逐文件还原仓库 + 建 tag + 建 Release + 上传附件）；远端提交 `093daee5…` 与本地 `69b9502…` 文件树一致。
+- **可发现性优化**：`ymf-vet` 下三个仓库（DT-PT-XM / Xu-Qiyang-Guangxiang / QiyangAuto）统一补齐全英文描述、各 12 个 topics、README 顶部 Related projects 互链；描述不写死会随版本变化的条目数。许可证 GitHub 均已正确识别（Apache-2.0 / AGPL-3.0 / AGPL-3.0）。
+- **已知限制**：真机所在网络无法直连 `raw.githubusercontent.com`，一键更新在此时会给出明确失败提示并继续使用旧包；仓库文件已就位，换可访问 GitHub 的网络即可正常热更。
 
 ## v0.4.0（2026-12-21）
 
