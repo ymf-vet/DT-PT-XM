@@ -7,7 +7,8 @@
 
 校验项：
   - 必填字段齐全（id/cat/title/aliases/species/summary/signs/red_flags/do/dont/source/url/ref/license）
-  - id 唯一；cat 在 10 个分类内；species ∈ dog|cat|both
+  - id 唯一；cat 在 12 个分类内；species ∈ dog|cat|both
+  - 溯源：source / license / evidence_level 必填；url 为 http(s)；doi 以 10. 开头；禁止维基百科来源
   - summary ≥ 10 字；aliases 非空；do/dont 至少一项
   - 剂量守门：summary/signs/red_flags/do/dont 不出现带数字的剂量单位（mg/kg、ml、片/粒/支 等）；ref 字段豁免
 """
@@ -26,17 +27,18 @@ ADD_DIR = os.path.join(KB_DIR, "additions")
 OUT_PARAMS = os.path.join(ROOT, "params", "kb.json")
 OUT_ASSETS = os.path.join(ROOT, "app", "assets", "kb", "kb.json")
 
-VERSION = "kb-1.0.0"
-CATS = ["品种", "生命周期", "毒物", "传染病", "寄生虫", "急症", "症状", "疾病", "营养", "养护", "行为", "读卡", "家畜"]
-SPECIES = {"dog", "cat", "both", "livestock"}
-REQUIRED = ["id", "cat", "title", "aliases", "species", "summary", "signs", "red_flags", "do", "dont", "source", "url", "ref", "license"]
+VERSION = "kb-1.1.0"
+CATS = ["品种", "生命周期", "毒物", "传染病", "寄生虫", "急症", "症状", "疾病", "营养", "养护", "行为", "读卡"]
+SPECIES = {"dog", "cat", "both"}
+REQUIRED = ["id", "cat", "title", "aliases", "species", "summary", "signs", "red_flags", "do", "dont", "source", "url", "ref", "license", "evidence_level"]
 LICENSE_NOTE = (
-    "维基百科条目摘编按 CC BY-SA 4.0（署名 + 原条目链接）；"
-    "默沙东诊疗手册：人医版有官方中文（msdmanuals.cn），兽医版 MSD Veterinary Manual 无官方中文，"
-    "相关条目为英文版摘要改写并署名 + 原页面链接；ASPCA Animal Poison Control 条目为摘要改写并署名 + 原页面链接；"
-    "品种与生命周期条目为通用兽医常识与品种标准摘要，来源标「常识 / 品种标准 / 维基百科」；"
-    "喻式法条目引自本仓库原文册（节号）；"
-    "家畜（鸡/鸭/鹅/牛/羊/猪）条目为通用畜牧学常识整理，不出剂量、不替代兽医与休药期规定；其余标「常识」。"
+    "专业条目以 MSD Veterinary Manual（默沙东兽医手册，英文版摘要改写）、"
+    "ASPCA Animal Poison Control、美国肺脏协会、VCA Hospitals、PetMD 兽医撰写资料、"
+    "International Cat Care、Ohio State Indoor Pet Initiative 等权威兽医来源为据，"
+    "并纳入同行评审论文（如 Uenoyama et al., Science Advances 2021, DOI: 10.1126/sciadv.abd9135, CC BY 4.0）；"
+    "品种条目以 FCI / CFA 官方品种标准为依据，寿命与健康倾向另标通用兽医常识；"
+    "喻式法条目引自本仓库原文册（节号）。每条均保留 source / url / ref / license / evidence_level "
+    "溯源字段；不采用维基百科作为知识库来源，不整篇搬运，不出现剂量。"
 )
 
 # 剂量守门：这些字段里不出现带数字的剂量（药疗公众端红线）
@@ -54,10 +56,10 @@ AMBIGUOUS_ALIASES = {"DM", "fat", "raw", "HD", "PL", "IBP", "CBD"}
 
 def default_license(e):
     s = e.get("source", "")
-    if "维基" in s:
-        return "CC BY-SA 4.0"
     if any(k in s for k in ("饲疗", "药疗", "相牧", "设计总纲", "喻式法")):
         return "原文节号"
+    if any(k in s for k in ("MSD", "ASPCA", "FCI", "CFA", "VCA", "PetMD", "Science Advances", "Indoor Pet", "International Cat Care", "肺脏协会")):
+        return "改写引用"
     return "常识"
 
 
@@ -96,6 +98,17 @@ def validate(entries):
             errs.append(f"{src}:{eid} do/dont 均为空")
         if not e.get("source"):
             errs.append(f"{src}:{eid} source 为空")
+        if "维基" in (e.get("source") or "") or "维基" in (e.get("license") or ""):
+            errs.append(f"{src}:{eid} 仍引用维基百科（来源升级红线）")
+        if not e.get("license"):
+            errs.append(f"{src}:{eid} 缺 license")
+        if not e.get("evidence_level"):
+            errs.append(f"{src}:{eid} 缺 evidence_level")
+        u = e.get("url")
+        if u is not None and not (isinstance(u, str) and (u.startswith("http://") or u.startswith("https://"))):
+            errs.append(f"{src}:{eid} url 非法 {u}")
+        if e.get("doi") and not str(e["doi"]).startswith("10."):
+            errs.append(f"{src}:{eid} doi 非法 {e['doi']}")
         for f in DOSE_FIELDS:
             v = e.get(f, "")
             txt = v if isinstance(v, str) else " ".join(v or [])

@@ -57,7 +57,7 @@ lib/data/      LedgerStore 接口：SQLite / HTTP / localStorage 三实现 + 控
 lib/ui/        一屏卡、自检页、历史账本、宠物档案、复查提醒、解释器、养宠知识库、玩中学
 lib/update/    参数包热更新（七步：manifest/验签/原子切换/回滚）+ 落盘加载
 assets/params/ 内置参数包（与 ../params 同步）
-assets/kb/     养宠知识库 kb.json（与 ../params/kb.json 同步，595 条 / kb-1.0.0 / 13 类（品种 104 / 生命周期 22 / 家畜 12））
+assets/kb/     养宠知识库 kb.json（与 ../params/kb.json 同步，583 条 / kb-1.1.0 / 12 类（品种 104 / 生命周期 22）；权威兽医手册 + FCI/CFA 品种标准 + 论文，无维基来源）
 test/          212 项单测 + widget 测试 + 参考后端端到端 + 性能基准 + 知识库 + 自动版本检测 + 考试预览
 tool/          打参数包（含 kb）/ 签 manifest / 验 manifest
 ```

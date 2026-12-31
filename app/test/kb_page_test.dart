@@ -74,8 +74,8 @@ void main() {
     expect(find.text('立刻就医 / 红线'), findsOneWidget);
     expect(find.text('现在可以做的'), findsOneWidget);
     expect(find.text('不要做'), findsOneWidget);
-    await tester.scrollUntilVisible(find.textContaining('来源：维基百科'), 200,
+    await tester.scrollUntilVisible(find.textContaining('来源：MSD'), 200,
         scrollable: find.byType(Scrollable).first);
-    expect(find.textContaining('来源：维基百科'), findsOneWidget);
+    expect(find.textContaining('来源：MSD'), findsOneWidget);
   });
 }

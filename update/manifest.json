@@ -1,9 +1,9 @@
 {
   "channel": "A",
-  "version": "params-1.1.0",
+  "version": "params-1.2.0",
   "schema_version": 2,
-  "sha256": "8eb61f1aa603d9dcb64fe45868be15c02252a705bb4727e040468f4b11736d0d",
-  "signature": "2FQsMHJ8WzvFO+d3nXD8vrJilnlNUlWjnmYqCoEJRLzwnplp7uQMvJ0E3QjgUm7+/hM8as/ciMkwIHo9x/mzAg==",
+  "sha256": "16c4a6d8b4eb288d90919bb7f7412f9190c174ff30938b520093a897356c75b3",
+  "signature": "/9ZZyHEbTbTCRuR9obwpbkbdOMcySt4b3WZ9ELexSiWzngPyQkiWbef6IFQ3kbcsGUbn8HwTEKb5dxPIsFGCBg==",
   "url": "https://raw.githubusercontent.com/ymf-vet/DT-PT-XM/main/update/params-pack.json",
   "min_app_version": "1.0.0"
 }

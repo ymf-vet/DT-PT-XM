@@ -1,6 +1,6 @@
 # Yushi (喻式法) · Usage Guide
 
-> Version 1.0.0 · Public pet-care reference for dogs and cats (plus general livestock background) · No account, no upload, works offline
+> Version 1.0.0 · Public pet-care reference for dogs and cats · No account, no upload, works offline
 > 中文版：[USAGE.md](USAGE.md) · Project README: [README_EN.md](README_EN.md)
 
 ## 1. What this is
@@ -55,7 +55,7 @@ Open the deployed Web page in a browser — nothing to install. Refreshing the p
 - **Pet profiles**: save multiple revisions per pet (history kept); the current pet is auto-filled into feeding / medication / training forms.
 - **History ledger**: generated cards are stored automatically; filter by pet, view card faces, record feedback, export / import JSON.
 - **Recheck reminders / "same drug last time"**: derives recheck dates from the source sheets; the medication form shows the previous conclusion for the same pet + drug.
-- **Knowledge base**: 595 entries in 13 categories (dog/cat breeds, life stages, toxins, diseases, nutrition, care, behaviour, plus "Livestock" entries for chickens, ducks, geese, cattle, sheep and pigs), with search, category filters, sources and licences. **Livestock entries are general background only — no dosages, and no substitute for withdrawal-period rules or veterinary guidance.**
+- **Knowledge base**: 583 entries in 12 categories (dog/cat breeds, life stages, toxins, diseases, nutrition, care, behaviour, etc.), focused on dogs and cats, with search, category filters, sources and licences. No dosages; no substitute for veterinary guidance.
 - **Visual explainer**: 114 point / line / area / curve / arrow scenes explaining *why* and *how* a rule applies.
 - **Learn-by-playing**: quizzes / threshold / slider / ordering games with explanations and source references.
 - **Veterinary exam preview**: browse past exam questions (public recollected versions — not official releases) and the official syllabus by subject, with link-matching, match-3, Taiji Bagua and quiz-snake modes.
@@ -70,4 +70,4 @@ Open the deployed Web page in a browser — nothing to install. Refreshing the p
 
 ## 8. Disclaimer
 
-This app provides educational reference on dog/cat care, medication contraindications and behaviour training; it is **not** a veterinary prescription or diagnosis. All medication and treatment decisions belong to a licenced veterinarian. Past exam questions in the exam preview are public recollected versions — not official releases; the official syllabus is that of the Chinese Veterinary Medical Association. Livestock entries give no dosages; withdrawal periods and food safety follow the drug label and guidance from a licenced or livestock veterinarian.
+This app provides educational reference on dog/cat care, medication contraindications and behaviour training; it is **not** a veterinary prescription or diagnosis. All medication and treatment decisions belong to a licenced veterinarian. Past exam questions in the exam preview are public recollected versions — not official releases; the official syllabus is that of the Chinese Veterinary Medical Association. The knowledge base covers dogs and cats only, gives no dosages, and is not a substitute for veterinary guidance.

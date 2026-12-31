@@ -13,21 +13,22 @@ List<KbEntry> _entries() =>
     ((_kbJson()['entries'] as List)).map((e) => KbEntry.fromJson((e as Map).cast<String, dynamic>())).toList();
 
 void main() {
-  test('kb.json：595 条、id 唯一、字段齐全、分类 ≥13 类', () {
+  test('kb.json：583 条、id 唯一、字段齐全、分类 ≥12 类', () {
     final j = _kbJson();
-    expect(j['version'], 'kb-1.0.0');
+    expect(j['version'], 'kb-1.1.0');
     final es = _entries();
-    expect(es.length, 595);
+    expect(es.length, 583);
     expect(es.map((e) => e.id).toSet().length, es.length);
     for (final e in es) {
       expect(e.title.isNotEmpty, true, reason: e.id);
       expect(e.summary.length >= 10, true, reason: '${e.id} summary 太短');
       expect(e.dos.isNotEmpty || e.donts.isNotEmpty, true, reason: '${e.id} 没有 do/dont');
       expect(e.source.isNotEmpty, true, reason: e.id);
-      expect(['dog', 'cat', 'both', 'livestock'].contains(e.species), true, reason: '${e.id} species=${e.species}');
+      expect(['dog', 'cat', 'both'].contains(e.species), true, reason: '${e.id} species=${e.species}');
     }
     final cats = es.map((e) => e.cat).toSet();
     expect(cats.length >= 8, true, reason: '$cats');
+    expect(cats.contains('家畜'), false, reason: '公众端只聚焦犬猫，不应含家畜分类');
   });
 
   test('搜索：巧克力/猫瘟/尿闭/驱虫 都能命中对应条目', () {
@@ -58,16 +59,7 @@ void main() {
     expect(g['传染病']! >= 27, true);
     expect(g['急症']! >= 27, true);
     expect(g['症状']! >= 18, true);
-    expect(g['家畜']!, 12, reason: '六畜科普条目不足');
-  });
-
-  test('家畜（鸡鸭鹅牛羊猪）科普条目：物种标签与不出剂量', () {
-    final es = _entries().where((e) => e.cat == '家畜').toList();
-    for (final name in ['鸡', '鸭', '鹅', '牛', '羊', '猪']) {
-      expect(es.any((e) => e.title.contains(name)), true, reason: '缺 $name 条目');
-    }
-    expect(es.every((e) => e.species == 'livestock' && e.speciesLabel == '家畜'), true);
-    expect(es.any((e) => e.id == 'livestock_withdrawal'), true, reason: '缺休药期条目');
+    expect(g.containsKey('家畜'), false, reason: '公众端聚焦犬猫，不应含家畜分类');
   });
 
   test('品种与生命周期：覆盖犬猫、从新生到身后事', () {
@@ -105,6 +97,27 @@ void main() {
       final body = [e['summary'], ...(e['signs'] as List), ...(e['red_flags'] as List), ...(e['do'] as List), ...(e['dont'] as List)].join(' ');
       expect(dose.hasMatch(body), false, reason: '${e['id']} 正文疑似出现剂量：${dose.firstMatch(body)?.group(0)}');
     }
+  });
+
+  test('来源升级：无维基来源、每条带 evidence_level、品种标准与论文可溯源', () {
+    final raw = (jsonDecode(File('assets/kb/kb.json').readAsStringSync()) as Map)['entries'] as List;
+    for (final r in raw) {
+      final e = (r as Map).cast<String, dynamic>();
+      final src = e['source'] ?? '';
+      final lic = e['license'] ?? '';
+      final ref = e['ref'] ?? '';
+      expect('$src $lic $ref'.contains('维基'), false, reason: '${e['id']} 仍含维基来源');
+      expect((e['evidence_level'] as String?)?.isNotEmpty, true, reason: '${e['id']} 缺 evidence_level');
+      final u = e['url'];
+      expect(u == null || (u is String && (u.startsWith('http://') || u.startsWith('https://'))), true, reason: '${e['id']} url=$u');
+    }
+    final standards = raw.where((r) {
+      final u = (r as Map)['url'];
+      return u is String && (u.contains('fci.be') || u.contains('cfa.org'));
+    }).length;
+    expect(standards >= 90, true, reason: 'FCI/CFA 品种标准不足');
+    final papers = raw.where((r) => ((r as Map)['doi'] as String?)?.startsWith('10.') ?? false).length;
+    expect(papers >= 1, true, reason: '缺同行评审论文 DOI 溯源');
   });
 
   test('kbRelatedFor：对乙酰氨基酚卡 → 命中 读卡/毒物 相关；洋葱卡 → 洋葱条目', () {

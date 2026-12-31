@@ -2,7 +2,7 @@
 """抓取养宠知识库的外部参考资料（维基百科 / MSD 兽医手册 / ASPCA），只做缓存，不直接改 kb.json。
 
 用法：
-  python tools/fetch_kb_sources.py --wiki     # 按 tools/wiki_topics.json 抓中文维基摘要
+  python tools/fetch_kb_sources.py --wiki     # 按 tools/topics_legacy.json 抓中文维基摘要（历史工具，当前管线不用）
   python tools/fetch_kb_sources.py --pages    # 按 tools/sources.json 的 fetch_pages 抓 MSD/ASPCA 页面正文
   python tools/fetch_kb_sources.py --all
 
@@ -44,7 +44,7 @@ def _get(url: str, tries: int = 3, timeout: int = 25) -> bytes:
 
 
 def fetch_wiki() -> None:
-    topics_path = os.path.join(ROOT, "tools", "wiki_topics.json")
+    topics_path = os.path.join(ROOT, "tools", "topics_legacy.json")
     topics = json.load(io.open(topics_path, encoding="utf-8"))
     titles = [t["wiki_title"] for t in topics]
     out_path = os.path.join(CACHE, "wiki_extracts.json")

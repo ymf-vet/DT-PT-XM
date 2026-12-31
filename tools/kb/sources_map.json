@@ -1,0 +1,1484 @@
+{
+ "version": "sources-1.0.0",
+ "updated": "2026-12-31",
+ "note": "知识库来源升级映射：专业条目以 MSD Veterinary Manual 等权威兽医手册/指南与同行评审论文为据；品种条目以 FCI/CFA 官方品种标准为据。所有 URL 经实测可达（DOI 除外，DOI 为规范永久链接）。",
+ "entries": {
+  "chocolate": {
+   "url": "https://www.msdvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Toxicology · Chocolate Toxicosis in Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "xylitol": {
+   "url": "https://www.msdvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Toxicology · Xylitol Toxicosis in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "onion": {
+   "url": "https://www.msdvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Toxicology · Garlic and Onion (Allium spp.) Toxicosis",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "grape": {
+   "url": "https://www.msdvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Toxicology · Grape, Raisin and Tamarind Toxicosis in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "ethylene_glycol": {
+   "url": "https://www.msdvetmanual.com/special-pet-topics/poisoning/ethylene-glycol-antifreeze-poisoning",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Special Pet Topics · Ethylene Glycol (Antifreeze) Poisoning",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "organophosphate": {
+   "url": "https://www.msdvetmanual.com/toxicology/insecticide-and-acaricide-organic-toxicity/organophosphate-toxicosis-in-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Toxicology · Organophosphate Toxicosis in Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "avocado": {
+   "url": "https://www.msdvetmanual.com/toxicology/food-hazards/avocado-persea-spp-toxicosis-in-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Toxicology · Avocado (Persea spp.) Toxicosis",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "mercury": {
+   "url": "https://www.msdvetmanual.com/special-pet-topics/poisoning/mercury-poisoning",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Special Pet Topics · Mercury Poisoning",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "lily": {
+   "url": "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Toxicology · Houseplants and Ornamentals Toxic to Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "nicotine": {
+   "url": "https://www.lung.org/blog/nicotine-poisoning-in-pets",
+   "src": "American Lung Association（改写）",
+   "ref": "American Lung Association · Keeping Your Pets Safe from Nicotine Poisoning",
+   "ev": "公共卫生机构",
+   "lic": "改写引用"
+  },
+  "carbon_monoxide": {
+   "url": "https://www.petmd.com/emergency/smoke-inhalation-in-dogs-and-cats",
+   "src": "PetMD 兽医撰写（改写）",
+   "ref": "PetMD · Smoke Inhalation in Dogs and Cats（一氧化碳与烟雾吸入）",
+   "ev": "兽医科普参考",
+   "lic": "改写引用"
+  },
+  "oleander": {
+   "url": "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Toxicology · Houseplants and Ornamentals Toxic to Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "castor_bean": {
+   "url": "https://www.msdvetmanual.com/special-pet-topics/poisoning/plants-poisonous-to-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Special Pet Topics · Plants Poisonous to Animals（蓖麻）",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "sago_palm": {
+   "url": "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Toxicology · Houseplants and Ornamentals Toxic to Animals（苏铁）",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "colchicum": {
+   "url": "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Toxicology · Houseplants and Ornamentals Toxic to Animals（秋水仙）",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "lily_of_valley": {
+   "url": "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Toxicology · Houseplants and Ornamentals Toxic to Animals（铃兰）",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "narcissus": {
+   "url": "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Toxicology · Houseplants and Ornamentals Toxic to Animals（石蒜科球根）",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "fpl": {
+   "url": "https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-panleukopenia",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Cat Owners · Feline Panleukopenia",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "cpv": {
+   "url": "https://www.msdvetmanual.com/digestive-system/infectious-diseases-of-the-gastrointestinal-tract-in-small-animals/canine-parvovirus-infection-parvoviral-enteritis-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Digestive System · Canine Parvovirus Infection",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "cdv": {
+   "url": "https://www.msdvetmanual.com/infectious-diseases/canine-distemper/canine-distemper",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Infectious Diseases · Canine Distemper",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "fip": {
+   "url": "https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-infectious-peritonitis-fip",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Cat Owners · Feline Infectious Peritonitis (FIP)",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "fiv": {
+   "url": "https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-immunodeficiency-virus-fiv",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Cat Owners · Feline Immunodeficiency Virus (FIV)",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "felv": {
+   "url": "https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-leukemia-virus-felv",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Cat Owners · Feline Leukemia Virus (FeLV)",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "rabies": {
+   "url": "https://www.msdvetmanual.com/dog-owners/brain-spinal-cord-and-nerve-disorders-of-dogs/rabies-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Rabies in Dogs；并参照中国 CDC 狂犬病暴露处置口径",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "lepto": {
+   "url": "https://www.msdvetmanual.com/dog-owners/disorders-affecting-multiple-body-systems-of-dogs/leptospirosis-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Leptospirosis in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "lyme": {
+   "url": "https://www.msdvetmanual.com/dog-owners/disorders-affecting-multiple-body-systems-of-dogs/lyme-disease-lyme-borreliosis-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Lyme Disease (Lyme Borreliosis) in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "flea": {
+   "url": "https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/fleas-of-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Fleas of Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "tick": {
+   "url": "https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/ticks-of-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Ticks of Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "toxoplasma": {
+   "url": "https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/toxoplasmosis-in-cats",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Cat Owners · Toxoplasmosis in Cats",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "lice": {
+   "url": "https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/lice-of-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Lice of Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "demodex": {
+   "url": "https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/mite-infestation-mange-acariasis-scabies-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Mite Infestation (Mange, Acariasis, Scabies) in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "heatstroke": {
+   "url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/what-to-do-in-a-dog-or-cat-emergency",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Special Pet Topics · What to Do in a Dog or Cat Emergency（热射病/过热）",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "hypoglycemia": {
+   "url": "https://www.msdvetmanual.com/endocrine-system/the-pancreas/diabetes-mellitus-in-dogs-and-cats",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Endocrine System · Diabetes Mellitus in Dogs and Cats（低血糖相关）",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "dehydration": {
+   "url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Special Pet Topics · Evaluation and Initial Treatment of Dog and Cat Emergencies",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "seizure": {
+   "url": "https://www.msdvetmanual.com/pharmacology/systemic-pharmacotherapeutics-of-the-nervous-system/anticonvulsants-for-emergency-treatment-of-seizures-in-dogs-and-cats",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Pharmacology · Emergency Treatment of Seizures in Dogs and Cats",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "shock": {
+   "url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Special Pet Topics · Evaluation and Initial Treatment of Dog and Cat Emergencies",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "dyspnea": {
+   "url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/what-to-do-in-a-dog-or-cat-emergency",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Special Pet Topics · What to Do in a Dog or Cat Emergency（呼吸急症）",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "burns": {
+   "url": "https://vcahospitals.com/know-your-pet/burns-in-dogs",
+   "src": "VCA Hospitals（改写）",
+   "ref": "VCA Know Your Pet · Burns in Dogs",
+   "ev": "临床兽医参考",
+   "lic": "改写引用"
+  },
+  "electrocution": {
+   "url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/lightning-strike-and-electrical-injury",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Special Pet Topics · Lightning Strike and Electrical Injury",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "drowning": {
+   "url": "https://www.petmd.com/cat/emergency/accidents-injuries/drowning-and-near-drowning-in-cats",
+   "src": "PetMD 兽医撰写（改写）",
+   "ref": "PetMD · Drowning and Near Drowning in Cats",
+   "ev": "兽医科普参考",
+   "lic": "改写引用"
+  },
+  "dka": {
+   "url": "https://www.msdvetmanual.com/endocrine-system/the-pancreas/diabetes-mellitus-in-dogs-and-cats",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Endocrine System · Diabetes Mellitus in Dogs and Cats（DKA）",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "vomiting": {
+   "url": "https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/vomiting-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Vomiting in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "diarrhea": {
+   "url": "https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Disorders of the Stomach and Intestines in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "cough": {
+   "url": "https://www.msdvetmanual.com/dog-owners/lung-and-airway-disorders-of-dogs/tracheobronchitis-bronchitis-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Tracheobronchitis and Bronchitis in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "fever": {
+   "url": "https://www.msdvetmanual.com/dog-owners/metabolic-disorders-of-dogs/fever-of-unknown-origin-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Fever of Unknown Origin in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "jaundice": {
+   "url": "https://www.msdvetmanual.com/digestive-system/pathophysiology-of-hepatic-disease-in-small-animals/jaundice-in-small-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Digestive System · Jaundice in Small Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "anemia": {
+   "url": "https://www.msdvetmanual.com/dog-owners/blood-disorders-of-dogs/anemia-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Anemia in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "constipation": {
+   "url": "https://www.msdvetmanual.com/digestive-system/diseases-of-the-large-intestine-in-small-animals/constipation-obstipation-and-megacolon-in-small-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Digestive System · Constipation, Obstipation and Megacolon in Small Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "hematochezia": {
+   "url": "https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-rectum-and-anus-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Disorders of the Rectum and Anus in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "hematuria": {
+   "url": "https://www.msdvetmanual.com/dog-owners/kidney-and-urinary-tract-disorders-of-dogs/urination-problems-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Urination Problems in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "weight_loss": {
+   "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/nutrition-in-disease-management-in-small-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Management and Nutrition · Nutrition in Disease Management in Small Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "lameness": {
+   "url": "https://www.msdvetmanual.com/dog-owners/bone-joint-and-muscle-disorders-of-dogs/lameness-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Lameness in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "pruritus": {
+   "url": "https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/itching-pruritus-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Itching (Pruritus) in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "conjunctivitis": {
+   "url": "https://www.msdvetmanual.com/dog-owners/eye-disorders-of-dogs/disorders-of-the-conjunctiva-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Disorders of the Conjunctiva in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "halitosis": {
+   "url": "https://www.msdvetmanual.com/digestive-system/dentistry-in-small-animals/periodontal-disease-in-small-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Digestive System · Periodontal Disease in Small Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "abdominal_pain": {
+   "url": "https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Disorders of the Stomach and Intestines in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "ataxia": {
+   "url": "https://www.petmd.com/dog/conditions/neurological/c_dg_ataxia",
+   "src": "PetMD 兽医撰写（改写）",
+   "ref": "PetMD · Ataxia in Dogs",
+   "ev": "兽医科普参考",
+   "lic": "改写引用"
+  },
+  "tremor": {
+   "url": "https://www.msdvetmanual.com/dog-owners/brain-spinal-cord-and-nerve-disorders-of-dogs/nervous-system-disorders-and-effects-of-injuries-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Nervous System Disorders and Effects of Injuries in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "coma": {
+   "url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Special Pet Topics · Evaluation and Initial Treatment of Dog and Cat Emergencies",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "pancreatitis": {
+   "url": "https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/pancreatitis-and-other-disorders-of-the-pancreas-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Pancreatitis and Other Disorders of the Pancreas in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "diabetes": {
+   "url": "https://www.msdvetmanual.com/endocrine-system/the-pancreas/diabetes-mellitus-in-dogs-and-cats",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Endocrine System · Diabetes Mellitus in Dogs and Cats",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "hyperthyroid": {
+   "url": "https://www.msdvetmanual.com/cat-owners/hormonal-disorders-of-cats/disorders-of-the-thyroid-gland-in-cats",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Cat Owners · Disorders of the Thyroid Gland in Cats",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "asthma": {
+   "url": "https://www.msdvetmanual.com/cat-owners/lung-and-airway-disorders-of-cats/tracheobronchitis-bronchitis-bronchial-asthma-in-cats",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Cat Owners · Tracheobronchitis, Bronchitis, and Bronchial Asthma in Cats",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "epilepsy": {
+   "url": "https://www.msdvetmanual.com/nervous-system/epilepsy-in-small-animals/epilepsy-in-small-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Nervous System · Epilepsy in Small Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "cataract": {
+   "url": "https://www.msdvetmanual.com/dog-owners/eye-disorders-of-dogs/disorders-of-the-lens-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Disorders of the Lens in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "glaucoma": {
+   "url": "https://www.msdvetmanual.com/dog-owners/eye-disorders-of-dogs/glaucoma-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Glaucoma in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "heart_failure": {
+   "url": "https://www.msdvetmanual.com/dog-owners/heart-and-blood-vessel-disorders-of-dogs/heart-failure-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Heart Failure in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "cystitis": {
+   "url": "https://www.msdvetmanual.com/cat-owners/kidney-and-urinary-tract-disorders-of-cats/sterile-cystitis-in-cats",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Cat Owners · Sterile Cystitis in Cats",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "pneumonia": {
+   "url": "https://www.msdvetmanual.com/dog-owners/lung-and-airway-disorders-of-dogs/pneumonia-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Pneumonia in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "bronchitis": {
+   "url": "https://www.msdvetmanual.com/dog-owners/lung-and-airway-disorders-of-dogs/bronchitis-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Bronchitis in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "rhinitis": {
+   "url": "https://www.msdvetmanual.com/dog-owners/lung-and-airway-disorders-of-dogs/rhinitis-and-sinusitis-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Rhinitis and Sinusitis in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "otitis_media": {
+   "url": "https://www.msdvetmanual.com/dog-owners/ear-disorders-of-dogs/otitis-media-and-interna-middle-and-inner-ear-infections-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Otitis Media and Interna in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "dermatitis": {
+   "url": "https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/dermatitis-and-dermatologic-problems-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Dermatitis and Dermatologic Problems in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "osteoarthritis": {
+   "url": "https://www.msdvetmanual.com/dog-owners/bone-joint-and-muscle-disorders-of-dogs/osteoarthritis-degenerative-joint-disease",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Osteoarthritis (Degenerative Joint Disease)",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "protein": {
+   "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/nutritional-requirements-of-small-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Management and Nutrition · Nutritional Requirements of Small Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "arginine": {
+   "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/nutritional-requirements-of-small-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Management and Nutrition · Nutritional Requirements of Small Animals（猫必需氨基酸）",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "vitamin_a": {
+   "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/nutritional-requirements-of-small-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Management and Nutrition · Nutritional Requirements of Small Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "vitamin_d": {
+   "url": "https://www.msdvetmanual.com/dog-owners/bone-joint-and-muscle-disorders-of-dogs/disorders-associated-with-calcium-phosphorus-and-vitamin-d-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Disorders Associated with Calcium, Phosphorus, and Vitamin D",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "fiber": {
+   "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/dog-and-cat-foods",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Management and Nutrition · Dog and Cat Foods",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "fat": {
+   "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/nutrition-in-disease-management-in-small-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Management and Nutrition · Nutrition in Disease Management in Small Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "probiotics": {
+   "url": "https://www.msdvetmanual.com/pharmacology/growth-promotants-and-production-enhancers/probiotics-for-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Pharmacology · Probiotics for Animals",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "periodontal": {
+   "url": "https://www.msdvetmanual.com/digestive-system/dentistry-in-small-animals/periodontal-disease-in-small-animals",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Digestive System · Periodontal Disease in Small Animals；并参照 WSAVA 全球牙科指南",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "litter_box": {
+   "url": "https://www.msdvetmanual.com/cat-owners/selecting-and-providing-a-home-for-a-cat/providing-a-litter-box-for-a-cat",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Cat Owners · Providing a Litter Box for a Cat",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "enrichment": {
+   "url": "https://indoorpet.osu.edu/cats",
+   "src": "Ohio State Indoor Pet Initiative（改写）",
+   "ref": "OSU Indoor Pet Initiative · Cats / Environmental Enrichment",
+   "ev": "兽医行为指南",
+   "lic": "改写引用"
+  },
+  "stress": {
+   "url": "https://www.msdvetmanual.com/cat-owners/behavior-of-cats/behavior-problems-in-cats",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Cat Owners · Behavior Problems in Cats",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "operant": {
+   "url": "https://www.msdvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Behavior Modification in Dogs（学习原理与强化）",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "reinforcement": {
+   "url": "https://www.msdvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Behavior Modification in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "clicker": {
+   "url": "https://www.msdvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Behavior Modification in Dogs（标记与正强化）",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "fear": {
+   "url": "https://www.msdvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Behavior Problems in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "pica": {
+   "url": "https://www.msdvetmanual.com/cat-owners/behavior-of-cats/behavior-problems-in-cats",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Cat Owners · Behavior Problems in Cats",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "coprophagia": {
+   "url": "https://www.msdvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs",
+   "src": "MSD Veterinary Manual（英文版摘要改写）",
+   "ref": "Dog Owners · Behavior Problems in Dogs",
+   "ev": "权威兽医手册",
+   "lic": "改写引用"
+  },
+  "kneading": {
+   "url": "https://www.sciencefocus.com/nature/why-do-cats-knead",
+   "src": "Science Focus 引 Cats Protection 猫行为专家（改写）",
+   "ref": "Interview with Dr Lauren Finka, Cats Protection, in Science Focus",
+   "ev": "猫行为专家访谈",
+   "lic": "改写引用"
+  },
+  "catnip": {
+   "url": "https://doi.org/10.1126/sciadv.abd9135",
+   "src": "Uenoyama et al., Science Advances 2021（CC BY，摘要改写）",
+   "ref": "Uenoyama R, et al. The characteristic response of domestic cats to plant iridoids allows them to gain chemical defense against mosquitoes. Science Advances 7(4):eabd9135",
+   "ev": "同行评审论文",
+   "lic": "CC BY 4.0",
+   "doi": "10.1126/sciadv.abd9135"
+  }
+ },
+ "breeds": {
+  "breed-dog-labrador": {
+   "url": "https://www.fci.be/en/nomenclature/LABRADOR-RETRIEVER-122.html",
+   "source": "FCI 官方品种标准（N°122）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°122 · LABRADOR RETRIEVER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-golden": {
+   "url": "https://www.fci.be/en/nomenclature/GOLDEN-RETRIEVER-111.html",
+   "source": "FCI 官方品种标准（N°111）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°111 · GOLDEN RETRIEVER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-german_shepherd": {
+   "url": "https://www.fci.be/en/nomenclature/GERMAN-SHEPHERD-DOG-166.html",
+   "source": "FCI 官方品种标准（N°166）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°166 · GERMAN SHEPHERD DOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-french_bulldog": {
+   "url": "https://www.fci.be/en/nomenclature/FRENCH-BULLDOG-101.html",
+   "source": "FCI 官方品种标准（N°101）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°101 · FRENCH BULLDOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-pug": {
+   "url": "https://www.fci.be/en/nomenclature/PUG-253.html",
+   "source": "FCI 官方品种标准（N°253）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°253 · PUG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-chihuahua": {
+   "url": "https://www.fci.be/en/nomenclature/CHIHUAHUA-218.html",
+   "source": "FCI 官方品种标准（N°218）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°218 · CHIHUAHUA（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-pomeranian": {
+   "url": "https://www.fci.be/en/nomenclature/GERMAN-SPITZ-97.html",
+   "source": "FCI 官方品种标准（N°97）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°97 · GERMAN SPITZ（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-yorkshire_terrier": {
+   "url": "https://www.fci.be/en/nomenclature/YORKSHIRE-TERRIER-86.html",
+   "source": "FCI 官方品种标准（N°86）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°86 · YORKSHIRE TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-dachshund": {
+   "url": "https://www.fci.be/en/nomenclature/DACHSHUND-148.html",
+   "source": "FCI 官方品种标准（N°148）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°148 · DACHSHUND（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-corgi": {
+   "url": "https://www.fci.be/en/nomenclature/WELSH-CORGI-PEMBROKE-39.html",
+   "source": "FCI 官方品种标准（N°39）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°39 · WELSH CORGI PEMBROKE（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-border_collie": {
+   "url": "https://www.fci.be/en/nomenclature/BORDER-COLLIE-297.html",
+   "source": "FCI 官方品种标准（N°297）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°297 · BORDER COLLIE（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-australian_shepherd": {
+   "url": "https://www.fci.be/en/nomenclature/AUSTRALIAN-SHEPHERD-342.html",
+   "source": "FCI 官方品种标准（N°342）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°342 · AUSTRALIAN SHEPHERD（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-shiba_inu": {
+   "url": "https://www.fci.be/en/nomenclature/SHIBA-257.html",
+   "source": "FCI 官方品种标准（N°257）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°257 · SHIBA（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-akita": {
+   "url": "https://www.fci.be/en/nomenclature/AKITA-255.html",
+   "source": "FCI 官方品种标准（N°255）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°255 · AKITA（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-samoyed": {
+   "url": "https://www.fci.be/en/nomenclature/SAMOYED-212.html",
+   "source": "FCI 官方品种标准（N°212）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°212 · SAMOYED（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-husky": {
+   "url": "https://www.fci.be/en/nomenclature/SIBERIAN-HUSKY-270.html",
+   "source": "FCI 官方品种标准（N°270）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°270 · SIBERIAN HUSKY（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-alaskan_malamute": {
+   "url": "https://www.fci.be/en/nomenclature/ALASKAN-MALAMUTE-243.html",
+   "source": "FCI 官方品种标准（N°243）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°243 · ALASKAN MALAMUTE（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-bernese_mountain": {
+   "url": "https://www.fci.be/en/nomenclature/BERNESE-MOUNTAIN-DOG-45.html",
+   "source": "FCI 官方品种标准（N°45）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°45 · BERNESE MOUNTAIN DOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-rottweiler": {
+   "url": "https://www.fci.be/en/nomenclature/ROTTWEILER-147.html",
+   "source": "FCI 官方品种标准（N°147）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°147 · ROTTWEILER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-doberman": {
+   "url": "https://www.fci.be/en/nomenclature/DOBERMANN-143.html",
+   "source": "FCI 官方品种标准（N°143）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°143 · DOBERMANN（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-great_dane": {
+   "url": "https://www.fci.be/en/nomenclature/GREAT-DANE-235.html",
+   "source": "FCI 官方品种标准（N°235）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°235 · GREAT DANE（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-st_bernard": {
+   "url": "https://www.fci.be/en/nomenclature/ST-BERNARD-61.html",
+   "source": "FCI 官方品种标准（N°61）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°61 · ST BERNARD（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-newfoundland": {
+   "url": "https://www.fci.be/en/nomenclature/NEWFOUNDLAND-50.html",
+   "source": "FCI 官方品种标准（N°50）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°50 · NEWFOUNDLAND（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-boxer": {
+   "url": "https://www.fci.be/en/nomenclature/BOXER-144.html",
+   "source": "FCI 官方品种标准（N°144）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°144 · BOXER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-beagle": {
+   "url": "https://www.fci.be/en/nomenclature/BEAGLE-161.html",
+   "source": "FCI 官方品种标准（N°161）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°161 · BEAGLE（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-poodle": {
+   "url": "https://www.fci.be/en/nomenclature/POODLE-172.html",
+   "source": "FCI 官方品种标准（N°172）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°172 · POODLE（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-bichon_frise": {
+   "url": "https://www.fci.be/en/nomenclature/BICHON-FRISE-215.html",
+   "source": "FCI 官方品种标准（N°215）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°215 · BICHON FRISE（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-maltese": {
+   "url": "https://www.fci.be/en/nomenclature/MALTESE-65.html",
+   "source": "FCI 官方品种标准（N°65）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°65 · MALTESE（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-shihtzu": {
+   "url": "https://www.fci.be/en/nomenclature/SHIH-TZU-208.html",
+   "source": "FCI 官方品种标准（N°208）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°208 · SHIH TZU（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-minischnauzer": {
+   "url": "https://www.fci.be/en/nomenclature/MINIATURE-SCHNAUZER-183.html",
+   "source": "FCI 官方品种标准（N°183）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°183 · MINIATURE SCHNAUZER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-west_highland": {
+   "url": "https://www.fci.be/en/nomenclature/WEST-HIGHLAND-WHITE-TERRIER-85.html",
+   "source": "FCI 官方品种标准（N°85）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°85 · WEST HIGHLAND WHITE TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-staffy": {
+   "url": "https://www.fci.be/en/nomenclature/STAFFORDSHIRE-BULL-TERRIER-76.html",
+   "source": "FCI 官方品种标准（N°76）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°76 · STAFFORDSHIRE BULL TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-pitbull": {
+   "url": null,
+   "source": "通用兽医常识",
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
+  },
+  "breed-dog-cane_corso": {
+   "url": "https://www.fci.be/en/nomenclature/ITALIAN-CANE-CORSO-343.html",
+   "source": "FCI 官方品种标准（N°343）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°343 · ITALIAN CANE CORSO（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-boerboel": {
+   "url": null,
+   "source": "通用兽医常识",
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
+  },
+  "breed-dog-shar_pei": {
+   "url": "https://www.fci.be/en/nomenclature/SHAR-PEI-309.html",
+   "source": "FCI 官方品种标准（N°309）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°309 · SHAR PEI（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-chow_chow": {
+   "url": "https://www.fci.be/en/nomenclature/CHOW-CHOW-205.html",
+   "source": "FCI 官方品种标准（N°205）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°205 · CHOW CHOW（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-akita_inu_note": {
+   "url": null,
+   "source": "通用兽医常识",
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
+  },
+  "breed-cat-domestic_shorthair": {
+   "url": null,
+   "source": "通用兽医常识",
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
+  },
+  "breed-cat-ragdoll": {
+   "url": "https://cfa.org/breed/ragdoll/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-maine_coon": {
+   "url": "https://cfa.org/breed/maine-coon-cat/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-british_shorthair": {
+   "url": "https://cfa.org/breed/british-shorthair/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-american_shorthair": {
+   "url": "https://cfa.org/breed/american-shorthair/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-siamese": {
+   "url": "https://cfa.org/breed/siamese/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-persian": {
+   "url": "https://cfa.org/breed/persian/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-exotic_shorthair": {
+   "url": "https://cfa.org/breed/exotic/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-scottish_fold": {
+   "url": "https://cfa.org/breed/scottish-fold/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-sphynx": {
+   "url": "https://cfa.org/breed/sphynx/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-bengal": {
+   "url": "https://cfa.org/breed/bengal/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-maine_coon_note": {
+   "url": null,
+   "source": "通用兽医常识",
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
+  },
+  "breed-dog-shepherd_white": {
+   "url": "https://www.fci.be/en/nomenclature/WHITE-SWISS-SHEPHERD-DOG-347.html",
+   "source": "FCI 官方品种标准（N°347）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°347 · WHITE SWISS SHEPHERD DOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-collie_rough": {
+   "url": "https://www.fci.be/en/nomenclature/COLLIE-ROUGH-156.html",
+   "source": "FCI 官方品种标准（N°156）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°156 · COLLIE ROUGH（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-shetland": {
+   "url": "https://www.fci.be/en/nomenclature/SHETLAND-SHEEPDOG-88.html",
+   "source": "FCI 官方品种标准（N°88）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°88 · SHETLAND SHEEPDOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-papillon": {
+   "url": "https://www.fci.be/en/nomenclature/CONTINENTAL-TOY-SPANIEL-77.html",
+   "source": "FCI 官方品种标准（N°77）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°77 · CONTINENTAL TOY SPANIEL（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-cavalier": {
+   "url": "https://www.fci.be/en/nomenclature/CAVALIER-KING-CHARLES-SPANIEL-136.html",
+   "source": "FCI 官方品种标准（N°136）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°136 · CAVALIER KING CHARLES SPANIEL（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-cocker_spaniel": {
+   "url": "https://www.fci.be/en/nomenclature/ENGLISH-COCKER-SPANIEL-5.html",
+   "source": "FCI 官方品种标准（N°5）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°5 · ENGLISH COCKER SPANIEL（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-springer_spaniel": {
+   "url": "https://www.fci.be/en/nomenclature/ENGLISH-SPRINGER-SPANIEL-125.html",
+   "source": "FCI 官方品种标准（N°125）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°125 · ENGLISH SPRINGER SPANIEL（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-vizsla": {
+   "url": "https://www.fci.be/en/nomenclature/HUNGARIAN-SHORT-HAIRED-POINTER-VIZSLA-57.html",
+   "source": "FCI 官方品种标准（N°57）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°57 · HUNGARIAN SHORT HAIRED POINTER VIZSLA（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-weimaraner": {
+   "url": "https://www.fci.be/en/nomenclature/WEIMARANER-99.html",
+   "source": "FCI 官方品种标准（N°99）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°99 · WEIMARANER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-pointer": {
+   "url": null,
+   "source": "通用兽医常识",
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
+  },
+  "breed-dog-setter_irish": {
+   "url": "https://www.fci.be/en/nomenclature/IRISH-RED-SETTER-120.html",
+   "source": "FCI 官方品种标准（N°120）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°120 · IRISH RED SETTER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-bloodhound": {
+   "url": "https://www.fci.be/en/nomenclature/BLOODHOUND-84.html",
+   "source": "FCI 官方品种标准（N°84）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°84 · BLOODHOUND（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-basenji": {
+   "url": "https://www.fci.be/en/nomenclature/BASENJI-43.html",
+   "source": "FCI 官方品种标准（N°43）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°43 · BASENJI（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-xh_terrier": {
+   "url": "https://www.fci.be/en/nomenclature/TIBETAN-TERRIER-209.html",
+   "source": "FCI 官方品种标准（N°209）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°209 · TIBETAN TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-lhasa": {
+   "url": "https://www.fci.be/en/nomenclature/LHASA-APSO-227.html",
+   "source": "FCI 官方品种标准（N°227）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°227 · LHASA APSO（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-american_bulldog": {
+   "url": null,
+   "source": "通用兽医常识",
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
+  },
+  "breed-dog-dogo_argentino": {
+   "url": "https://www.fci.be/en/nomenclature/DOGO-ARGENTINO-292.html",
+   "source": "FCI 官方品种标准（N°292）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°292 · DOGO ARGENTINO（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-beauceron": {
+   "url": "https://www.fci.be/en/nomenclature/BEAUCE-SHEEPDOG-44.html",
+   "source": "FCI 官方品种标准（N°44）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°44 · BEAUCE SHEEPDOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-briard": {
+   "url": "https://www.fci.be/en/nomenclature/BRIARD-113.html",
+   "source": "FCI 官方品种标准（N°113）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°113 · BRIARD（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-portuguese_water": {
+   "url": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
+   "source": "FCI 官方品种标准（N°37）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°37 · PORTUGUESE WATER DOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-lagotto": {
+   "url": null,
+   "source": "通用兽医常识",
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
+  },
+  "breed-dog-kuvasz": {
+   "url": "https://www.fci.be/en/nomenclature/KUVASZ-54.html",
+   "source": "FCI 官方品种标准（N°54）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°54 · KUVASZ（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-greater_swiss": {
+   "url": "https://www.fci.be/en/nomenclature/GREAT-SWISS-MOUNTAIN-DOG-58.html",
+   "source": "FCI 官方品种标准（N°58）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°58 · GREAT SWISS MOUNTAIN DOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-pyrenees": {
+   "url": "https://www.fci.be/en/nomenclature/PYRENEAN-MOUNTAIN-DOG-137.html",
+   "source": "FCI 官方品种标准（N°137）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°137 · PYRENEAN MOUNTAIN DOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-bearded_collie": {
+   "url": "https://www.fci.be/en/nomenclature/BEARDED-COLLIE-271.html",
+   "source": "FCI 官方品种标准（N°271）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°271 · BEARDED COLLIE（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-borzoi": {
+   "url": "https://www.fci.be/en/nomenclature/BORZOI-RUSSIAN-HUNTING-SIGHTHOUND-193.html",
+   "source": "FCI 官方品种标准（N°193）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°193 · BORZOI RUSSIAN HUNTING SIGHTHOUND（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-greyhound": {
+   "url": "https://www.fci.be/en/nomenclature/GREYHOUND-158.html",
+   "source": "FCI 官方品种标准（N°158）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°158 · GREYHOUND（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-whippet": {
+   "url": "https://www.fci.be/en/nomenclature/WHIPPET-162.html",
+   "source": "FCI 官方品种标准（N°162）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°162 · WHIPPET（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-saluki": {
+   "url": "https://www.fci.be/en/nomenclature/SALUKI-269.html",
+   "source": "FCI 官方品种标准（N°269）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°269 · SALUKI（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-jack_russell": {
+   "url": "https://www.fci.be/en/nomenclature/JACK-RUSSELL-TERRIER-345.html",
+   "source": "FCI 官方品种标准（N°345）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°345 · JACK RUSSELL TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-cairn_terrier": {
+   "url": "https://www.fci.be/en/nomenclature/CAIRN-TERRIER-4.html",
+   "source": "FCI 官方品种标准（N°4）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°4 · CAIRN TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-scottish_terrier": {
+   "url": "https://www.fci.be/en/nomenclature/SCOTTISH-TERRIER-73.html",
+   "source": "FCI 官方品种标准（N°73）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°73 · SCOTTISH TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-bull_terrier": {
+   "url": "https://www.fci.be/en/nomenclature/BULL-TERRIER-11.html",
+   "source": "FCI 官方品种标准（N°11）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°11 · BULL TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-boston_terrier": {
+   "url": "https://www.fci.be/en/nomenclature/BOSTON-TERRIER-140.html",
+   "source": "FCI 官方品种标准（N°140）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°140 · BOSTON TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-belgian_malinois": {
+   "url": "https://www.fci.be/en/nomenclature/BELGIAN-SHEPHERD-DOG-15.html",
+   "source": "FCI 官方品种标准（N°15）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°15 · BELGIAN SHEPHERD DOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-tibetan_mastiff": {
+   "url": "https://www.fci.be/en/nomenclature/TIBETAN-MASTIFF-230.html",
+   "source": "FCI 官方品种标准（N°230）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°230 · TIBETAN MASTIFF（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-dog-xolo": {
+   "url": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html",
+   "source": "FCI 官方品种标准（N°234）＋通用兽医常识",
+   "ref": "FCI Breed Nomenclature N°234 · XOLOITZCUINTLE（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "FCI"
+  },
+  "breed-cat-devon_rex": {
+   "url": "https://cfa.org/breed/devon-rex/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-cornish_rex": {
+   "url": "https://cfa.org/breed/cornish-rex/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-abyssinian": {
+   "url": "https://cfa.org/breed/abyssinian/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-somali": {
+   "url": "https://cfa.org/breed/somali/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-russian_blue": {
+   "url": "https://cfa.org/breed/russian-blue/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-burmese": {
+   "url": "https://cfa.org/breed/burmese/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-tonkinese": {
+   "url": "https://cfa.org/breed/tonkinese/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-turkish_angora": {
+   "url": "https://cfa.org/breed/turkish-angora/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-turkish_van": {
+   "url": "https://cfa.org/breed/turkish-van/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-norwegian_forest": {
+   "url": "https://cfa.org/breed/norwegian-forest-cat/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-siberian": {
+   "url": "https://cfa.org/breed/siberian/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-egyptian_mau": {
+   "url": "https://cfa.org/breed/egyptian-mau/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-ragamuffin": {
+   "url": "https://cfa.org/breed/ragamuffin/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-himalayan": {
+   "url": null,
+   "source": "通用兽医常识",
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
+  },
+  "breed-cat-chartreux": {
+   "url": "https://cfa.org/breed/chartreux/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-japanese_bobtail": {
+   "url": "https://cfa.org/breed/japanese-bobtail/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  },
+  "breed-cat-manx": {
+   "url": "https://cfa.org/breed/manx/",
+   "source": "CFA 品种标准＋通用兽医常识",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识",
+   "org": "CFA"
+  }
+ }
+}

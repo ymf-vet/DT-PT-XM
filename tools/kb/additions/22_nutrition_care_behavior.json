@@ -31,10 +31,11 @@
     "不要给犬猫长期素食",
     "不要盲目高蛋白补充"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/蛋白质",
-   "ref": "中文维基百科：蛋白质（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/nutritional-requirements-of-small-animals",
+   "ref": "Management and Nutrition · Nutritional Requirements of Small Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "arginine",
@@ -64,10 +65,11 @@
     "不要给猫长期素食",
     "不要自行大量补单一氨基酸"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/精氨酸",
-   "ref": "中文维基百科：精氨酸（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/nutritional-requirements-of-small-animals",
+   "ref": "Management and Nutrition · Nutritional Requirements of Small Animals（猫必需氨基酸）",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "vitamin_a",
@@ -99,10 +101,11 @@
     "不要把鱼肝油当日常保健品",
     "不要长期单一喂肝脏"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/维生素A",
-   "ref": "中文维基百科：维生素A（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/nutritional-requirements-of-small-animals",
+   "ref": "Management and Nutrition · Nutritional Requirements of Small Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "vitamin_d",
@@ -134,10 +137,11 @@
     "不要自行给人用维生素D",
     "不要以为「多补点没关系」"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/维生素D",
-   "ref": "中文维基百科：维生素D（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/bone-joint-and-muscle-disorders-of-dogs/disorders-associated-with-calcium-phosphorus-and-vitamin-d-in-dogs",
+   "ref": "Dog Owners · Disorders Associated with Calcium, Phosphorus, and Vitamin D",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "fiber",
@@ -169,10 +173,11 @@
     "不要大量喂人用纤维粉",
     "不要用纤维替代饮水"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/膳食纤维",
-   "ref": "中文维基百科：膳食纤维（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/dog-and-cat-foods",
+   "ref": "Management and Nutrition · Dog and Cat Foods",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "fat",
@@ -204,10 +209,11 @@
     "不要喂肥肉/油炸食品/大量肉汤",
     "不要突然换高脂粮"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/脂肪",
-   "ref": "中文维基百科：脂肪（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/nutrition-in-disease-management-in-small-animals",
+   "ref": "Management and Nutrition · Nutrition in Disease Management in Small Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "probiotics",
@@ -241,10 +247,11 @@
     "不要用人用益生菌替代兽医治疗",
     "不要用它代替补液"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/益生菌",
-   "ref": "中文维基百科：益生菌（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/pharmacology/growth-promotants-and-production-enhancers/probiotics-for-animals",
+   "ref": "Pharmacology · Probiotics for Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "periodontal",
@@ -279,10 +286,11 @@
     "不要用人用牙膏",
     "不要自己用工具抠牙结石"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/牙周病",
-   "ref": "中文维基百科：牙周病（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/digestive-system/dentistry-in-small-animals/periodontal-disease-in-small-animals",
+   "ref": "Digestive System · Periodontal Disease in Small Animals；并参照 WSAVA 全球牙科指南",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "litter_box",
@@ -315,10 +323,11 @@
     "不要用刺激性香味猫砂",
     "不要频繁突然换砂/换位置"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/猫砂",
-   "ref": "中文维基百科：猫砂（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/cat-owners/selecting-and-providing-a-home-for-a-cat/providing-a-litter-box-for-a-cat",
+   "ref": "Cat Owners · Providing a Litter Box for a Cat",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "enrichment",
@@ -352,10 +361,11 @@
     "不要只靠一个玩具/一根逗猫棒",
     "不要用惩罚解决无聊行为"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/环境丰容",
-   "ref": "中文维基百科：环境丰容（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "Ohio State Indoor Pet Initiative（改写）",
+   "url": "https://indoorpet.osu.edu/cats",
+   "ref": "OSU Indoor Pet Initiative · Cats / Environmental Enrichment",
+   "license": "改写引用",
+   "evidence_level": "兽医行为指南"
   },
   {
    "id": "stress",
@@ -389,10 +399,11 @@
     "不要强行拖出/惩罚",
     "不要频繁改变环境"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/应激",
-   "ref": "中文维基百科：应激（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/cat-owners/behavior-of-cats/behavior-problems-in-cats",
+   "ref": "Cat Owners · Behavior Problems in Cats",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "operant",
@@ -424,10 +435,11 @@
     "不要体罚/吓唬",
     "不要事后才奖励"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/操作性条件反射",
-   "ref": "中文维基百科：操作性条件反射（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs",
+   "ref": "Dog Owners · Behavior Modification in Dogs（学习原理与强化）",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "reinforcement",
@@ -458,10 +470,11 @@
     "不要用惩罚做主要手段",
     "不要一次练太久"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/强化",
-   "ref": "中文维基百科：强化（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs",
+   "ref": "Dog Owners · Behavior Modification in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "clicker",
@@ -491,10 +504,11 @@
     "不要在宠物做错时按响片",
     "不要训练时间过长/强迫"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/响片训练",
-   "ref": "中文维基百科：响片训练（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs",
+   "ref": "Dog Owners · Behavior Modification in Dogs（标记与正强化）",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "fear",
@@ -527,10 +541,11 @@
     "不要强行抱出/洪水法",
     "不要惩罚恐惧反应"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/恐惧",
-   "ref": "中文维基百科：恐惧（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs",
+   "ref": "Dog Owners · Behavior Problems in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "pica",
@@ -564,10 +579,11 @@
     "不要打骂（可能加重）",
     "不要以为「缺微量元素」就乱补"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/异食癖",
-   "ref": "中文维基百科：异食癖（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/cat-owners/behavior-of-cats/behavior-problems-in-cats",
+   "ref": "Cat Owners · Behavior Problems in Cats",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "coprophagia",
@@ -600,10 +616,11 @@
     "不要事后惩罚（它不懂）",
     "不要用刺激性偏方涂便便"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/食粪",
-   "ref": "中文维基百科：食粪（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs",
+   "ref": "Dog Owners · Behavior Problems in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "kneading",
@@ -635,10 +652,11 @@
     "不要粗暴打断/推开",
     "不要惩罚正常本能行为"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/踩奶",
-   "ref": "中文维基百科：踩奶（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "Science Focus 引 Cats Protection 猫行为专家（改写）",
+   "url": "https://www.sciencefocus.com/nature/why-do-cats-knead",
+   "ref": "Interview with Dr Lauren Finka, Cats Protection, in Science Focus",
+   "license": "改写引用",
+   "evidence_level": "猫行为专家访谈"
   },
   {
    "id": "catnip",
@@ -669,10 +687,12 @@
     "不要长期大量喂",
     "不要用猫薄荷替代互动/丰容"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/猫薄荷",
-   "ref": "中文维基百科：猫薄荷（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "Uenoyama et al., Science Advances 2021（CC BY，摘要改写）",
+   "url": "https://doi.org/10.1126/sciadv.abd9135",
+   "ref": "Uenoyama R, et al. The characteristic response of domestic cats to plant iridoids allows them to gain chemical defense against mosquitoes. Science Advances 7(4):eabd9135",
+   "license": "CC BY 4.0",
+   "evidence_level": "同行评审论文",
+   "doi": "10.1126/sciadv.abd9135"
   }
  ]
 }

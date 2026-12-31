@@ -1,0 +1,734 @@
+{
+ "source_batch": "wiki-0.2.0-a",
+ "note": "中文维基百科条目摘要改写（CC BY-SA 4.0，署名 + 原条目链接），按宠物场景结构化；另含 2 条急症常识。",
+ "entries": [
+  {
+   "id": "nicotine",
+   "cat": "毒物",
+   "title": "烟草 / 尼古丁（电子烟液、烟丝、口香糖）",
+   "aliases": [
+    "烟草",
+    "尼古丁",
+    "香烟",
+    "电子烟",
+    "烟丝",
+    "烟碱",
+    "nicotine"
+   ],
+   "species": "both",
+   "summary": "烟草和电子烟液含尼古丁，犬猫误食烟丝、烟头或喝下电子烟液可致流口水、呕吐、心跳快、震颤，严重时抽搐、呼吸无力。",
+   "signs": [
+    "流口水、呕吐、腹泻",
+    "烦躁、心跳快",
+    "肌肉震颤、无力",
+    "抽搐、呼吸变慢"
+   ],
+   "red_flags": [
+    "吃了烟头/烟丝或喝了电子烟液",
+    "抽搐、呼吸困难、站不起来"
+   ],
+   "do": [
+    "记下尼古丁来源和大概量",
+    "立刻联系兽医"
+   ],
+   "dont": [
+    "不要自行催吐",
+    "不要把烟灰缸、电子烟放在宠物够得到处"
+   ],
+   "source": "American Lung Association（改写）",
+   "url": "https://www.lung.org/blog/nicotine-poisoning-in-pets",
+   "ref": "American Lung Association · Keeping Your Pets Safe from Nicotine Poisoning",
+   "license": "改写引用",
+   "evidence_level": "公共卫生机构"
+  },
+  {
+   "id": "carbon_monoxide",
+   "cat": "毒物",
+   "title": "一氧化碳（燃气、炭火、汽车尾气）",
+   "aliases": [
+    "一氧化碳",
+    "煤气",
+    "炭火",
+    "尾气",
+    "CO中毒"
+   ],
+   "species": "both",
+   "summary": "密闭空间里烧炭、燃气泄漏或汽车尾气可致一氧化碳中毒：犬猫可突然精神差、牙龈樱桃红或发紫、呼吸急促、昏迷。",
+   "signs": [
+    "精神差、嗜睡",
+    "牙龈鲜红或发紫",
+    "呼吸急促、喘",
+    "走路不稳、昏迷"
+   ],
+   "red_flags": [
+    "在密闭空间烧炭/燃气/停车后长时间怠速",
+    "多只宠物同时精神差、牙龈颜色异常"
+   ],
+   "do": [
+    "立刻移到通风处、开窗，人也要离开现场",
+    "立刻送医，说明可能的一氧化碳来源"
+   ],
+   "dont": [
+    "不要留在现场继续观察",
+    "不要自行给宠物吸氧或用药"
+   ],
+   "source": "PetMD 兽医撰写（改写）",
+   "url": "https://www.petmd.com/emergency/smoke-inhalation-in-dogs-and-cats",
+   "ref": "PetMD · Smoke Inhalation in Dogs and Cats（一氧化碳与烟雾吸入）",
+   "license": "改写引用",
+   "evidence_level": "兽医科普参考"
+  },
+  {
+   "id": "oleander",
+   "cat": "毒物",
+   "title": "夹竹桃",
+   "aliases": [
+    "夹竹桃",
+    "洋夹竹桃",
+    "oleander"
+   ],
+   "species": "both",
+   "summary": "夹竹桃全株有毒，含强心苷，犬猫啃咬枝叶、花或喝泡过枝叶的水可致呕吐、流口水、心跳异常，严重时抽搐、猝死。",
+   "signs": [
+    "流口水、呕吐、腹痛",
+    "精神差、心跳慢或不齐",
+    "走路不稳、震颤",
+    "严重时抽搐、倒地"
+   ],
+   "red_flags": [
+    "啃咬夹竹桃枝叶/花",
+    "心跳很慢、站不起来"
+   ],
+   "do": [
+    "立刻就医",
+    "记下啃了哪部分、大概多少"
+   ],
+   "dont": [
+    "不要自行催吐",
+    "不要用夹竹桃枝逗宠物或当垫材"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+   "ref": "Toxicology · Houseplants and Ornamentals Toxic to Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "castor_bean",
+   "cat": "毒物",
+   "title": "蓖麻 / 蓖麻籽",
+   "aliases": [
+    "蓖麻",
+    "蓖麻籽",
+    "蓖麻油",
+    "ricin"
+   ],
+   "species": "both",
+   "summary": "蓖麻籽含蓖麻毒素，犬猫咬碎吞下可致严重呕吐、腹泻、腹痛、脱水，严重时多器官损伤；整颗吞下也可能在消化道释放毒素。",
+   "signs": [
+    "呕吐、腹泻（可带血）",
+    "腹痛、不吃",
+    "精神差、脱水",
+    "严重时抽搐、休克"
+   ],
+   "red_flags": [
+    "吃了蓖麻籽或蓖麻油产品",
+    "呕吐腹泻不止、精神极差"
+   ],
+   "do": [
+    "立刻就医",
+    "记下吃了几颗、是否咬碎"
+   ],
+   "dont": [
+    "不要自行催吐",
+    "不要把蓖麻籽当零食或玩具"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/special-pet-topics/poisoning/plants-poisonous-to-animals",
+   "ref": "Special Pet Topics · Plants Poisonous to Animals（蓖麻）",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "sago_palm",
+   "cat": "毒物",
+   "title": "苏铁 / 铁树（西米棕榈）",
+   "aliases": [
+    "苏铁",
+    "铁树",
+    "凤尾蕉",
+    "西米棕榈",
+    "sago palm"
+   ],
+   "species": "both",
+   "summary": "苏铁全株（尤其种子）含苏铁苷，犬猫误食可致呕吐、腹泻、腹痛，严重时肝损伤、黄疸、抽搐；犬误食种子风险高。",
+   "signs": [
+    "流口水、呕吐、腹泻",
+    "腹痛、不吃",
+    "黄疸（牙龈/眼白发黄）",
+    "走路不稳、抽搐"
+   ],
+   "red_flags": [
+    "啃咬苏铁种子/叶",
+    "黄疸、精神极差、抽搐"
+   ],
+   "do": [
+    "立刻就医，不要等症状",
+    "记下吃了哪部分"
+   ],
+   "dont": [
+    "不要自行催吐",
+    "不要把苏铁放在宠物可及处"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+   "ref": "Toxicology · Houseplants and Ornamentals Toxic to Animals（苏铁）",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "colchicum",
+   "cat": "毒物",
+   "title": "秋水仙",
+   "aliases": [
+    "秋水仙",
+    "秋水仙碱",
+    "colchicine"
+   ],
+   "species": "both",
+   "summary": "秋水仙含秋水仙碱，犬猫误食后数小时至数天出现呕吐、腹泻、腹痛，严重时多器官损伤、抽搐；潜伏期长，不要因当时没事就放心。",
+   "signs": [
+    "流口水、呕吐、腹泻",
+    "腹痛、不吃",
+    "精神差、虚弱",
+    "后期抽搐、呼吸费力"
+   ],
+   "red_flags": [
+    "啃咬秋水仙/误食秋水仙碱",
+    "呕吐腹泻持续、精神极差"
+   ],
+   "do": [
+    "立刻就医，说明误食时间",
+    "保留植物样本/照片"
+   ],
+   "dont": [
+    "不要自行催吐",
+    "不要等症状出现才处理"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+   "ref": "Toxicology · Houseplants and Ornamentals Toxic to Animals（秋水仙）",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "lily_of_valley",
+   "cat": "毒物",
+   "title": "铃兰",
+   "aliases": [
+    "铃兰",
+    "君影草",
+    "山谷百合",
+    "lily of the valley"
+   ],
+   "species": "both",
+   "summary": "铃兰含强心苷，犬猫误食花、叶或喝花瓶水可致流口水、呕吐、腹泻、心跳异常，严重时抽搐、昏迷。",
+   "signs": [
+    "流口水、呕吐、腹泻",
+    "腹痛、精神差",
+    "心跳慢或不齐",
+    "走路不稳、抽搐"
+   ],
+   "red_flags": [
+    "啃咬铃兰或喝了插花水",
+    "心跳很慢、站不起来"
+   ],
+   "do": [
+    "立刻就医",
+    "把植物/花瓶移走，记下误食部分"
+   ],
+   "dont": [
+    "不要自行催吐",
+    "不要把铃兰放在宠物可及处"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+   "ref": "Toxicology · Houseplants and Ornamentals Toxic to Animals（铃兰）",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "narcissus",
+   "cat": "毒物",
+   "title": "水仙 / 风信子等石蒜科球根",
+   "aliases": [
+    "水仙",
+    "水仙花",
+    "风信子",
+    "郁金香",
+    "球根"
+   ],
+   "species": "both",
+   "summary": "水仙等石蒜科植物的鳞茎含石蒜碱，犬猫误食球根（尤其把球根当洋葱/玩具）可致流口水、呕吐、腹泻、腹痛，严重时脱水、震颤。",
+   "signs": [
+    "流口水、呕吐、腹泻",
+    "腹痛、不吃",
+    "精神差、脱水",
+    "大量误食时震颤"
+   ],
+   "red_flags": [
+    "啃咬水仙/风信子球根",
+    "呕吐腹泻不止、精神极差"
+   ],
+   "do": [
+    "立刻就医",
+    "记下误食的是球根/叶/花"
+   ],
+   "dont": [
+    "不要自行催吐",
+    "不要把球根放在宠物能挖到的地方"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+   "ref": "Toxicology · Houseplants and Ornamentals Toxic to Animals（石蒜科球根）",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "mercury",
+   "cat": "毒物",
+   "title": "汞 / 水银（体温计、血压计、某些鱼）",
+   "aliases": [
+    "汞",
+    "水银",
+    "体温计",
+    "血压计",
+    "甲基汞"
+   ],
+   "species": "both",
+   "summary": "打破水银体温计后犬猫舔食水银珠、或长期吃高汞鱼类可致中毒：流口水、呕吐、口腔炎、走路不稳，慢性可致神经和肾损伤。",
+   "signs": [
+    "流口水、口腔红肿",
+    "呕吐、腹泻",
+    "走路不稳、震颤",
+    "慢性：消瘦、肾损伤"
+   ],
+   "red_flags": [
+    "打碎体温计后宠物舔食水银",
+    "流口水不止、走路不稳"
+   ],
+   "do": [
+    "先把宠物移开、开窗通风（别用吸尘器）",
+    "联系兽医，说明接触方式"
+   ],
+   "dont": [
+    "不要自行催吐",
+    "不要让宠物舔食或吸入水银蒸气"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/special-pet-topics/poisoning/mercury-poisoning",
+   "ref": "Special Pet Topics · Mercury Poisoning",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "lyme",
+   "cat": "传染病",
+   "title": "莱姆病（蜱媒）",
+   "aliases": [
+    "莱姆病",
+    "Lyme",
+    "蜱虫传播",
+    "伯氏疏螺旋体"
+   ],
+   "species": "both",
+   "summary": "莱姆病由蜱虫叮咬传播，犬感染后可能发热、关节肿痛、跛行、精神差；猫少见。蜱虫通常需附着较久才传播，及时检查并正确拔蜱很重要。",
+   "signs": [
+    "发热、精神差",
+    "关节肿、跛行（可换腿）",
+    "食欲差",
+    "淋巴结肿大"
+   ],
+   "red_flags": [
+    "被蜱叮咬后出现发热/跛行",
+    "多关节肿痛、走路困难"
+   ],
+   "do": [
+    "用细镊贴近皮肤夹住蜱口器垂直拔出",
+    "出现症状尽早就医，可能需要检测"
+   ],
+   "dont": [
+    "不要用手捏碎蜱虫或涂油使其窒息",
+    "不要等蜱自己掉"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/disorders-affecting-multiple-body-systems-of-dogs/lyme-disease-lyme-borreliosis-in-dogs",
+   "ref": "Dog Owners · Lyme Disease (Lyme Borreliosis) in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "lice",
+   "cat": "寄生虫",
+   "title": "虱（虱子）",
+   "aliases": [
+    "虱",
+    "虱子",
+    "虱毛目",
+    "lice"
+   ],
+   "species": "both",
+   "summary": "虱子寄生在毛发上吸血，犬猫感染后瘙痒、抓挠、脱毛、皮肤粗糙，严重时贫血；幼宠和体弱宠物更易中招。",
+   "signs": [
+    "瘙痒、频繁抓挠",
+    "被毛粗乱、脱毛",
+    "皮肤红、有皮屑",
+    "严重时牙龈苍白"
+   ],
+   "red_flags": [
+    "幼宠被毛上大量虱、牙龈苍白",
+    "抓挠致皮肤破损感染"
+   ],
+   "do": [
+    "就医确认并选择合适驱虫药",
+    "清洗垫料、梳理被毛"
+   ],
+   "dont": [
+    "不要自行用人用杀虫剂",
+    "不要与有虱宠物共用梳子/垫子"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/lice-of-dogs",
+   "ref": "Dog Owners · Lice of Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "demodex",
+   "cat": "寄生虫",
+   "title": "蠕形螨（毛囊螨）",
+   "aliases": [
+    "蠕形螨",
+    "毛囊螨",
+    "Demodex",
+    "螨虫"
+   ],
+   "species": "dog",
+   "summary": "蠕形螨常寄生在毛囊内，幼犬或免疫力下降时大量繁殖可致眼周/面部脱毛、皮肤发红、皮屑和继发感染；猫也可感染但少见。",
+   "signs": [
+    "眼周、口周脱毛",
+    "皮肤红、皮屑、结痂",
+    "瘙痒（继发感染时明显）",
+    "局部或全身脱毛"
+   ],
+   "red_flags": [
+    "大面积脱毛、皮肤破溃流脓",
+    "幼犬全身脱毛伴精神差"
+   ],
+   "do": [
+    "就医做皮肤刮片/镜检确诊",
+    "按兽医方案治疗并复查"
+   ],
+   "dont": [
+    "不要自行用激素药膏",
+    "不要与患病宠物共用梳子"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/mite-infestation-mange-acariasis-scabies-in-dogs",
+   "ref": "Dog Owners · Mite Infestation (Mange, Acariasis, Scabies) in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "shock",
+   "cat": "急症",
+   "title": "休克",
+   "aliases": [
+    "休克",
+    "循环衰竭",
+    "虚脱",
+    "shock"
+   ],
+   "species": "both",
+   "summary": "休克是有效循环血量不足、组织缺氧的急症：牙龈苍白或发灰、四肢发凉、心跳快而弱、精神萎靡甚至昏迷；失血、脱水、过敏、严重感染都可引起。",
+   "signs": [
+    "牙龈苍白/发灰",
+    "四肢冰凉、体温低",
+    "心跳快而弱、呼吸急促",
+    "精神极差、叫不应"
+   ],
+   "red_flags": [
+    "牙龈苍白、站不起来",
+    "大出血/剧烈呕吐腹泻后虚脱"
+   ],
+   "do": [
+    "立刻送医，路上保暖、保持安静",
+    "记下可能原因（外伤/失血/呕吐/过敏）"
+   ],
+   "dont": [
+    "不要喂食喂水",
+    "不要自行用药或拖延"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+   "ref": "Special Pet Topics · Evaluation and Initial Treatment of Dog and Cat Emergencies",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "dyspnea",
+   "cat": "急症",
+   "title": "呼吸困难",
+   "aliases": [
+    "呼吸困难",
+    "喘不上气",
+    "呼吸急促",
+    "dyspnea"
+   ],
+   "species": "both",
+   "summary": "呼吸急促、张口呼吸、伸颈、腹式呼吸、牙龈发紫都是呼吸困难的表现，可能来自心衰、肺水肿、气道阻塞、胸腔积液或中暑，属急症。",
+   "signs": [
+    "张口呼吸、伸颈",
+    "呼吸快而浅、腹部起伏大",
+    "牙龈/舌发紫",
+    "不愿躺下、坐立不安"
+   ],
+   "red_flags": [
+    "张口呼吸、牙龈发紫",
+    "突然呼吸费力、咳粉红色泡沫痰"
+   ],
+   "do": [
+    "保持安静、通风，立刻送医",
+    "让宠物保持舒服的姿势，不要强行按压"
+   ],
+   "dont": [
+    "不要自行喂药或喂水",
+    "不要让它剧烈活动"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/what-to-do-in-a-dog-or-cat-emergency",
+   "ref": "Special Pet Topics · What to Do in a Dog or Cat Emergency（呼吸急症）",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "burns",
+   "cat": "急症",
+   "title": "烧伤 / 烫伤",
+   "aliases": [
+    "烧伤",
+    "烫伤",
+    "灼伤",
+    "热水",
+    "火灾"
+   ],
+   "species": "both",
+   "summary": "热水、热油、火焰、电热毯或化学物品可致烧伤：皮肤红、起泡、焦黑、疼痛；大面积烧伤可致休克和感染，需立刻就医。",
+   "signs": [
+    "皮肤发红、起泡",
+    "毛发焦糊、皮肤焦黑",
+    "疼痛、叫、舔咬",
+    "大面积时精神差、站不起来"
+   ],
+   "red_flags": [
+    "大面积/深层烧伤",
+    "面部/口腔/呼吸道烧伤",
+    "火灾后咳嗽、呼吸费力"
+   ],
+   "do": [
+    "用常温清水冲淋降温（不要冰敷）",
+    "用干净湿布覆盖，立刻送医"
+   ],
+   "dont": [
+    "不要涂牙膏/酱油/油膏",
+    "不要撕扯粘住的衣物或焦痂"
+   ],
+   "source": "VCA Hospitals（改写）",
+   "url": "https://vcahospitals.com/know-your-pet/burns-in-dogs",
+   "ref": "VCA Know Your Pet · Burns in Dogs",
+   "license": "改写引用",
+   "evidence_level": "临床兽医参考"
+  },
+  {
+   "id": "electrocution",
+   "cat": "急症",
+   "title": "触电",
+   "aliases": [
+    "触电",
+    "电击",
+    "咬电线",
+    "electric shock"
+   ],
+   "species": "both",
+   "summary": "幼宠啃咬电线、舔插座可致触电：口腔灼伤、流口水、抽搐、呼吸困难、心跳骤停；先断电再接触宠物。",
+   "signs": [
+    "口腔/舌头灼伤、流口水",
+    "抽搐、意识丧失",
+    "呼吸急促或停止",
+    "心跳异常"
+   ],
+   "red_flags": [
+    "咬电线后倒地/抽搐",
+    "口腔发黑、呼吸困难"
+   ],
+   "do": [
+    "先切断电源（拔插头/关总闸）再靠近",
+    "立刻送医，即使看起来没事也要检查"
+   ],
+   "dont": [
+    "不要带电直接抱宠物",
+    "不要自行喂水或用药"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/lightning-strike-and-electrical-injury",
+   "ref": "Special Pet Topics · Lightning Strike and Electrical Injury",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "drowning",
+   "cat": "急症",
+   "title": "溺水",
+   "aliases": [
+    "溺水",
+    "淹水",
+    "落水",
+    "drowning"
+   ],
+   "species": "both",
+   "summary": "溺水后即使宠物看起来恢复，也可能在数小时后出现肺水肿、呼吸困难和感染；落水后要立刻检查呼吸并送医观察。",
+   "signs": [
+    "呛咳、呼吸急促",
+    "精神差、嗜睡",
+    "牙龈发紫",
+    "体温低、发抖"
+   ],
+   "red_flags": [
+    "落水后呛咳、呼吸费力",
+    "精神萎靡、叫不应"
+   ],
+   "do": [
+    "立刻清理口鼻异物、保持呼吸道通畅",
+    "尽快送医，说明落水时间与水温"
+   ],
+   "dont": [
+    "不要倒提控水或剧烈摇晃",
+    "不要因为「咳出水了」就不就医"
+   ],
+   "source": "PetMD 兽医撰写（改写）",
+   "url": "https://www.petmd.com/cat/emergency/accidents-injuries/drowning-and-near-drowning-in-cats",
+   "ref": "PetMD · Drowning and Near Drowning in Cats",
+   "license": "改写引用",
+   "evidence_level": "兽医科普参考"
+  },
+  {
+   "id": "dka",
+   "cat": "急症",
+   "title": "糖尿病酮症酸中毒（DKA）",
+   "aliases": [
+    "酮症酸中毒",
+    "DKA",
+    "糖尿病急症"
+   ],
+   "species": "both",
+   "summary": "未控制或未发现的糖尿病可发展为酮症酸中毒：呕吐、不吃、口渴尿多、呼吸深快、呼气有烂苹果味、精神极差，属急症。",
+   "signs": [
+    "呕吐、不吃",
+    "口渴、尿多",
+    "呼吸深快、呼气有甜/烂苹果味",
+    "精神极差、走路不稳"
+   ],
+   "red_flags": [
+    "糖尿病宠物突然不吃、呕吐",
+    "呼吸深快、叫不应"
+   ],
+   "do": [
+    "立刻送医",
+    "记下饮水、排尿、呕吐情况"
+   ],
+   "dont": [
+    "不要自行调整胰岛素或停药",
+    "不要喂食喂水后拖延"
+   ],
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/endocrine-system/the-pancreas/diabetes-mellitus-in-dogs-and-cats",
+   "ref": "Endocrine System · Diabetes Mellitus in Dogs and Cats（DKA）",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
+  },
+  {
+   "id": "gdv",
+   "cat": "急症",
+   "title": "胃扩张扭转（GDV / 胀气）",
+   "aliases": [
+    "胃扩张扭转",
+    "GDV",
+    "胃胀气",
+    "胀气",
+    "bloat"
+   ],
+   "species": "dog",
+   "summary": "大型深胸犬（德牧、大丹、拉布拉多等）进食后腹胀、干呕却吐不出、流口水、坐立不安，可能是胃扩张扭转，属致命急症。",
+   "signs": [
+    "腹部迅速胀大",
+    "干呕、想吐吐不出",
+    "流口水、喘",
+    "坐立不安、站不起来"
+   ],
+   "red_flags": [
+    "饭后腹部胀大+干呕",
+    "牙龈苍白、虚脱"
+   ],
+   "do": [
+    "立刻送医，路上保持安静",
+    "记下进食时间和量"
+   ],
+   "dont": [
+    "不要按揉肚子",
+    "不要喂水喂食或催吐"
+   ],
+   "source": "临床常识",
+   "url": null,
+   "ref": "大型深胸犬急症；参见 MSD Veterinary Manual: Gastric Dilatation and Volvulus",
+   "license": "常识",
+   "evidence_level": "常识"
+  },
+  {
+   "id": "anaphylaxis",
+   "cat": "急症",
+   "title": "过敏性休克",
+   "aliases": [
+    "过敏",
+    "过敏性休克",
+    "anaphylaxis",
+    "疫苗过敏",
+    "蜂蜇过敏"
+   ],
+   "species": "both",
+   "summary": "疫苗、蜂蜇、药物或食物过敏可致急性过敏反应：脸/眼睑肿胀、荨麻疹、呕吐、呼吸困难、虚脱，需立刻就医。",
+   "signs": [
+    "脸/眼睑/嘴唇肿",
+    "皮肤红疹、瘙痒",
+    "呕吐、腹泻",
+    "呼吸急促、站不起来"
+   ],
+   "red_flags": [
+    "面部肿胀+呼吸困难",
+    "接种/用药/蜂蜇后突然虚脱"
+   ],
+   "do": [
+    "立刻送医",
+    "记下过敏原和发生时间"
+   ],
+   "dont": [
+    "不要自行喂抗过敏药",
+    "不要等症状自己缓解"
+   ],
+   "source": "临床常识",
+   "url": null,
+   "ref": "临床常识（与毒物/蜂蜇条目互参）",
+   "license": "常识",
+   "evidence_level": "常识"
+  }
+ ]
+}

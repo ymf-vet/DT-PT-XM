@@ -32,10 +32,11 @@
     "不要自行用人用泻药",
     "不要长期不处理"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/便秘",
-   "ref": "中文维基百科：便秘（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/digestive-system/diseases-of-the-large-intestine-in-small-animals/constipation-obstipation-and-megacolon-in-small-animals",
+   "ref": "Digestive System · Constipation, Obstipation and Megacolon in Small Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "hematochezia",
@@ -69,10 +70,11 @@
     "不要自行喂止泻药/止血药",
     "不要忽视幼宠便血"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/便血",
-   "ref": "中文维基百科：便血（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-rectum-and-anus-in-dogs",
+   "ref": "Dog Owners · Disorders of the Rectum and Anus in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "hematuria",
@@ -105,10 +107,11 @@
     "不要自行喂消炎药/止血药",
     "不要把血尿当「上火」"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/血尿",
-   "ref": "中文维基百科：血尿（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/kidney-and-urinary-tract-disorders-of-dogs/urination-problems-in-dogs",
+   "ref": "Dog Owners · Urination Problems in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "weight_loss",
@@ -142,10 +145,11 @@
     "不要自行加餐/喂保健品替代检查",
     "不要以为「老了就会瘦」"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/消瘦",
-   "ref": "中文维基百科：消瘦（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/nutrition-in-disease-management-in-small-animals",
+   "ref": "Management and Nutrition · Nutrition in Disease Management in Small Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "lameness",
@@ -179,10 +183,11 @@
     "不要自行喂人用止痛药",
     "不要强行拉伸/按摩患肢"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/跛行",
-   "ref": "中文维基百科：跛行（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/bone-joint-and-muscle-disorders-of-dogs/lameness-in-dogs",
+   "ref": "Dog Owners · Lameness in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "pruritus",
@@ -216,10 +221,11 @@
     "不要自行用激素/人用药膏",
     "不要频繁用人用洗发水洗澡"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/瘙痒",
-   "ref": "中文维基百科：瘙痒（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/itching-pruritus-in-dogs",
+   "ref": "Dog Owners · Itching (Pruritus) in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "conjunctivitis",
@@ -253,10 +259,11 @@
     "不要自行用抗生素/激素眼药水",
     "不要用酒精/双氧水洗眼"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/结膜炎",
-   "ref": "中文维基百科：结膜炎（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/eye-disorders-of-dogs/disorders-of-the-conjunctiva-in-dogs",
+   "ref": "Dog Owners · Disorders of the Conjunctiva in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "halitosis",
@@ -289,10 +296,11 @@
     "不要用人用牙膏",
     "不要只靠口香糖/漱口水掩盖"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/口臭",
-   "ref": "中文维基百科：口臭（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/digestive-system/dentistry-in-small-animals/periodontal-disease-in-small-animals",
+   "ref": "Digestive System · Periodontal Disease in Small Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "abdominal_pain",
@@ -326,10 +334,11 @@
     "不要自行喂止痛药/泻药",
     "不要按揉肚子（警惕胀气/异物）"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/腹痛",
-   "ref": "中文维基百科：腹痛（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs",
+   "ref": "Dog Owners · Disorders of the Stomach and Intestines in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "ataxia",
@@ -363,10 +372,11 @@
     "不要自行喂药",
     "不要让它上下楼梯/跳沙发"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/共济失调",
-   "ref": "中文维基百科：共济失调（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "PetMD 兽医撰写（改写）",
+   "url": "https://www.petmd.com/dog/conditions/neurological/c_dg_ataxia",
+   "ref": "PetMD · Ataxia in Dogs",
+   "license": "改写引用",
+   "evidence_level": "兽医科普参考"
   },
   {
    "id": "tremor",
@@ -400,10 +410,11 @@
     "不要自行喂食喂药",
     "不要用被子紧紧包裹限制呼吸"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/震颤",
-   "ref": "中文维基百科：震颤（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/brain-spinal-cord-and-nerve-disorders-of-dogs/nervous-system-disorders-and-effects-of-injuries-in-dogs",
+   "ref": "Dog Owners · Nervous System Disorders and Effects of Injuries in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "coma",
@@ -436,10 +447,11 @@
     "不要喂水喂药",
     "不要摇晃或拍打"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/昏迷",
-   "ref": "中文维基百科：昏迷（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+   "ref": "Special Pet Topics · Evaluation and Initial Treatment of Dog and Cat Emergencies",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "diabetes",
@@ -471,10 +483,11 @@
     "不要自行用人用降糖药",
     "不要随意停药/改剂量"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/糖尿病",
-   "ref": "中文维基百科：糖尿病（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/endocrine-system/the-pancreas/diabetes-mellitus-in-dogs-and-cats",
+   "ref": "Endocrine System · Diabetes Mellitus in Dogs and Cats",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "hyperthyroid",
@@ -506,10 +519,11 @@
     "不要自行用药或补碘",
     "不要以为「老了瘦点正常」"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/甲状腺功能亢进",
-   "ref": "中文维基百科：甲状腺功能亢进（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/cat-owners/hormonal-disorders-of-cats/disorders-of-the-thyroid-gland-in-cats",
+   "ref": "Cat Owners · Disorders of the Thyroid Gland in Cats",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "asthma",
@@ -541,10 +555,11 @@
     "不要自行用吸入药/激素",
     "不要把咳喘都当毛球"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/哮喘",
-   "ref": "中文维基百科：哮喘（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/cat-owners/lung-and-airway-disorders-of-cats/tracheobronchitis-bronchitis-bronchial-asthma-in-cats",
+   "ref": "Cat Owners · Tracheobronchitis, Bronchitis, and Bronchial Asthma in Cats",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "epilepsy",
@@ -578,10 +593,11 @@
     "不要往嘴里塞勺子/手指",
     "不要按压四肢或泼冷水"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/癫痫",
-   "ref": "中文维基百科：癫痫（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/nervous-system/epilepsy-in-small-animals/epilepsy-in-small-animals",
+   "ref": "Nervous System · Epilepsy in Small Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "cataract",
@@ -613,10 +629,11 @@
     "不要自行滴人用眼药水",
     "不要以为「眼睛白点」只是老了"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/白内障",
-   "ref": "中文维基百科：白内障（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/eye-disorders-of-dogs/disorders-of-the-lens-in-dogs",
+   "ref": "Dog Owners · Disorders of the Lens in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "glaucoma",
@@ -647,10 +664,11 @@
     "不要自行用眼药水",
     "不要拖延（可能很快失明）"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/青光眼",
-   "ref": "中文维基百科：青光眼（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/eye-disorders-of-dogs/glaucoma-in-dogs",
+   "ref": "Dog Owners · Glaucoma in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "heart_failure",
@@ -683,10 +701,11 @@
     "不要自行用人用强心药",
     "不要大量输液/喂盐分高的食物"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/心力衰竭",
-   "ref": "中文维基百科：心力衰竭（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/heart-and-blood-vessel-disorders-of-dogs/heart-failure-in-dogs",
+   "ref": "Dog Owners · Heart Failure in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "cystitis",
@@ -719,10 +738,11 @@
     "不要自行喂消炎药",
     "不要憋尿或减少饮水"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/膀胱炎",
-   "ref": "中文维基百科：膀胱炎（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/cat-owners/kidney-and-urinary-tract-disorders-of-cats/sterile-cystitis-in-cats",
+   "ref": "Cat Owners · Sterile Cystitis in Cats",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "pneumonia",
@@ -754,10 +774,11 @@
     "不要自行喂人用抗生素/止咳药",
     "不要剧烈运动"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/肺炎",
-   "ref": "中文维基百科：肺炎（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/lung-and-airway-disorders-of-dogs/pneumonia-in-dogs",
+   "ref": "Dog Owners · Pneumonia in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "bronchitis",
@@ -790,10 +811,11 @@
     "不要自行喂人用止咳药",
     "不要把持续咳嗽当「呛到了」"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/支气管炎",
-   "ref": "中文维基百科：支气管炎（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/lung-and-airway-disorders-of-dogs/bronchitis-in-dogs",
+   "ref": "Dog Owners · Bronchitis in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "rhinitis",
@@ -826,10 +848,11 @@
     "不要自行喂人用感冒药",
     "不要用刺激性喷雾"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/鼻炎",
-   "ref": "中文维基百科：鼻炎（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/lung-and-airway-disorders-of-dogs/rhinitis-and-sinusitis-in-dogs",
+   "ref": "Dog Owners · Rhinitis and Sinusitis in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "otitis_media",
@@ -863,10 +886,11 @@
     "不要用棉签深捅耳道",
     "不要自行用偏方滴耳"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/中耳炎",
-   "ref": "中文维基百科：中耳炎（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/ear-disorders-of-dogs/otitis-media-and-interna-middle-and-inner-ear-infections-in-dogs",
+   "ref": "Dog Owners · Otitis Media and Interna in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "dermatitis",
@@ -900,10 +924,11 @@
     "不要自行用激素/人用药膏",
     "不要频繁用刺激性洗剂洗澡"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/皮炎",
-   "ref": "中文维基百科：皮炎（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/dermatitis-and-dermatologic-problems-in-dogs",
+   "ref": "Dog Owners · Dermatitis and Dermatologic Problems in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "osteoarthritis",
@@ -937,10 +962,11 @@
     "不要自行喂人用止痛药",
     "不要因为「老了」就不处理疼痛"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/骨关节炎",
-   "ref": "中文维基百科：骨关节炎（摘要改写）",
-   "license": "CC BY-SA 4.0"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/bone-joint-and-muscle-disorders-of-dogs/osteoarthritis-degenerative-joint-disease",
+   "ref": "Dog Owners · Osteoarthritis (Degenerative Joint Disease)",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   }
  ]
 }

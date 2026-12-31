@@ -7,22 +7,21 @@
 ## 养宠知识库（`params/kb.json` / `app/assets/kb/kb.json`）
 
 知识库为科普参考，**不替代执业兽医诊断**；与三册内核结论冲突时以内核卡面为准。
-每条条目内都带 `source` / `source_url` / `license` 字段，逐条注明来源与许可：
+每条条目内都带 `source` / `url` / `ref` / `license` / `evidence_level` 字段，逐条注明来源、证据等级与许可；**不采用维基百科作为知识库来源**。
 
-| 来源（`license` 字段） | 条目数 | 许可 / 使用方式 |
+| 来源（按 `license` 与机构） | 条目数 | 许可 / 使用方式 |
 |---|---|---|
-| 维基百科摘编（CC BY-SA 4.0） | 93 | **CC BY-SA 4.0**：摘要改写并保留署名与原条目链接 |
-| 品种条目（维基摘编 / 常识） | 104 | **CC BY-SA 4.0 / 常识**：品种标准 + 维基摘编，保留署名与链接 |
-| MSD Veterinary Manual、ASPCA Animal Poison Control | 29 | 改写引用，附原页面链接（英文兽医版无官方中文，按英文摘要改写） |
-| 喻式法原文册（DT / PT / XM） | 58 | 本项目原文，标注原文节号 |
-| 常识 / 默沙东兽医手册英文版摘要改写 | 288 | 通用兽医常识整理，标注来源 |
-| 常识条目（含家畜科普 12 条） | 23 | 本项目整理 |
+| FCI / CFA 官方品种标准 | 95 | **改写引用**：体型/被毛/性格依官方标准，寿命与健康倾向另标通用兽医常识；保留标准编号与链接 |
+| MSD Veterinary Manual（英文版摘要改写） | 108 | **改写引用**：含本次升级 85 条与既有 23 条；英文兽医版无官方中文，按英文摘要改写并署名 + 原页面链接 |
+| 其他权威兽医/公共卫生来源（ASPCA 6、PetMD 3、美国肺脏协会、VCA、Ohio State Indoor Pet Initiative、Cats Protection 专家访谈各 1） | 13 | **改写引用**：摘要改写并署名 + 原页面链接 |
+| 同行评审论文（*Science Advances* 2021） | 1 | **CC BY 4.0**：Uenoyama R, et al. *The characteristic response of domestic cats to plant iridoids allows them to gain chemical defense against mosquitoes*, 7(4):eabd9135, DOI `10.1126/sciadv.abd9135`；摘要改写并署名 |
+| 喻式法原文册（DT / PT / XM） | 58 | **原文节号**：本项目原文，标注原文节号 |
+| 通用兽医常识 / 默沙东兽医手册英文版摘要改写 | 288 | 通用兽医常识整理，标注来源 |
+| 常识条目 | 20 | 本项目整理 |
 
-合计 **595 条 / 13 类**（`kb-1.0.0`）。知识库数据整体按 **CC BY-SA 4.0** 共享：再分发或改编时请保留署名、原链接与相同许可。
+合计 **583 条 / 12 类**（`kb-1.1.0`，仅犬猫；按 `license` 字段：改写引用 216 / 常识·MSD 英文版摘要改写 288 / 原文节号 58 / 常识 20 / CC BY 4.0 1）。知识库数据整体按 **CC BY-SA 4.0** 共享：再分发或改编时请保留署名、原链接与相同许可；单篇 CC BY 论文按其许可另行署名。
 
-「执业兽医考试预览」题库（`app/assets/exam/questions.json` / `params/exam-questions.json`）已改为**历年真题整理版**（见下节），不再由知识库条目改写。
-维基百科条目原文版权归维基百科贡献者所有（CC BY-SA 4.0，
-https://creativecommons.org/licenses/by-sa/4.0/ ）。
+「执业兽医考试预览」主题库（`app/assets/exam/questions.json`）为**历年真题整理版**（见下节），不再由知识库条目改写；`params/exam-questions.json` 为早期由知识库改写的 64 题模拟预览（`exam-preview-0.2.0`），其 36 条维基来源已随 `kb-1.1.0` 重写为 MSD Veterinary Manual、FCI 官方品种标准、Ohio State Indoor Pet Initiative 等权威来源与原链接，不再引用维基百科。
 
 
 ## 执业兽医考试预览（真题与大纲）

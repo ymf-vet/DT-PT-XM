@@ -26,10 +26,11 @@
     "不要忽略耳臭与抓耳",
     "不要让幼犬过度跳跃"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/White_Shepherd",
-   "ref": "瑞士白色牧羊犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°347）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/WHITE-SWISS-SHEPHERD-DOG-347.html",
+   "ref": "FCI Breed Nomenclature N°347 · WHITE SWISS SHEPHERD DOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-collie_rough",
@@ -57,10 +58,11 @@
     "不要忽略眼部不适",
     "不要让长毛打结"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Rough_Collie",
-   "ref": "苏格兰牧羊犬（长毛）品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°156）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/COLLIE-ROUGH-156.html",
+   "ref": "FCI Breed Nomenclature N°156 · COLLIE ROUGH（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-shetland",
@@ -88,10 +90,11 @@
     "不要让其长期焦虑独处",
     "不要惩罚式训练敏感犬"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Shetland_Sheepdog",
-   "ref": "喜乐蒂牧羊犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°88）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/SHETLAND-SHEEPDOG-88.html",
+   "ref": "FCI Breed Nomenclature N°88 · SHETLAND SHEEPDOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-papillon",
@@ -119,10 +122,11 @@
     "不要让幼犬空腹过久",
     "不要忽略后肢弹跳"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Papillon_dog",
-   "ref": "蝴蝶犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°77）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/CONTINENTAL-TOY-SPANIEL-77.html",
+   "ref": "FCI Breed Nomenclature N°77 · CONTINENTAL TOY SPANIEL（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-cavalier",
@@ -150,10 +154,11 @@
     "不要忽略咳嗽与活动不耐受",
     "不要抓挠耳部不管"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Cavalier_King_Charles_Spaniel",
-   "ref": "骑士查理王小猎犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°136）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/CAVALIER-KING-CHARLES-SPANIEL-136.html",
+   "ref": "FCI Breed Nomenclature N°136 · CAVALIER KING CHARLES SPANIEL（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-cocker_spaniel",
@@ -181,10 +186,11 @@
     "不要让耳朵长期潮湿",
     "不要忽略耳臭与甩头"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Cocker_Spaniel",
-   "ref": "可卡犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°5）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/ENGLISH-COCKER-SPANIEL-5.html",
+   "ref": "FCI Breed Nomenclature N°5 · ENGLISH COCKER SPANIEL（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-springer_spaniel",
@@ -212,10 +218,11 @@
     "不要长时间圈养不运动",
     "不要忽略耳部感染"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/English_Springer_Spaniel",
-   "ref": "英国史宾格犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°125）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/ENGLISH-SPRINGER-SPANIEL-125.html",
+   "ref": "FCI Breed Nomenclature N°125 · ENGLISH SPRINGER SPANIEL（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-vizsla",
@@ -243,10 +250,11 @@
     "不要长期独处",
     "不要忽略焦虑破坏行为"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Vizsla",
-   "ref": "维兹拉犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°57）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/HUNGARIAN-SHORT-HAIRED-POINTER-VIZSLA-57.html",
+   "ref": "FCI Breed Nomenclature N°57 · HUNGARIAN SHORT HAIRED POINTER VIZSLA（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-weimaraner",
@@ -274,10 +282,11 @@
     "饭后不要剧烈运动",
     "不要让其无聊独处"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Weimaraner",
-   "ref": "威玛猎犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°99）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/WEIMARANER-99.html",
+   "ref": "FCI Breed Nomenclature N°99 · WEIMARANER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-pointer",
@@ -305,10 +314,11 @@
     "不要缺乏运动",
     "不要忽略耳部异常"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/German_Shorthaired_Pointer",
-   "ref": "德国短毛指示犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "通用兽医常识",
+   "url": null,
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
   },
   {
    "id": "breed-dog-setter_irish",
@@ -336,10 +346,11 @@
     "饭后不要剧烈运动",
     "不要忽略腹部胀痛"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Irish_Setter",
-   "ref": "爱尔兰雪达犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°120）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/IRISH-RED-SETTER-120.html",
+   "ref": "FCI Breed Nomenclature N°120 · IRISH RED SETTER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-bloodhound",
@@ -367,10 +378,11 @@
     "不要忽略耳臭",
     "饭后不要剧烈活动"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Bloodhound",
-   "ref": "寻血猎犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°84）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/BLOODHOUND-84.html",
+   "ref": "FCI Breed Nomenclature N°84 · BLOODHOUND（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-basenji",
@@ -398,10 +410,11 @@
     "不要忽略多饮多尿",
     "不要认为『不叫』就没有需求"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Basenji",
-   "ref": "巴仙吉犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°43）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/BASENJI-43.html",
+   "ref": "FCI Breed Nomenclature N°43 · BASENJI（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-xh_terrier",
@@ -429,10 +442,11 @@
     "不要忽略流泪与眼红",
     "不要让被毛打结遮眼"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": null,
-   "ref": "西藏梗/拉萨犬类品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°209）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/TIBETAN-TERRIER-209.html",
+   "ref": "FCI Breed Nomenclature N°209 · TIBETAN TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-lhasa",
@@ -460,10 +474,11 @@
     "不要忽略眼部分泌物",
     "不要让被毛遮眼"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Lhasa_Apso",
-   "ref": "拉萨犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°227）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/LHASA-APSO-227.html",
+   "ref": "FCI Breed Nomenclature N°227 · LHASA APSO（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-american_bulldog",
@@ -491,10 +506,11 @@
     "高温天不要剧烈活动",
     "不要忽略呼吸杂音"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/American_Bully",
-   "ref": "美国恶霸犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "通用兽医常识",
+   "url": null,
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
   },
   {
    "id": "breed-dog-dogo_argentino",
@@ -522,10 +538,11 @@
     "不要让未受训犬与陌生犬无监督接触",
     "不要忽略皮肤红肿"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Dogo_Argentino",
-   "ref": "阿根廷杜高犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°292）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/DOGO-ARGENTINO-292.html",
+   "ref": "FCI Breed Nomenclature N°292 · DOGO ARGENTINO（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-beauceron",
@@ -553,10 +570,11 @@
     "饭后不要剧烈运动",
     "不要忽略步态异常"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Beauceron",
-   "ref": "博斯隆犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°44）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/BEAUCE-SHEEPDOG-44.html",
+   "ref": "FCI Breed Nomenclature N°44 · BEAUCE SHEEPDOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-briard",
@@ -584,10 +602,11 @@
     "不要让长毛打结",
     "饭后不要剧烈活动"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Briard",
-   "ref": "布里牧羊犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°113）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/BRIARD-113.html",
+   "ref": "FCI Breed Nomenclature N°113 · BRIARD（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-portuguese_water",
@@ -615,10 +634,11 @@
     "不要把被毛剃光暴晒",
     "不要忽略耳部潮湿"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Portuguese_Water_Dog",
-   "ref": "葡萄牙水犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°37）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html",
+   "ref": "FCI Breed Nomenclature N°37 · PORTUGUESE WATER DOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-lagotto",
@@ -646,10 +666,11 @@
     "不要忽略抽搐",
     "不要让耳道潮湿"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Lagotto_Romagnolo",
-   "ref": "拉戈托罗马涅罗犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "通用兽医常识",
+   "url": null,
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
   },
   {
    "id": "breed-dog-kuvasz",
@@ -677,10 +698,11 @@
     "不要放任护卫本能",
     "饭后不要剧烈活动"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Kuvasz",
-   "ref": "库瓦兹犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°54）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/KUVASZ-54.html",
+   "ref": "FCI Breed Nomenclature N°54 · KUVASZ（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-greater_swiss",
@@ -708,10 +730,11 @@
     "饭后不要剧烈运动",
     "不要忽略跛行"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Greater_Swiss_Mountain_Dog",
-   "ref": "大瑞士山地犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°58）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/GREAT-SWISS-MOUNTAIN-DOG-58.html",
+   "ref": "FCI Breed Nomenclature N°58 · GREAT SWISS MOUNTAIN DOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-pyrenees",
@@ -739,10 +762,11 @@
     "高温天不要剧烈活动",
     "饭后不要剧烈运动"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Great_Pyrenees",
-   "ref": "大白熊犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°137）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/PYRENEAN-MOUNTAIN-DOG-137.html",
+   "ref": "FCI Breed Nomenclature N°137 · PYRENEAN MOUNTAIN DOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-bearded_collie",
@@ -770,10 +794,11 @@
     "不要让长毛打结",
     "不要长期无聊"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Bearded_Collie",
-   "ref": "长须牧羊犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°271）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/BEARDED-COLLIE-271.html",
+   "ref": "FCI Breed Nomenclature N°271 · BEARDED COLLIE（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-borzoi",
@@ -801,10 +826,11 @@
     "饭后不要剧烈奔跑",
     "不要忽略心脏异常"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Borzoi",
-   "ref": "俄罗斯猎狼犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°193）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/BORZOI-RUSSIAN-HUNTING-SIGHTHOUND-193.html",
+   "ref": "FCI Breed Nomenclature N°193 · BORZOI RUSSIAN HUNTING SIGHTHOUND（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-greyhound",
@@ -832,10 +858,11 @@
     "饭后不要剧烈运动",
     "不要忽略腹部胀痛"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Greyhound",
-   "ref": "灵缇品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°158）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/GREYHOUND-158.html",
+   "ref": "FCI Breed Nomenclature N°158 · GREYHOUND（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-whippet",
@@ -863,10 +890,11 @@
     "寒冷天不要久留户外",
     "饭后不要剧烈运动"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Whippet",
-   "ref": "惠比特犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°162）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/WHIPPET-162.html",
+   "ref": "FCI Breed Nomenclature N°162 · WHIPPET（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-saluki",
@@ -894,10 +922,11 @@
     "不要强迫召回式训练",
     "不要忽略心脏异常"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Saluki",
-   "ref": "萨路基犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°269）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/SALUKI-269.html",
+   "ref": "FCI Breed Nomenclature N°269 · SALUKI（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-jack_russell",
@@ -925,10 +954,11 @@
     "不要缺少运动",
     "不要忽略听力问题"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Jack_Russell_Terrier",
-   "ref": "杰克罗素梗品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°345）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/JACK-RUSSELL-TERRIER-345.html",
+   "ref": "FCI Breed Nomenclature N°345 · JACK RUSSELL TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-cairn_terrier",
@@ -956,10 +986,11 @@
     "不要忽略瘙痒",
     "不要让被毛打结"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Cairn_Terrier",
-   "ref": "凯恩梗品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°4）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/CAIRN-TERRIER-4.html",
+   "ref": "FCI Breed Nomenclature N°4 · CAIRN TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-scottish_terrier",
@@ -987,10 +1018,11 @@
     "不要忽略血尿",
     "不要让其跳高处"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Scottish_Terrier",
-   "ref": "苏格兰梗品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°73）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/SCOTTISH-TERRIER-73.html",
+   "ref": "FCI Breed Nomenclature N°73 · SCOTTISH TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-bull_terrier",
@@ -1018,10 +1050,11 @@
     "不要忽略皮肤红肿",
     "不要让未受训犬无监督接触"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Bull_Terrier",
-   "ref": "牛头梗品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°11）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/BULL-TERRIER-11.html",
+   "ref": "FCI Breed Nomenclature N°11 · BULL TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-boston_terrier",
@@ -1049,10 +1082,11 @@
     "高温天不要外出",
     "不要忽略呼吸杂音"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Boston_Terrier",
-   "ref": "波士顿梗品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°140）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/BOSTON-TERRIER-140.html",
+   "ref": "FCI Breed Nomenclature N°140 · BOSTON TERRIER（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-belgian_malinois",
@@ -1080,10 +1114,11 @@
     "不要作为普通家庭犬随意养",
     "不要忽视其工作需求"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Malinois_dog",
-   "ref": "比利时马林诺斯犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°15）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/BELGIAN-SHEPHERD-DOG-15.html",
+   "ref": "FCI Breed Nomenclature N°15 · BELGIAN SHEPHERD DOG（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-tibetan_mastiff",
@@ -1111,10 +1146,11 @@
     "高温天不要剧烈活动",
     "不要放任护卫本能"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Tibetan_Mastiff",
-   "ref": "藏獒品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°230）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/TIBETAN-MASTIFF-230.html",
+   "ref": "FCI Breed Nomenclature N°230 · TIBETAN MASTIFF（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-dog-xolo",
@@ -1142,10 +1178,11 @@
     "不要暴晒",
     "不要忽略牙齿问题"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Mexican_Hairless_dog",
-   "ref": "墨西哥无毛犬品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "FCI 官方品种标准（N°234）＋通用兽医常识",
+   "url": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html",
+   "ref": "FCI Breed Nomenclature N°234 · XOLOITZCUINTLE（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-devon_rex",
@@ -1173,10 +1210,11 @@
     "不要让皮肤长期不洁",
     "不要忽略心脏异常"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Devon_Rex",
-   "ref": "德文卷毛猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/devon-rex/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-cornish_rex",
@@ -1204,10 +1242,11 @@
     "不要在寒冷环境久留",
     "不要忽略皮肤异常"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Cornish_Rex",
-   "ref": "柯尼斯卷毛猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/cornish-rex/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-abyssinian",
@@ -1235,10 +1274,11 @@
     "不要忽略口臭与牙龈红肿",
     "不要长时间无聊"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Abyssinian_cat",
-   "ref": "阿比西尼亚猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/abyssinian/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-somali",
@@ -1266,10 +1306,11 @@
     "不要忽略口臭",
     "不要让长毛打结"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Somali_cat",
-   "ref": "索马里猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/somali/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-russian_blue",
@@ -1296,10 +1337,11 @@
     "不要过度打扰",
     "不要过量喂食"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Russian_Blue",
-   "ref": "俄罗斯蓝猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/russian-blue/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-burmese",
@@ -1327,10 +1369,11 @@
     "不要忽略多饮多尿",
     "不要忽略牙龈炎"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Burmese_cat",
-   "ref": "缅甸猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/burmese/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-tonkinese",
@@ -1358,10 +1401,11 @@
     "不要忽略口臭",
     "不要长时间独处"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Tonkinese_cat",
-   "ref": "东奇尼猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/tonkinese/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-turkish_angora",
@@ -1389,10 +1433,11 @@
     "不要忽略对呼唤无反应",
     "不要让长毛打结"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Turkish_Angora",
-   "ref": "土耳其安哥拉猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/turkish-angora/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-turkish_van",
@@ -1420,10 +1465,11 @@
     "不要忽略心脏异常",
     "不要让毛打结"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Turkish_Van",
-   "ref": "土耳其梵猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/turkish-van/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-norwegian_forest",
@@ -1451,10 +1497,11 @@
     "不要忽略心脏检查",
     "不要忽略毛球"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Norwegian_Forest_cat",
-   "ref": "挪威森林猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/norwegian-forest-cat/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-siberian",
@@ -1482,10 +1529,11 @@
     "不要忽略心脏异常",
     "不要忽略毛球"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Siberian_cat",
-   "ref": "西伯利亚森林猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/siberian/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-egyptian_mau",
@@ -1513,10 +1561,11 @@
     "不要强抱敏感个体",
     "不要忽略口臭"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Egyptian_Mau",
-   "ref": "埃及猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/egyptian-mau/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-ragamuffin",
@@ -1544,10 +1593,11 @@
     "不要忽略体重增长",
     "不要让长毛打结"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Ragamuffin_cat",
-   "ref": "拉格玛芬猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/ragamuffin/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-himalayan",
@@ -1575,10 +1625,11 @@
     "高温天不要剧烈活动",
     "不要忽略呼吸杂音"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Himalayan_cat",
-   "ref": "喜马拉雅猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "通用兽医常识",
+   "url": null,
+   "ref": "犬猫品种通用兽医常识整理（非纯种标准或共性说明）",
+   "license": "常识",
+   "evidence_level": "常识"
   },
   {
    "id": "breed-cat-chartreux",
@@ -1606,10 +1657,11 @@
     "不要忽略跛行",
     "不要忽略口臭"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Chartreux",
-   "ref": "沙特尔猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/chartreux/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-japanese_bobtail",
@@ -1637,10 +1689,11 @@
     "不要忽略口臭",
     "不要长时间独处"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Japanese_Bobtail",
-   "ref": "日本短尾猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/japanese-bobtail/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   },
   {
    "id": "breed-cat-manx",
@@ -1668,10 +1721,11 @@
     "不要忽略后肢无力",
     "不要忽略便秘"
    ],
-   "source": "品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）",
-   "url": "https://en.wikipedia.org/wiki/Manx_cat",
-   "ref": "马恩岛猫品种标准与常见遗传易感",
-   "license": "CC BY-SA 4.0（维基摘编） / 常识"
+   "source": "CFA 品种标准＋通用兽医常识",
+   "url": "https://cfa.org/breed/manx/",
+   "ref": "CFA Breed Standard（体型/被毛/性格依标准；寿命与健康倾向为通用兽医常识）",
+   "license": "改写引用",
+   "evidence_level": "品种标准＋兽医常识"
   }
  ]
 }

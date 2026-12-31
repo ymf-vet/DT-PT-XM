@@ -1,5 +1,15 @@
 # 更新日志
 
+## v1.0.1（开发中 · 2026-12-31，未发布）
+
+- **Android release 签名**：`app/android/app/build.gradle.kts` 增加可选 `key.properties` 读取（本地 gitignored，公开源码构建缺省回退 debug 签名，文件内仅放占位示例）；本机生成 RSA-4096 / SHA384withRSA / 有效期至 2054 的 release keystore（本地 `dist/deploy/keys/yushi-release.jks`，不入库），`flutter build apk --release` 产出 v2 签名 APK（证书 SHA-256 `8597ad92…`），`apksigner verify` 通过。
+- **历史文件名去重 wiki 字样**：`tools/kb/additions/20_wiki_*` / `21_wiki_*` / `22_wiki_*` 重命名为 `20_toxins_emergencies.json` / `21_symptoms_diseases.json` / `22_nutrition_care_behavior.json`，`tools/wiki_topics.json` → `tools/topics_legacy.json`；同步 `tools/fetch_kb_sources.py` 路径引用，重命名前后 `python tools/build_kb.py` 产物哈希一致。
+
+- **聚焦犬猫，移除家畜科普**：删除 `tools/kb/additions/40_livestock.json` 及 `params/kb.json`、`app/assets/kb/kb.json` 中 12 条 `cat=家畜` / `species=livestock` 条目；知识库 `kb-1.0.0`（595 条 / 13 类）→ **`kb-1.0.1`（583 条 / 12 类）**。`tools/build_kb.py` 的 `CATS` / `SPECIES` / `LICENSE_NOTE` 同步收紧，`app/lib/ui/kb.dart` 移除「家畜」标签/绿色/图标；`app/test/kb_test.dart` 与 `params_hot_test.dart` 更新为 583 条并显式断言不含家畜分类。执业兽医考试预览中的「家畜」字样属考试大纲与历年真题内容，保留不动。
+- **知识库来源升级（197 条维基来源清零）**：新增 `tools/kb/sources_map.json` 与幂等迁移脚本 `tools/upgrade_sources.py`；93 条专业条目换为 MSD Veterinary Manual（85）、ASPCA / 美国肺脏协会 / VCA / PetMD / International Cat Care / OSU 等权威来源（7）与同行评审论文 *Science Advances* 2021 DOI `10.1126/sciadv.abd9135`（CC BY 4.0，1）；104 条品种条目中 95 条挂 FCI / CFA 官方品种标准，9 条非纯种/共性说明标通用兽医常识。每条新增 `evidence_level`，论文条目带 `doi`；`tools/build_kb.py` 增加溯源校验并禁止维基来源回潮。知识库升 **`kb-1.1.0`**（583 条 / 12 类不变），`NOTICE.md` 与中英文文档同步。
+- **旧版模拟题来源重写**：`params/exam-questions.json`（`exam-preview-0.1.0` → `0.2.0`）64 题中 36 条维基引用按 `kb-1.1.0` 对应条目重写为 MSD Veterinary Manual、FCI 官方品种标准、Ohio State Indoor Pet Initiative 等权威来源与原链接；`NOTICE.md` 厘清其与真题版题库的关系。
+- **热更包**：同步清理 `params/pt.json` 与 `app/assets/params/pt.json` 中 16 条旧「维基百科 CC BY-SA 4.0」知识库引用（改为对应 MSD / ALA / PetMD 改写标注）；重建 `update/params-pack.json`（`params-1.2.0`，755,521 字节，sha256 `16c4a6d8b4eb288d90919bb7f7412f9190c174ff30938b520093a897356c75b3`）并用本地私钥重签 `update/manifest.json`（manifest `url` 保持原 GitHub raw 地址不变，离线 sha256 + Ed25519 验签通过）；**尚未推送 GitHub，也未重打发布 APK**。
+
 ## v1.0.0（2026-12-22）
 
 首个正式版。以 v0.4.0 为基准统一版本号，并补齐「一键」体验与数据可靠性：

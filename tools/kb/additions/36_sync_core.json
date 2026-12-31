@@ -34,7 +34,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "12-饲疗 F.5.5 / 解释器 flavor",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "transition_rule",
@@ -71,7 +72,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "12-饲疗 F.7.1 / transition",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "dt_roles",
@@ -109,7 +111,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "12-饲疗 D.1.2.1 / 解释器 meal_roles",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "h_limits",
@@ -147,7 +150,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "12-饲疗 F.7.2 H01–H26",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "season_ich",
@@ -185,7 +189,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "12-饲疗 F.6.3 / 解释器 season_mod",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "bcs_bcs9",
@@ -222,7 +227,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "12-饲疗 D.2 / 解释器 bcs",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "psychology_read",
@@ -259,7 +265,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "00_设计总纲 §7.2 / 7.3",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "benzocaine",
@@ -291,7 +298,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "propylene_glycol",
@@ -324,7 +332,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "chloramphenicol",
@@ -356,7 +365,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "fluoroquinolone",
@@ -391,7 +401,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表 / F11",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "ionophore",
@@ -425,7 +436,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表 / F03",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "diclofenac",
@@ -458,7 +470,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表 / F12",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "asarum",
@@ -490,7 +503,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "senna_kushen",
@@ -522,7 +536,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "licorice_long",
@@ -555,7 +570,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "aconite",
@@ -590,7 +606,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "permethrin_note",
@@ -624,7 +641,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表 / F02",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "camphor_menthol",
@@ -659,7 +677,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "misoprostol",
@@ -691,7 +710,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "dexamethasone",
@@ -723,7 +743,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 / cat_strict_limits",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "tetracycline",
@@ -754,7 +775,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "pregnancy_herbs",
@@ -788,7 +810,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "12-饲疗 H17 / 08-药疗 B.8.2",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "grisin_phenyl",
@@ -817,7 +840,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 禁忌表",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "meloxicam_cat",
@@ -850,7 +874,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 cat_strict_limits",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "ketamine",
@@ -882,7 +907,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 cat_strict_limits",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "metronidazole",
@@ -915,7 +941,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 B.7.3 cat_strict_limits",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "mdr1_defect",
@@ -950,7 +977,8 @@
    "source": "通用兽医常识 / 08-药疗 B.7.3 禁忌表",
    "url": null,
    "ref": "08-药疗 1.2 / F02",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "xm_gates_g",
@@ -991,7 +1019,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "13-相牧 F.6 G01–G16",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "xm_stop_w",
@@ -1032,7 +1061,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "13-相牧 stop_gates W01–W09",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "xm_load",
@@ -1070,7 +1100,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "13-相牧 load_rules",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "xm_psi",
@@ -1108,7 +1139,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "13-相牧 psi_table",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "xm_session",
@@ -1146,7 +1178,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "13-相牧 session / senior_l_att_factor",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "xm_tmicro",
@@ -1182,7 +1215,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "13-相牧 recheck / F.5.1",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "xm_purpose",
@@ -1220,7 +1254,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "13-相牧 purpose_weights",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "xm_fear_water",
@@ -1258,7 +1293,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "13-相牧 F.6 G09 / behavior_protocol",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "xm_senior",
@@ -1293,7 +1329,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "13-相牧 senior_l_att_factor / senior_months",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "dt_foods",
@@ -1331,7 +1368,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "12-饲疗 D.1.2.1 / F.5.1",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "dt_ckd_diet",
@@ -1369,7 +1407,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "12-饲疗 F.6.2 / D.1.3.1",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   },
   {
    "id": "dt_gdv_diet",
@@ -1407,7 +1446,8 @@
    "source": "喻式法原文册（节号）",
    "url": null,
    "ref": "12-饲疗 H07 / 解释器 gdv",
-   "license": "原文节号"
+   "license": "原文节号",
+   "evidence_level": "喻式法原文"
   }
  ]
 }

@@ -57,7 +57,6 @@ class KbEntry {
   String get speciesLabel => switch (species) {
         'dog' => '犬',
         'cat' => '猫',
-        'livestock' => '家畜',
         _ => '犬猫',
       };
 
@@ -268,7 +267,6 @@ class _KbPageState extends State<KbPage> {
         '行为' => Colors.indigo.shade600,
         '养护' => Colors.cyan.shade700,
         '读卡' => Colors.blueGrey.shade600,
-        '家畜' => Colors.green.shade800,
         _ => Colors.grey.shade700,
       };
 
@@ -285,7 +283,6 @@ class _KbPageState extends State<KbPage> {
         '行为' => Icons.pets_outlined,
         '养护' => Icons.vaccines_outlined,
         '读卡' => Icons.menu_book_outlined,
-        '家畜' => Icons.eco_outlined,
         _ => Icons.article_outlined,
       };
 }

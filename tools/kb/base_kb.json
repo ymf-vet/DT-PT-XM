@@ -38,7 +38,8 @@
    ],
    "source": "08-药疗 B.7.3",
    "url": null,
-   "ref": "08-药疗 B.7.3 / A.9 示例2（F01）"
+   "ref": "08-药疗 B.7.3 / A.9 示例2（F01）",
+   "evidence_level": "常识"
   },
   {
    "id": "chocolate",
@@ -70,9 +71,11 @@
     "不要在家自行催吐",
     "不要因为“看起来没事”就继续观察过夜"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/可可碱",
-   "ref": "12-饲疗 D.5.5 禁忌饲料"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
+   "ref": "Toxicology · Chocolate Toxicosis in Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "xylitol",
@@ -102,9 +105,11 @@
    "dont": [
     "不要等待症状出现再处理"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/木糖醇",
-   "ref": "12-饲疗 D.5.5 禁忌饲料"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs",
+   "ref": "Toxicology · Xylitol Toxicosis in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "onion",
@@ -136,9 +141,11 @@
    "dont": [
     "不要喂任何含葱蒜的剩菜、调味料"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/洋葱",
-   "ref": "12-饲疗 D.5.5；08-药疗 B.7.3"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
+   "ref": "Toxicology · Garlic and Onion (Allium spp.) Toxicosis",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "grape",
@@ -169,9 +176,11 @@
     "不要自行催吐",
     "不要喂葡萄类零食"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/葡萄",
-   "ref": "12-饲疗 D.5.5；08-药疗 B.7.3"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs",
+   "ref": "Toxicology · Grape, Raisin and Tamarind Toxicosis in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "lily",
@@ -202,9 +211,11 @@
     "家里有猫就不要养百合",
     "不要等症状出现"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/百合属",
-   "ref": "猫绝对禁忌（百合科）"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+   "ref": "Toxicology · Houseplants and Ornamentals Toxic to Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "ethylene_glycol",
@@ -233,9 +244,11 @@
    "dont": [
     "不要把防冻液放在地上或敞口容器里"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/乙二醇",
-   "ref": "急性中毒·急诊"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/special-pet-topics/poisoning/ethylene-glycol-antifreeze-poisoning",
+   "ref": "Special Pet Topics · Ethylene Glycol (Antifreeze) Poisoning",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "organophosphate",
@@ -266,9 +279,11 @@
    "dont": [
     "不要自行喂药或催吐"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/有机磷酸酯中毒",
-   "ref": "急性中毒·急诊"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/toxicology/insecticide-and-acaricide-organic-toxicity/organophosphate-toxicosis-in-animals",
+   "ref": "Toxicology · Organophosphate Toxicosis in Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "rodenticide",
@@ -301,7 +316,8 @@
     "不要自行用维生素K“解毒”"
    ],
    "source": "毒理学常识",
-   "ref": "急性中毒·急诊"
+   "ref": "急性中毒·急诊",
+   "evidence_level": "常识"
   },
   {
    "id": "macadamia",
@@ -332,7 +348,8 @@
     "不要喂坚果类零食"
    ],
    "source": "毒理学常识",
-   "ref": "误食·毒物"
+   "ref": "误食·毒物",
+   "evidence_level": "常识"
   },
   {
    "id": "alcohol",
@@ -363,7 +380,8 @@
     "不要喂任何含酒精的食物"
    ],
    "source": "毒理学常识",
-   "ref": "误食·毒物"
+   "ref": "误食·毒物",
+   "evidence_level": "常识"
   },
   {
    "id": "raw_dough",
@@ -393,7 +411,8 @@
     "不要自行催吐（腹胀时危险）"
    ],
    "source": "毒理学常识",
-   "ref": "误食·毒物"
+   "ref": "误食·毒物",
+   "evidence_level": "常识"
   },
   {
    "id": "avocado",
@@ -421,9 +440,11 @@
    "dont": [
     "不要喂牛油果"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/鳄梨",
-   "ref": "12-饲疗 D.5.5 禁忌饲料"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/toxicology/food-hazards/avocado-persea-spp-toxicosis-in-animals",
+   "ref": "Toxicology · Avocado (Persea spp.) Toxicosis",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "tea_tree",
@@ -454,7 +475,8 @@
     "不要给猫用含茶树油/樟脑的外用产品"
    ],
    "source": "08-药疗 B.7.3",
-   "ref": "08-药疗 B.7.3"
+   "ref": "08-药疗 B.7.3",
+   "evidence_level": "常识"
   },
   {
    "id": "herb_aristolochic",
@@ -484,7 +506,8 @@
     "不要自行给宠物喂人用中药"
    ],
    "source": "08-药疗 B.7.3",
-   "ref": "08-药疗 B.7.3 / 1.1.3"
+   "ref": "08-药疗 B.7.3 / 1.1.3",
+   "evidence_level": "常识"
   },
   {
    "id": "fpl",
@@ -515,9 +538,11 @@
     "不要带未免疫的猫去多猫环境",
     "不要自行喂药"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/食肉动物原细小病毒",
-   "ref": "传染病·疫苗"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-panleukopenia",
+   "ref": "Cat Owners · Feline Panleukopenia",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "cpv",
@@ -548,9 +573,11 @@
     "不要在家喂止泻药",
     "不要拖延"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/犬细小病毒",
-   "ref": "传染病·疫苗"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/digestive-system/infectious-diseases-of-the-gastrointestinal-tract-in-small-animals/canine-parvovirus-infection-parvoviral-enteritis-in-dogs",
+   "ref": "Digestive System · Canine Parvovirus Infection",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "cdv",
@@ -580,9 +607,11 @@
    "dont": [
     "不要带病犬去狗多的地方"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/犬瘟热",
-   "ref": "传染病·疫苗"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/infectious-diseases/canine-distemper/canine-distemper",
+   "ref": "Infectious Diseases · Canine Distemper",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "fip",
@@ -613,9 +642,11 @@
     "不要自行用“传腹药”",
     "不要只凭网上症状自诊"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/猫传染性腹膜炎",
-   "ref": "传染病"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-infectious-peritonitis-fip",
+   "ref": "Cat Owners · Feline Infectious Peritonitis (FIP)",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "fiv",
@@ -646,9 +677,11 @@
     "不要让感染猫与未免疫猫打架",
     "不要因“猫艾滋”弃养（不传人）"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/猫免疫缺陷病毒",
-   "ref": "传染病"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-immunodeficiency-virus-fiv",
+   "ref": "Cat Owners · Feline Immunodeficiency Virus (FIV)",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "felv",
@@ -677,9 +710,11 @@
    "dont": [
     "不要未检测就合笼"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/猫白血病病毒",
-   "ref": "传染病"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-leukemia-virus-felv",
+   "ref": "Cat Owners · Feline Leukemia Virus (FeLV)",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "rabies",
@@ -710,9 +745,11 @@
     "不要打死/放走疑似狂犬动物（需报告）",
     "不要拖延暴露后处置"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/狂犬病",
-   "ref": "人畜共患病"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/brain-spinal-cord-and-nerve-disorders-of-dogs/rabies-in-dogs",
+   "ref": "Dog Owners · Rabies in Dogs；并参照中国 CDC 狂犬病暴露处置口径",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "lepto",
@@ -742,9 +779,11 @@
    "dont": [
     "不要让犬在死水/鼠患处游泳"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/钩端螺旋体病",
-   "ref": "人畜共患病"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/disorders-affecting-multiple-body-systems-of-dogs/leptospirosis-in-dogs",
+   "ref": "Dog Owners · Leptospirosis in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "flea",
@@ -775,9 +814,11 @@
     "不要用犬用驱虫药给猫",
     "不要自行加大剂量"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/蚤",
-   "ref": "驱虫"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/fleas-of-dogs",
+   "ref": "Dog Owners · Fleas of Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "tick",
@@ -807,9 +848,11 @@
     "不要用手硬拽/用火烧",
     "不要等蜱自己掉"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/蜱",
-   "ref": "驱虫"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/ticks-of-dogs",
+   "ref": "Dog Owners · Ticks of Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "ear_mite",
@@ -840,7 +883,8 @@
     "不要自行用人的滴耳液"
    ],
    "source": "寄生虫常识",
-   "ref": "驱虫"
+   "ref": "驱虫",
+   "evidence_level": "常识"
   },
   {
    "id": "toxoplasma",
@@ -870,9 +914,11 @@
     "不要吃生肉/未洗净蔬菜",
     "孕妇避免直接接触猫砂"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/弓形虫",
-   "ref": "人畜共患·寄生虫"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/toxoplasmosis-in-cats",
+   "ref": "Cat Owners · Toxoplasmosis in Cats",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "roundworm",
@@ -904,7 +950,8 @@
     "不要只驱一次就不管"
    ],
    "source": "寄生虫常识",
-   "ref": "驱虫"
+   "ref": "驱虫",
+   "evidence_level": "常识"
   },
   {
    "id": "heatstroke",
@@ -936,9 +983,11 @@
     "不要用冰水浸泡",
     "不要给意识不清的动物灌水"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/中暑",
-   "ref": "13-相牧 G04 热应激阈 28°C"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/what-to-do-in-a-dog-or-cat-emergency",
+   "ref": "Special Pet Topics · What to Do in a Dog or Cat Emergency（热射病/过热）",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "hypoglycemia",
@@ -966,9 +1015,11 @@
    "dont": [
     "不要给意识不清的动物强行灌食"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/低血糖",
-   "ref": "幼宠低血糖防控（12-饲疗 幼犬例）"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/endocrine-system/the-pancreas/diabetes-mellitus-in-dogs-and-cats",
+   "ref": "Endocrine System · Diabetes Mellitus in Dogs and Cats（低血糖相关）",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "dehydration",
@@ -996,9 +1047,11 @@
    "dont": [
     "不要一次灌大量水"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/脱水",
-   "ref": "12-饲疗 E.4.3 红线（脱水>8%）"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+   "ref": "Special Pet Topics · Evaluation and Initial Treatment of Dog and Cat Emergencies",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "seizure",
@@ -1029,9 +1082,11 @@
     "不要按住嘴/塞东西进嘴",
     "不要在发作时灌水喂药"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/癫痫",
-   "ref": "急症"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/pharmacology/systemic-pharmacotherapeutics-of-the-nervous-system/anticonvulsants-for-emergency-treatment-of-seizures-in-dogs-and-cats",
+   "ref": "Pharmacology · Emergency Treatment of Seizures in Dogs and Cats",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "vomiting",
@@ -1062,9 +1117,11 @@
     "不要自行喂止吐药",
     "不要给胀肚子的动物催吐"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/呕吐",
-   "ref": "12-饲疗 E.4.3 红线"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/vomiting-in-dogs",
+   "ref": "Dog Owners · Vomiting in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "diarrhea",
@@ -1095,9 +1152,11 @@
    "dont": [
     "不要自行用人的止泻药"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/腹泻",
-   "ref": "12-饲疗 E.4.2 粪便评分越界连续2日"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs",
+   "ref": "Dog Owners · Disorders of the Stomach and Intestines in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "cough",
@@ -1127,9 +1186,11 @@
    "dont": [
     "不要自行喂止咳药（尤其含人用药成分）"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/咳嗽",
-   "ref": "症状"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/lung-and-airway-disorders-of-dogs/tracheobronchitis-bronchitis-in-dogs",
+   "ref": "Dog Owners · Tracheobronchitis and Bronchitis in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "fever",
@@ -1159,9 +1220,11 @@
    "dont": [
     "不要自行喂退烧药（人用退烧药对猫犬多有毒性）"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/发热",
-   "ref": "08-药疗 对乙酰氨基酚禁忌"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/metabolic-disorders-of-dogs/fever-of-unknown-origin-in-dogs",
+   "ref": "Dog Owners · Fever of Unknown Origin in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "jaundice",
@@ -1189,9 +1252,11 @@
    "dont": [
     "不要等"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/黄疸",
-   "ref": "症状"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/digestive-system/pathophysiology-of-hepatic-disease-in-small-animals/jaundice-in-small-animals",
+   "ref": "Digestive System · Jaundice in Small Animals",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "anemia",
@@ -1221,9 +1286,11 @@
    "dont": [
     "不要自行补铁"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/贫血",
-   "ref": "08-药疗 B.7.3 Heinz 小体溶血"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/blood-disorders-of-dogs/anemia-in-dogs",
+   "ref": "Dog Owners · Anemia in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "urinary_block",
@@ -1258,7 +1325,8 @@
     "不要自行按膀胱"
    ],
    "source": "临床常识",
-   "ref": "12-饲疗 E.4.3 红线（排尿努责无尿≥12 h）"
+   "ref": "12-饲疗 E.4.3 红线（排尿努责无尿≥12 h）",
+   "evidence_level": "常识"
   },
   {
    "id": "pancreatitis",
@@ -1286,9 +1354,11 @@
    "dont": [
     "不要喂油腻食物/骨头汤"
    ],
-   "source": "维基百科（CC BY-SA）",
-   "url": "https://zh.wikipedia.org/wiki/胰腺炎",
-   "ref": "疾病"
+   "source": "MSD Veterinary Manual（英文版摘要改写）",
+   "url": "https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/pancreatitis-and-other-disorders-of-the-pancreas-in-dogs",
+   "ref": "Dog Owners · Pancreatitis and Other Disorders of the Pancreas in Dogs",
+   "license": "改写引用",
+   "evidence_level": "权威兽医手册"
   },
   {
    "id": "ckd",
@@ -1321,7 +1391,8 @@
     "不要给高磷零食"
    ],
    "source": "12-饲疗 D.1.3.1 猫 CKD 专属饲疗参数",
-   "ref": "12-饲疗 D.1.3.1"
+   "ref": "12-饲疗 D.1.3.1",
+   "evidence_level": "常识"
   },
   {
    "id": "obesity",
@@ -1352,7 +1423,8 @@
     "不要给猫绝食减肥（可致脂肪肝）"
    ],
    "source": "12-饲疗 D.1.3.1 / H18",
-   "ref": "12-饲疗 H18"
+   "ref": "12-饲疗 H18",
+   "evidence_level": "常识"
   },
   {
    "id": "taurine",
@@ -1379,7 +1451,8 @@
     "不要长期喂单一肉类或素食"
    ],
    "source": "12-饲疗 D.1.3.1 / H04",
-   "ref": "12-饲疗 H04：牛磺酸硬下限 200 mg/日，目标 400–600"
+   "ref": "12-饲疗 H04：牛磺酸硬下限 200 mg/日，目标 400–600",
+   "evidence_level": "常识"
   },
   {
    "id": "water",
@@ -1410,7 +1483,8 @@
     "不要长期只喂干粮又不补水"
    ],
    "source": "12-饲疗 D.1.3.1",
-   "ref": "12-饲疗 D.1.3.1 / E.9.4"
+   "ref": "12-饲疗 D.1.3.1 / E.9.4",
+   "evidence_level": "常识"
   },
   {
    "id": "senior",
@@ -1440,7 +1514,8 @@
     "不要因为“老了正常”而忽略新出现的症状"
    ],
    "source": "12-饲疗 D.1.3.1",
-   "ref": "老年照护"
+   "ref": "老年照护",
+   "evidence_level": "常识"
   },
   {
    "id": "vaccine",
@@ -1469,7 +1544,8 @@
     "不要未免疫就带幼宠出门/洗澡"
    ],
    "source": "传染病常识",
-   "ref": "养护"
+   "ref": "养护",
+   "evidence_level": "常识"
   },
   {
    "id": "fear_trauma",
@@ -1502,7 +1578,8 @@
     "不要用“洪水法”"
    ],
    "source": "13-相牧 F.6 G09",
-   "ref": "13-相牧 F.6 G09"
+   "ref": "13-相牧 F.6 G09",
+   "evidence_level": "常识"
   },
   {
    "id": "separation",
@@ -1534,7 +1611,8 @@
     "不要突然长时间独处"
    ],
    "source": "13-相牧 F.5.1",
-   "ref": "行为·正向强化"
+   "ref": "行为·正向强化",
+   "evidence_level": "常识"
   },
   {
    "id": "jumping",
@@ -1570,7 +1648,8 @@
     "不要用膝盖顶或打脸"
    ],
    "source": "13-相牧 F.5.1",
-   "ref": "行为·正向强化"
+   "ref": "行为·正向强化",
+   "evidence_level": "常识"
   },
   {
    "id": "barking",
@@ -1610,7 +1689,8 @@
     "不要用暴力或电击项圈"
    ],
    "source": "13-相牧 F.5.1",
-   "ref": "行为"
+   "ref": "行为",
+   "evidence_level": "常识"
   },
   {
    "id": "litter",
@@ -1641,7 +1721,8 @@
     "不要用香味猫砂/换砂太突然"
    ],
    "source": "12-饲疗 E.9.4 / 13-相牧",
-   "ref": "行为·环境丰容"
+   "ref": "行为·环境丰容",
+   "evidence_level": "常识"
   },
   {
    "id": "bite",
@@ -1672,7 +1753,8 @@
     "不要自行用惩罚式训练"
    ],
    "source": "13-相牧 F.6 G10",
-   "ref": "13-相牧 G10"
+   "ref": "13-相牧 G10",
+   "evidence_level": "常识"
   },
   {
    "id": "four_colors",
@@ -1707,7 +1789,8 @@
     "不要把黄卡当“没事”"
    ],
    "source": "00_设计总纲 §7.2",
-   "ref": "00_设计总纲 7.2"
+   "ref": "00_设计总纲 7.2",
+   "evidence_level": "常识"
   },
   {
    "id": "grade",
@@ -1738,7 +1821,8 @@
     "不要拿 C/D 级数字当处方"
    ],
    "source": "00_设计总纲 §7.3",
-   "ref": "00_设计总纲 7.3"
+   "ref": "00_设计总纲 7.3",
+   "evidence_level": "常识"
   },
   {
    "id": "gates",
@@ -1769,7 +1853,8 @@
     "不要忽略 G0 灰卡"
    ],
    "source": "08-药疗 A.6.5",
-   "ref": "08-药疗 A.6.5"
+   "ref": "08-药疗 A.6.5",
+   "evidence_level": "常识"
   },
   {
    "id": "replay",
@@ -1799,7 +1884,8 @@
     "不要手改账本 JSON 后继续用"
    ],
    "source": "00_设计总纲 §4",
-   "ref": "docs/01 架构 §4"
+   "ref": "docs/01 架构 §4",
+   "evidence_level": "常识"
   },
   {
    "id": "deworm",
@@ -1830,7 +1916,8 @@
    "source": "养护常识",
    "url": null,
    "ref": "养护",
-   "license": "常识"
+   "license": "常识",
+   "evidence_level": "常识"
   }
  ]
 }

@@ -45,11 +45,11 @@ void main() {
     expect(parsed.pt['version'], 'pt-0.4.0');
     expect(parsed.dt['version'], 'dt-0.4.0');
     expect(parsed.xm['version'], 'xm-0.4.0');
-    expect(parsed.kb['version'], 'kb-1.0.0');
+    expect(parsed.kb['version'], 'kb-1.1.0');
     // 包内 kb 可直接解析成知识库对象（热更后 UI 用的同一入口）。
     final kb = KbData.fromJson(parsed.kb);
-    expect(kb.version, 'kb-1.0.0');
-    expect(kb.entries.length, 595);
+    expect(kb.version, 'kb-1.1.0');
+    expect(kb.entries.length, 583);
 
     expect(ParamPack.tryParse('not json'), null);
     expect(ParamPack.tryParse(jsonEncode({'format': 'other'})), null);
@@ -74,8 +74,8 @@ void main() {
   test('derivePackVersion：取四册最大数字版本（含 kb 抬版）', () {
     final dt = _p('dt'), pt = _p('pt'), xm = _p('xm'), kb = _p('kb');
     expect(derivePackVersion(dt, pt, xm), 'params-0.4.0');
-    // kb-1.0.0 高于三册 0.4.0 → 含 kb 时取 max = params-1.0.0（kb 抬版）
-    expect(derivePackVersion(dt, pt, xm, kb: kb), 'params-1.0.0');
+    // kb-1.1.0 高于三册 0.4.0 → 含 kb 时取 max = params-1.1.0（kb 抬版）
+    expect(derivePackVersion(dt, pt, xm, kb: kb), 'params-1.1.0');
     expect(derivePackVersion({}, {}, {}, kb: {'version': 'kb-0.9.0'}), 'params-0.9.0');
     expect(derivePackVersion({'version': 'dt-0.4.0'}, pt, xm), 'params-0.4.0');
     expect(derivePackVersion({}, {}, {}), 'params-0.0.0');
@@ -93,8 +93,8 @@ void main() {
     expect(got, isNotNull);
     expect(got!.version, 'params-0.4.0');
     expect(got.pt['version'], 'pt-0.4.0');
-    expect(got.kb['version'], 'kb-1.0.0');
-    expect(KbData.fromJson(got.kb).entries.length, 595);
+    expect(got.kb['version'], 'kb-1.1.0');
+    expect(KbData.fromJson(got.kb).entries.length, 583);
     expect(await activeParamPackSha(root: tmp), sha256HexBytes(bytes));
     expect(await prevParamPackVersion(root: tmp), 'params-0.3.2');
   });

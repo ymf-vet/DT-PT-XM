@@ -34,7 +34,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "12-饲疗 F.6.2 / 知识库 ckd",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "iris_staging",
@@ -69,7 +70,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 肾脏科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "proteinuria",
@@ -104,7 +106,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 肾脏科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "hypertension_cat",
@@ -139,7 +142,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 心脏科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "hypertension_dog",
@@ -174,7 +178,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 心脏科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "protein_losing_enteropathy",
@@ -210,7 +215,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 消化科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "chronic_hepatitis_dog",
@@ -247,7 +253,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 消化科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "gallbladder_mucocele",
@@ -283,7 +290,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 消化科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "epilepsy_cat",
@@ -318,7 +326,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 神经科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "head_trauma_dog",
@@ -354,7 +363,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 急症",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "sepsis",
@@ -391,7 +401,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 急症",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "urticaria",
@@ -426,7 +437,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 皮肤科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "anemia_iron",
@@ -462,7 +474,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 血液科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "immune_hemolytic",
@@ -499,7 +512,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 血液科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "thrombocytopenia",
@@ -534,7 +548,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 血液科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "pancreatic_abscess",
@@ -570,7 +585,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 消化科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "foam_urine",
@@ -605,7 +621,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 肾脏科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "stiff_joints",
@@ -640,7 +657,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 骨科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "collapsing",
@@ -677,7 +695,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 急症",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "gagging",
@@ -712,7 +731,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 急症",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "weight_gain",
@@ -747,7 +767,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 营养",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "bruxism",
@@ -782,7 +803,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 症状",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "cough_blood",
@@ -817,7 +839,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 呼吸科",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "infertility",
@@ -852,7 +875,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 生殖",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "infectious_anemia_cat",
@@ -887,7 +911,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 传染病",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "bartonella",
@@ -922,7 +947,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 传染病",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "salmonella_dog",
@@ -958,7 +984,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 传染病",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "campylobacter",
@@ -993,7 +1020,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 传染病",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "mycoplasma_dog",
@@ -1028,7 +1056,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 传染病",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "tick_fever",
@@ -1064,7 +1093,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 寄生虫",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "sarcoptes_dog",
@@ -1099,7 +1129,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 寄生虫",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "demodex_cat",
@@ -1134,7 +1165,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 寄生虫",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "capillaria",
@@ -1168,7 +1200,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 寄生虫",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "nasal_mite",
@@ -1203,7 +1236,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 寄生虫",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "taurine_dog",
@@ -1238,7 +1272,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 营养",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "vitamin_b12",
@@ -1273,7 +1308,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 营养",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "folate",
@@ -1308,7 +1344,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 营养",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "fatty_acid_ratio",
@@ -1341,7 +1378,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 营养",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "digestibility",
@@ -1375,7 +1413,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 营养",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "mineral_balance_dog",
@@ -1410,7 +1449,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 营养",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "salt_limit",
@@ -1444,7 +1484,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 营养",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "puppy_large_growth",
@@ -1478,7 +1519,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 营养",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "dental_chews",
@@ -1512,7 +1554,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 养护",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "mouth_exam",
@@ -1548,7 +1591,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 养护",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "cat_bed",
@@ -1583,7 +1627,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 养护",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "dog_bed",
@@ -1617,7 +1662,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 养护",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "pet_friendly_home",
@@ -1651,7 +1697,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 养护",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "pet_travel_abroad",
@@ -1685,7 +1732,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 养护",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "pet_stress_move",
@@ -1720,7 +1768,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 养护",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "pet_senior_comfort",
@@ -1756,7 +1805,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 生命周期",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "cat_aggression_intro",
@@ -1791,7 +1841,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 行为",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "dog_fear_noise",
@@ -1827,7 +1878,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 行为",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "cat_handling",
@@ -1862,7 +1914,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 行为",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "dog_impulse",
@@ -1897,7 +1950,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 行为",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "cat_litter_avoid",
@@ -1931,7 +1985,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 行为",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "dog_permission",
@@ -1966,7 +2021,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 行为",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "senior_dog_play",
@@ -2001,7 +2057,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 行为",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "multi_species_home",
@@ -2036,7 +2093,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 行为",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "veterinary_visit_behavior",
@@ -2070,7 +2128,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 行为",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "enrichment_feeding",
@@ -2105,7 +2164,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 行为",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "insecticide_permethrin",
@@ -2141,7 +2201,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 毒物",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "slug_bait",
@@ -2176,7 +2237,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 毒物",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "life-stage_adolescent",
@@ -2211,7 +2273,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 生命周期",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "life-stage_quality",
@@ -2247,7 +2310,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 生命周期",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "cardiac_arrest",
@@ -2281,7 +2345,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 急症",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "aspiration",
@@ -2316,7 +2381,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 急症",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "trauma_fall",
@@ -2354,7 +2420,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 急症",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   },
   {
    "id": "penetrating_injury",
@@ -2390,7 +2457,8 @@
    "source": "通用兽医常识 / 默沙东兽医手册（英文版）",
    "url": null,
    "ref": "通用兽医常识 / 急症",
-   "license": "常识 / MSD 英文版摘要改写"
+   "license": "常识 / MSD 英文版摘要改写",
+   "evidence_level": "通用兽医常识"
   }
  ]
 }

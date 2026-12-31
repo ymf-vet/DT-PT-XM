@@ -14,8 +14,7 @@ species-general sheets of Yu Ma Fen (喻马分): U-DTC, UPS and UXMC.
 **Yu Ma Fen (喻马分, YMF)** is a body of species-general feeding / medication / behaviour
 theory built on three sheets: **U-DTC** (diet therapy), **UPS** (medication therapy) and
 **UXMC** ("xiang-mu" behaviour). **Yushi (喻式法)** in this repository is the
-**public-facing pet-care implementation** of that theory (for dogs and cats, plus general
-livestock background):
+**public-facing pet-care implementation** of that theory (for dogs and cats):
 
 - **Theory**: the three rule engines (DT / PT / XM) and their parameter packs are derived from
   Yu Ma Fen's three general sheets. Following the dosage red line, the public app gives
@@ -31,12 +30,12 @@ livestock background):
 
 - **Three rule engines** (`app/lib/core/`): DT diet therapy, PT medication therapy and XM
   "xiang-mu" behaviour guidance. Pure functions, no IO; parameter-pack driven.
-- **Knowledge base** `kb-1.0.0`: 595 curated entries in 13 categories (breeds, life stages,
+- **Knowledge base** `kb-1.1.0`: 583 curated entries in 12 categories (breeds, life stages,
   toxins, infectious disease, parasites, emergencies, symptoms, diseases, nutrition, care,
-  behaviour, card reading, **livestock**). New livestock entries cover chickens, ducks,
-  geese, cattle, sheep and pigs plus withdrawal periods and food-safety guidance — factual
-  background only, no dosages. Each entry carries source, link and licence; Wikipedia-derived
-  entries are CC BY-SA 4.0.
+  behaviour, card reading), focused on dogs and cats. Sources are MSD Veterinary Manual and
+  other veterinary authorities, FCI/CFA official breed standards, and peer-reviewed papers
+  (with DOI); Wikipedia is no longer used. Each entry carries source, URL, ref, licence and
+  evidence level.
 - **Visual explainer**: 114 point/line/area/curve/arrow scenes across eight categories,
   answering *why* and *how* a rule applies.
 - **Learn-by-playing**: 323 quiz / threshold / slider / ordering items with scoring, explanations and sources.
@@ -149,7 +148,8 @@ Nothing is downloaded or installed automatically, and network failures are ignor
 ## Licence
 
 - Source code: **Apache License 2.0** — see [LICENSE](LICENSE) (with patent grant; earlier MIT-licensed releases remain under their original terms).
-- Knowledge-base data: entries are attributed individually; Wikipedia-derived content is
-  **CC BY-SA 4.0**; data is distributed under CC BY-SA 4.0 — see [NOTICE.md](NOTICE.md).
+- Knowledge-base data: entries are attributed individually with `source` / `URL` / `ref` /
+  `licence` / `evidence_level`; data is distributed under **CC BY-SA 4.0** (CC BY papers
+  under their own licence) — see [NOTICE.md](NOTICE.md).
 - Brand mark: the Yu Ma Fen "person and horse" seal, used with permission.
 - Noto Sans SC font: SIL Open Font License 1.1; `<model-viewer>`: Apache 2.0.

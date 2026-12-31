@@ -1,14 +1,15 @@
 {
-  "version": "sources-0.1.0",
-  "updated": "2026-12-20",
-  "purpose": "DT-PT-XM 养宠知识库（kb.json）的外部参考资料源清单：来源、许可、可达性、用途与引用纪律。",
+  "version": "sources-1.0.0",
+  "updated": "2026-12-31",
+  "purpose": "DT-PT-XM 养宠知识库（kb.json）的专业来源清单：来源、许可、可达性、用途与引用纪律。",
   "probe_method": "2026-12-20 在本机用 curl 探测（-L -m 8~10，桌面 UA）；维基百科在沙箱内 curl 不通，改用内置网页抓取（WebFetch）经 zh.wikipedia.org/w/api.php 读取。",
   "citation_policy": {
     "rule": "只做摘要改写，不整篇抄录；每条条目必须保留 source / url / ref 三个溯源字段。",
-    "license_field": "kb.json 每条新增 license 字段：CC BY-SA 4.0 | 改写引用 | 原文节号 | 常识",
+    "license_field": "kb.json 每条含 license（改写引用 | 常识 / MSD 英文版摘要改写 | 原文节号 | 常识 | CC BY 4.0）与 evidence_level；论文另含 doi。",
     "no_dose": "知识库任何字段都不出现剂量数字（与药疗公众端红线一致）。",
     "conflict": "与三册内核卡面冲突时，以内核卡面为准；知识库只是科普参考，不替代执业兽医。",
-    "msd_chinese": "已核实（2026-12-20）：默沙东诊疗手册有人医官方中文版（www.msdmanuals.cn / www.msdmanuals.com/zh），但兽医版 MSD Veterinary Manual 官方无中文（/veterinary 404、无宠物板块）。兽医条目一律以英文版摘要改写并署名+原链接，不伪称中文版；人医中文版仅作人兽共患病对照。"
+    "msd_chinese": "已核实（2026-12-20）：默沙东诊疗手册有人医官方中文版（www.msdmanuals.cn / www.msdmanuals.com/zh），但兽医版 MSD Veterinary Manual 官方无中文（/veterinary 404、无宠物板块）。兽医条目一律以英文版摘要改写并署名+原链接，不伪称中文版；人医中文版仅作人兽共患病对照。",
+    "no_wiki": "不采用维基百科作为知识库来源；tools/build_kb.py 对维基来源直接报错。"
   },
   "kb_fields": [
     "id",
@@ -83,10 +84,10 @@
       "home": "https://zh.wikipedia.org/",
       "api": "https://zh.wikipedia.org/w/api.php",
       "license": "CC BY-SA 4.0",
-      "tier": "铺量",
-      "use": "primary",
+      "tier": "禁用",
+      "use": "rejected",
       "reachable": true,
-      "probe": "沙箱内 curl 返回 000；WebFetch 走 api.php（prop=extracts&explaintext&exintro&variant=zh-cn）可用",
+      "probe": "2026-12-20 沙箱内 curl 返回 000；已停用",
       "best_for": [
         "毒物",
         "传染病",
@@ -99,7 +100,7 @@
         "养护"
       ],
       "citation": "摘要改写 + 署名「维基百科（CC BY-SA）」+ 原条目链接",
-      "notes": "中文维基以人医/通用条目为主，宠物专属词条（如「猫糖尿病」）常缺失，需映射到通用条目（如「糖尿病」）；缺失条目不得硬编链接。"
+      "notes": "2026-12-31 已全部替换（93 条专业条目 + 104 条品种条目）；不再作为知识库来源。"
     },
     {
       "id": "msd_vet",
@@ -555,6 +556,81 @@
       "best_for": [],
       "citation": "不采用",
       "notes": "商业软文为主，不作 source。"
+    },
+    {
+      "id": "fci",
+      "name": "FCI 世界犬业联盟官方品种标准",
+      "home": "https://www.fci.be/en/nomenclature/",
+      "license": "专有版权（改写引用）",
+      "tier": "品种标准",
+      "use": "primary",
+      "reachable": true,
+      "probe": "2026-12-31 实测 10 组别目录与品种页可达（HTML 200）",
+      "best_for": [
+        "品种"
+      ],
+      "citation": "改写 + 署名 + 标准编号与原页面链接",
+      "notes": "95 条品种条目中犬种挂 FCI N° 标准；体型/被毛/性格依标准，寿命与健康倾向另标通用兽医常识。"
+    },
+    {
+      "id": "cfa",
+      "name": "CFA 国际猫协会品种标准",
+      "home": "https://cfa.org/breeds/",
+      "license": "专有版权（改写引用）",
+      "tier": "品种标准",
+      "use": "primary",
+      "reachable": true,
+      "probe": "2026-12-31 实测品种页可达（HTML 200）",
+      "best_for": [
+        "品种"
+      ],
+      "citation": "改写 + 署名 + 原页面链接",
+      "notes": "猫种挂 CFA 品种标准；寿命与健康倾向另标通用兽医常识。"
+    },
+    {
+      "id": "sciadv_catnip",
+      "name": "Science Advances（Uenoyama et al. 2021）",
+      "home": "https://doi.org/10.1126/sciadv.abd9135",
+      "license": "CC BY 4.0",
+      "tier": "学术",
+      "use": "primary",
+      "reachable": true,
+      "probe": "2026-12-31 经 WebSearch 核实论文题录与 DOI；doi.org 本机 403（仅影响自动抓取，不影响引用）",
+      "best_for": [
+        "行为"
+      ],
+      "doi": "10.1126/sciadv.abd9135",
+      "citation": "摘要改写 + 作者/期刊/年份/DOI 署名",
+      "notes": "猫对荆芥内酯类环烯醚萜的典型反应与驱蚊功能，CC BY 4.0。"
+    },
+    {
+      "id": "ala",
+      "name": "American Lung Association · Nicotine Poisoning in Pets",
+      "home": "https://www.lung.org/blog/nicotine-poisoning-in-pets",
+      "license": "专有版权（改写引用）",
+      "tier": "公共卫生机构",
+      "use": "primary",
+      "reachable": true,
+      "probe": "2026-12-31 实测 200",
+      "best_for": [
+        "毒物"
+      ],
+      "citation": "改写 + 署名 + 原链接"
+    },
+    {
+      "id": "petmd",
+      "name": "PetMD（兽医撰写）",
+      "home": "https://www.petmd.com/",
+      "license": "专有版权（改写引用）",
+      "tier": "临床兽医参考",
+      "use": "secondary",
+      "reachable": true,
+      "probe": "2026-12-31 实测 200（烟雾吸入/溺水/共济失调页面）",
+      "best_for": [
+        "急症",
+        "症状"
+      ],
+      "citation": "改写 + 署名 + 原链接"
     }
   ]
 }

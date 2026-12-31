@@ -1,6 +1,6 @@
 {
-  "version": "exam-preview-0.1.0",
-  "disclaimer": "非官方执业兽医考试模拟预览；题目由内置养宠知识库改写，仅供学习与复习，不替代真题、诊断或执业兽医意见。",
+  "version": "exam-preview-0.2.0",
+  "disclaimer": "非官方执业兽医考试模拟预览；题目由内置养宠知识库（kb-1.1.0）改写，依据 MSD Veterinary Manual、FCI/CFA 官方品种标准、Ohio State Indoor Pet Initiative 等权威来源，仅供学习与复习，不替代真题、诊断或执业兽医意见。",
   "questions": [
     {
       "id": "exam-fpl",
@@ -13,7 +13,7 @@
         "定期大量梳毛"
       ],
       "answer": 2,
-      "explain": "猫泛白细胞减少症病毒（FPV，与犬细小同属食肉动物原细小病毒）传染性强，幼猫死亡率高；疫苗可防。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/食肉动物原细小病毒）",
+      "explain": "猫泛白细胞减少症病毒（FPV，与犬细小同属食肉动物原细小病毒）传染性强，幼猫死亡率高；疫苗可防。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-panleukopenia）",
       "ref": "fpl"
     },
     {
@@ -41,7 +41,7 @@
         "严格控制食量、保持体况评分理想带"
       ],
       "answer": 3,
-      "explain": "性格温顺友善、聪明易训，是最常见的家庭犬之一；食欲旺盛、易发胖。 体型：中大型；常见寿命：10–12 年。（依据：品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）｜https://en.wikipedia.org/wiki/Labrador_Retriever）",
+      "explain": "性格温顺友善、聪明易训，是最常见的家庭犬之一；食欲旺盛、易发胖。 体型：中大型；常见寿命：10–12 年。（依据：FCI 官方品种标准（N°122）＋通用兽医常识｜https://www.fci.be/en/nomenclature/LABRADOR-RETRIEVER-122.html）",
       "ref": "breed-dog-labrador"
     },
     {
@@ -55,7 +55,7 @@
         "按体重选正规驱虫药（滴剂/口服）"
       ],
       "answer": 3,
-      "explain": "跳蚤是吸血外寄生虫，可致瘙痒、过敏性皮炎，也是绦虫的中间宿主。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/蚤）",
+      "explain": "跳蚤是吸血外寄生虫，可致瘙痒、过敏性皮炎，也是绦虫的中间宿主。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/fleas-of-dogs）",
       "ref": "flea"
     },
     {
@@ -69,7 +69,7 @@
         "定期用体况评分与体重双轨记录"
       ],
       "answer": 0,
-      "explain": "高温高湿环境下散热失败可致中暑；短头犬猫、肥胖、心肺病风险更高。中暑是急症。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/中暑）",
+      "explain": "高温高湿环境下散热失败可致中暑；短头犬猫、肥胖、心肺病风险更高。中暑是急症。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/special-pet-topics/emergencies/what-to-do-in-a-dog-or-cat-emergency）",
       "ref": "heatstroke"
     },
     {
@@ -111,7 +111,7 @@
         "与兽医共同评估生活质量"
       ],
       "answer": 0,
-      "explain": "胰腺炎是胰腺自身消化引起的炎症，常见于高脂饮食后；表现为呕吐、腹痛、不吃。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/胰腺炎）",
+      "explain": "胰腺炎是胰腺自身消化引起的炎症，常见于高脂饮食后；表现为呕吐、腹痛、不吃。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/pancreatitis-and-other-disorders-of-the-pancreas-in-dogs）",
       "ref": "pancreatitis"
     },
     {
@@ -125,7 +125,7 @@
         "先停食数小时（幼宠除外），少量给水"
       ],
       "answer": 3,
-      "explain": "呕吐是常见症状，原因从吃太快到异物、中毒、传染病都有可能；频繁呕吐或伴精神差要就医。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/呕吐）",
+      "explain": "呕吐是常见症状，原因从吃太快到异物、中毒、传染病都有可能；频繁呕吐或伴精神差要就医。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/vomiting-in-dogs）",
       "ref": "vomiting"
     },
     {
@@ -181,7 +181,7 @@
         "保留蘑菇样本或拍照"
       ],
       "answer": 2,
-      "explain": "犬细小病毒 2 型传染性强，经粪便直接或间接传播；未免疫幼犬症状最重，肠炎型表现为严重呕吐和出血性腹泻。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/犬细小病毒）",
+      "explain": "犬细小病毒 2 型传染性强，经粪便直接或间接传播；未免疫幼犬症状最重，肠炎型表现为严重呕吐和出血性腹泻。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/digestive-system/infectious-diseases-of-the-gastrointestinal-tract-in-small-animals/canine-parvovirus-infection-parvoviral-enteritis-in-dogs）",
       "ref": "cpv"
     },
     {
@@ -209,7 +209,7 @@
         "I_CH 不在带内时先调食材结构"
       ],
       "answer": 0,
-      "explain": "温顺耐心、亲和力强，适合家庭；被毛浓密，需规律梳理。 体型：大型；常见寿命：10–12 年。（依据：品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）｜https://en.wikipedia.org/wiki/Golden_Retriever）",
+      "explain": "温顺耐心、亲和力强，适合家庭；被毛浓密，需规律梳理。 体型：大型；常见寿命：10–12 年。（依据：FCI 官方品种标准（N°111）＋通用兽医常识｜https://www.fci.be/en/nomenclature/GOLDEN-RETRIEVER-111.html）",
       "ref": "breed-dog-golden"
     },
     {
@@ -223,7 +223,7 @@
         "提高能量与蛋白"
       ],
       "answer": 1,
-      "explain": "蜱虫叮咬可传播多种病原（如巴贝斯虫、莱姆病等），户外草丛是高发地。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/蜱）",
+      "explain": "蜱虫叮咬可传播多种病原（如巴贝斯虫、莱姆病等），户外草丛是高发地。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/ticks-of-dogs）",
       "ref": "tick"
     },
     {
@@ -237,7 +237,7 @@
         "尽早就医评估"
       ],
       "answer": 0,
-      "explain": "幼犬幼猫、糖尿病用药后、长时间不吃可发生低血糖，表现为虚弱、抽搐。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/低血糖）",
+      "explain": "幼犬幼猫、糖尿病用药后、长时间不吃可发生低血糖，表现为虚弱、抽搐。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/endocrine-system/the-pancreas/diabetes-mellitus-in-dogs-and-cats）",
       "ref": "hypoglycemia"
     },
     {
@@ -251,7 +251,7 @@
         "就医确诊"
       ],
       "answer": 2,
-      "explain": "巧克力含可可碱和咖啡因，犬猫代谢慢，可致呕吐、心率加快、抽搐；黑巧和烘焙巧克力风险最高。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/可可碱）",
+      "explain": "巧克力含可可碱和咖啡因，犬猫代谢慢，可致呕吐、心率加快、抽搐；黑巧和烘焙巧克力风险最高。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals）",
       "ref": "chocolate"
     },
     {
@@ -293,7 +293,7 @@
         "记录粪便性状（Bristol 评分）"
       ],
       "answer": 3,
-      "explain": "腹泻可由换粮太快、吃坏、寄生虫、传染病等引起；带血、带黏液或伴呕吐发热要就医。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/腹泻）",
+      "explain": "腹泻可由换粮太快、吃坏、寄生虫、传染病等引起；带血、带黏液或伴呕吐发热要就医。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/disorders-of-the-stomach-and-intestines-in-dogs）",
       "ref": "diarrhea"
     },
     {
@@ -349,7 +349,7 @@
         "尽早就医"
       ],
       "answer": 3,
-      "explain": "犬瘟热是副黏病毒科的单链 RNA 病毒，感染犬科等动物（对家猫无影响）；可致发热、呼吸道、消化道和神经症状。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/犬瘟热）",
+      "explain": "犬瘟热是副黏病毒科的单链 RNA 病毒，感染犬科等动物（对家猫无影响）；可致发热、呼吸道、消化道和神经症状。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/infectious-diseases/canine-distemper/canine-distemper）",
       "ref": "cdv"
     },
     {
@@ -363,7 +363,7 @@
         "按日程逐日提高新粮占比"
       ],
       "answer": 2,
-      "explain": "牙菌斑矿化成牙结石后刺激牙龈，发展为牙周炎：口臭、牙龈出血、牙齿松动、疼痛不吃；严重可影响心肾，需定期检查、洁牙和日常刷牙。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/牙周病）",
+      "explain": "牙菌斑矿化成牙结石后刺激牙龈，发展为牙周炎：口臭、牙龈出血、牙齿松动、疼痛不吃；严重可影响心肾，需定期检查、洁牙和日常刷牙。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/digestive-system/dentistry-in-small-animals/periodontal-disease-in-small-animals）",
       "ref": "periodontal"
     },
     {
@@ -377,7 +377,7 @@
         "规律运动与脑力任务"
       ],
       "answer": 3,
-      "explain": "聪明忠诚、工作能力强的护卫犬，需要充足运动与训练。 体型：大型；常见寿命：9–13 年。（依据：品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）｜https://en.wikipedia.org/wiki/German_Shepherd_Dog）",
+      "explain": "聪明忠诚、工作能力强的护卫犬，需要充足运动与训练。 体型：大型；常见寿命：9–13 年。（依据：FCI 官方品种标准（N°166）＋通用兽医常识｜https://www.fci.be/en/nomenclature/GERMAN-SHEPHERD-DOG-166.html）",
       "ref": "breed-dog-german_shepherd"
     },
     {
@@ -405,7 +405,7 @@
         "立即送急诊"
       ],
       "answer": 0,
-      "explain": "呕吐、腹泻、饮水不足可致脱水；皮肤回弹变慢、眼窝凹陷是常见信号。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/脱水）",
+      "explain": "呕吐、腹泻、饮水不足可致脱水；皮肤回弹变慢、眼窝凹陷是常见信号。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies）",
       "ref": "dehydration"
     },
     {
@@ -419,7 +419,7 @@
         "定期用体况评分与体重双轨记录"
       ],
       "answer": 0,
-      "explain": "木糖醇是常见代糖（无糖口香糖、糕点、部分牙膏），对犬可致急性低血糖和肝损伤；猫的记载较少但仍应避免。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/木糖醇）",
+      "explain": "木糖醇是常见代糖（无糖口香糖、糕点、部分牙膏），对犬可致急性低血糖和肝损伤；猫的记载较少但仍应避免。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs）",
       "ref": "xylitol"
     },
     {
@@ -447,7 +447,7 @@
         "控制体重、规律运动"
       ],
       "answer": 1,
-      "explain": "糖尿病是胰岛素不足或作用障碍导致的高血糖：多饮、多尿、多食却变瘦；猫多见，需兽医诊断并长期管理饮食、体重和用药。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/糖尿病）",
+      "explain": "糖尿病是胰岛素不足或作用障碍导致的高血糖：多饮、多尿、多食却变瘦；猫多见，需兽医诊断并长期管理饮食、体重和用药。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/endocrine-system/the-pancreas/diabetes-mellitus-in-dogs-and-cats）",
       "ref": "diabetes"
     },
     {
@@ -461,7 +461,7 @@
         "均衡日粮"
       ],
       "answer": 2,
-      "explain": "咳嗽可能来自呼吸道感染、异物、心脏病（尤其老年犬）、气管塌陷等；持续咳嗽要查原因。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/咳嗽）",
+      "explain": "咳嗽可能来自呼吸道感染、异物、心脏病（尤其老年犬）、气管塌陷等；持续咳嗽要查原因。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/dog-owners/lung-and-airway-disorders-of-dogs/tracheobronchitis-bronchitis-in-dogs）",
       "ref": "cough"
     },
     {
@@ -517,7 +517,7 @@
         "尽早就医，做血液/影像/积液检查"
       ],
       "answer": 3,
-      "explain": "FIP 由猫冠状病毒变异引起，属免疫介导的致死性疾病；分湿性（积液）和干性（器官肉芽肿）。确诊困难，需兽医综合判断。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/猫传染性腹膜炎）",
+      "explain": "FIP 由猫冠状病毒变异引起，属免疫介导的致死性疾病；分湿性（积液）和干性（器官肉芽肿）。确诊困难，需兽医综合判断。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-infectious-peritonitis-fip）",
       "ref": "fip"
     },
     {
@@ -531,7 +531,7 @@
         "标记后 0.5 秒内给奖励"
       ],
       "answer": 0,
-      "explain": "猫砂是猫砂盆里的吸水颗粒；猫对砂盆数量（建议 n+1）、大小、位置、猫砂种类和清洁度敏感，管理不当可致乱尿或憋尿。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/猫砂）",
+      "explain": "猫砂是猫砂盆里的吸水颗粒；猫对砂盆数量（建议 n+1）、大小、位置、猫砂种类和清洁度敏感，管理不当可致乱尿或憋尿。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/cat-owners/selecting-and-providing-a-home-for-a-cat/providing-a-litter-box-for-a-cat）",
       "ref": "litter_box"
     },
     {
@@ -545,7 +545,7 @@
         "先确定用途再定计划"
       ],
       "answer": 1,
-      "explain": "短头扁脸、性格开朗安静，适合城市公寓，但呼吸道结构脆弱。 体型：小型；常见寿命：10–12 年。（依据：品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）｜https://en.wikipedia.org/wiki/French_Bulldog）",
+      "explain": "短头扁脸、性格开朗安静，适合城市公寓，但呼吸道结构脆弱。 体型：小型；常见寿命：10–12 年。（依据：FCI 官方品种标准（N°101）＋通用兽医常识｜https://www.fci.be/en/nomenclature/FRENCH-BULLDOG-101.html）",
       "ref": "breed-dog-french_bulldog"
     },
     {
@@ -559,7 +559,7 @@
         "就医排查"
       ],
       "answer": 1,
-      "explain": "弓形虫以猫为终宿主，猫通过粪便排出卵囊；人感染多来自未熟肉类，猫粪需注意卫生（孕妇尤其）。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/弓形虫）",
+      "explain": "弓形虫以猫为终宿主，猫通过粪便排出卵囊；人感染多来自未熟肉类，猫粪需注意卫生（孕妇尤其）。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/toxoplasmosis-in-cats）",
       "ref": "toxoplasma"
     },
     {
@@ -573,7 +573,7 @@
         "收好线绳、塑料袋、小物件"
       ],
       "answer": 0,
-      "explain": "抽搐可由癫痫、中毒、低血糖、低血钙、脑部疾病等引起；单次发作和持续发作处理不同。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/癫痫）",
+      "explain": "抽搐可由癫痫、中毒、低血糖、低血钙、脑部疾病等引起；单次发作和持续发作处理不同。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/pharmacology/systemic-pharmacotherapeutics-of-the-nervous-system/anticonvulsants-for-emergency-treatment-of-seizures-in-dogs-and-cats）",
       "ref": "seizure"
     },
     {
@@ -587,7 +587,7 @@
         "慢慢眨眼并移开视线"
       ],
       "answer": 1,
-      "explain": "洋葱、大蒜（大量）含有机硫化物，可致红细胞氧化损伤（Heinz 小体溶血）；猫的红细胞更敏感。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/洋葱）",
+      "explain": "洋葱、大蒜（大量）含有机硫化物，可致红细胞氧化损伤（Heinz 小体溶血）；猫的红细胞更敏感。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals）",
       "ref": "onion"
     },
     {
@@ -615,7 +615,7 @@
         "记下产品和量，立刻联系兽医"
       ],
       "answer": 2,
-      "explain": "猫甲亢多见于中老年猫，甲状腺激素过多导致代谢加快：多吃却变瘦、好动、爱叫、毛乱，可伴心脏和肾脏负担；需兽医确诊并治疗。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/甲状腺功能亢进）",
+      "explain": "猫甲亢多见于中老年猫，甲状腺激素过多导致代谢加快：多吃却变瘦、好动、爱叫、毛乱，可伴心脏和肾脏负担；需兽医确诊并治疗。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/cat-owners/hormonal-disorders-of-cats/disorders-of-the-thyroid-gland-in-cats）",
       "ref": "hyperthyroid"
     },
     {
@@ -629,7 +629,7 @@
         "用体温计测肛温并记录"
       ],
       "answer": 3,
-      "explain": "犬猫正常体温比人高（约 38–39.5°C），发热常提示感染或炎症；需结合精神、食欲判断。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/发热）",
+      "explain": "犬猫正常体温比人高（约 38–39.5°C），发热常提示感染或炎症；需结合精神、食欲判断。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/dog-owners/metabolic-disorders-of-dogs/fever-of-unknown-origin-in-dogs）",
       "ref": "fever"
     },
     {
@@ -685,7 +685,7 @@
         "就医规范检测"
       ],
       "answer": 2,
-      "explain": "FIV 主要经打架时含病毒唾液经伤口传播，不传人；感染猫可能长期无症状，但免疫力下降。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/猫免疫缺陷病毒）",
+      "explain": "FIV 主要经打架时含病毒唾液经伤口传播，不传人；感染猫可能长期无症状，但免疫力下降。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-immunodeficiency-virus-fiv）",
       "ref": "fiv"
     },
     {
@@ -699,7 +699,7 @@
         "选择完整均衡日粮"
       ],
       "answer": 2,
-      "explain": "环境丰容是给宠物提供可探索、可抓咬、可攀爬的刺激环境，减少无聊和应激；对室内猫和独处时间长的犬尤其重要。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/环境丰容）",
+      "explain": "环境丰容是给宠物提供可探索、可抓咬、可攀爬的刺激环境，减少无聊和应激；对室内猫和独处时间长的犬尤其重要。（依据：Ohio State Indoor Pet Initiative（改写）｜https://indoorpet.osu.edu/cats）",
       "ref": "enrichment"
     },
     {
@@ -713,7 +713,7 @@
         "按体况评分控制食量"
       ],
       "answer": 1,
-      "explain": "面部褶皱、性格憨厚亲人，同样是短头犬，呼吸与眼部需特别照护。 体型：小型；常见寿命：12–15 年。（依据：品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）｜https://en.wikipedia.org/wiki/Pug）",
+      "explain": "面部褶皱、性格憨厚亲人，同样是短头犬，呼吸与眼部需特别照护。 体型：小型；常见寿命：12–15 年。（依据：FCI 官方品种标准（N°253）＋通用兽医常识｜https://www.fci.be/en/nomenclature/PUG-253.html）",
       "ref": "breed-dog-pug"
     },
     {
@@ -755,7 +755,7 @@
         "立刻联系兽医，说明吃了多少颗"
       ],
       "answer": 3,
-      "explain": "葡萄和葡萄干在犬可致急性肾损伤，机制未明，少量也可能出事；猫的记载较少但同样避免。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/葡萄）",
+      "explain": "葡萄和葡萄干在犬可致急性肾损伤，机制未明，少量也可能出事；猫的记载较少但同样避免。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs）",
       "ref": "grape"
     },
     {
@@ -783,7 +783,7 @@
         "安装防护网/限位器"
       ],
       "answer": 2,
-      "explain": "猫哮喘是气道炎症和高反应：阵发性咳嗽、喘、张口呼吸、蹲伏伸颈，可能由粉尘、香烟、猫砂粉尘、花粉诱发；严重发作可致命。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/哮喘）",
+      "explain": "猫哮喘是气道炎症和高反应：阵发性咳嗽、喘、张口呼吸、蹲伏伸颈，可能由粉尘、香烟、猫砂粉尘、花粉诱发；严重发作可致命。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/cat-owners/lung-and-airway-disorders-of-cats/tracheobronchitis-bronchitis-bronchial-asthma-in-cats）",
       "ref": "asthma"
     },
     {
@@ -797,7 +797,7 @@
         "尽早就医查血常规/生化/影像"
       ],
       "answer": 3,
-      "explain": "黄疸是胆红素升高导致皮肤、眼白、牙龈发黄，可见于肝胆疾病、溶血（如洋葱中毒）等。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/黄疸）",
+      "explain": "黄疸是胆红素升高导致皮肤、眼白、牙龈发黄，可见于肝胆疾病、溶血（如洋葱中毒）等。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/digestive-system/pathophysiology-of-hepatic-disease-in-small-animals/jaundice-in-small-animals）",
       "ref": "jaundice"
     },
     {
@@ -853,7 +853,7 @@
         "就医做 FeLV 检测"
       ],
       "answer": 3,
-      "explain": "FeLV 是感染猫的逆转录病毒，经唾液、鼻分泌物传播；可致免疫抑制、贫血和肿瘤。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/猫白血病病毒）",
+      "explain": "FeLV 是感染猫的逆转录病毒，经唾液、鼻分泌物传播；可致免疫抑制、贫血和肿瘤。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/cat-owners/disorders-affecting-multiple-body-systems-of-cats/feline-leukemia-virus-felv）",
       "ref": "felv"
     },
     {
@@ -881,7 +881,7 @@
         "用常温清水冲淋降温（不要冰敷）"
       ],
       "answer": 1,
-      "explain": "体型极小、性格勇敢粘人，寿命较长，但易低血糖与气管塌陷。 体型：玩具型；常见寿命：12–20 年。（依据：品种标准 / 通用兽医常识 / 维基百科（CC BY-SA 4.0）｜https://en.wikipedia.org/wiki/Chihuahua_(dog)）",
+      "explain": "体型极小、性格勇敢粘人，寿命较长，但易低血糖与气管塌陷。 体型：玩具型；常见寿命：12–20 年。（依据：FCI 官方品种标准（N°218）＋通用兽医常识｜https://www.fci.be/en/nomenclature/CHIHUAHUA-218.html）",
       "ref": "breed-dog-chihuahua"
     },
     {
@@ -895,7 +895,7 @@
         "就医确认并选择合适驱虫药"
       ],
       "answer": 3,
-      "explain": "虱子寄生在毛发上吸血，犬猫感染后瘙痒、抓挠、脱毛、皮肤粗糙，严重时贫血；幼宠和体弱宠物更易中招。（依据：维基百科（CC BY-SA）｜https://zh.wikipedia.org/wiki/虱）",
+      "explain": "虱子寄生在毛发上吸血，犬猫感染后瘙痒、抓挠、脱毛、皮肤粗糙，严重时贫血；幼宠和体弱宠物更易中招。（依据：MSD Veterinary Manual（英文版摘要改写）｜https://www.msdvetmanual.com/dog-owners/skin-disorders-of-dogs/lice-of-dogs）",
       "ref": "lice"
     }
   ],
