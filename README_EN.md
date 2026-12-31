@@ -50,7 +50,7 @@ theory built on three sheets: **U-DTC** (diet therapy), **UPS** (medication ther
 ## Quick start
 
 **Android:** download `yushi-1.0.1-release.apk` from the [v1.0.1 Release](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.1) page and sideload
-it ("install unknown apps" must be allowed). Since v1.0.1 the APK uses a dedicated release certificate; uninstall the v1.0.0 debug-signed build first.
+it ("install unknown apps" must be allowed). Since v1.0.1 the APK uses a dedicated release certificate and cannot overwrite the v1.0.0 debug-signed build: export your ledger JSON backup per [USAGE_EN.md](USAGE_EN.md) before uninstalling the old version.
 
 **Web:** `cd app && flutter pub get && flutter run -d chrome`, or build with
 `flutter build web` and serve `app/build/web` with any static server.

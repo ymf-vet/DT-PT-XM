@@ -21,7 +21,7 @@ The theoretical basis is the three species-general sheets of **Yu Ma Fen (喻马
 
 The APK bundles the three parameter books (DT / PT / XM) and the knowledge base, so it **works offline right after install**. All data stays on your device by default.
 
-> Since v1.0.1 the APK is signed with a dedicated Android release certificate for direct sideloading; uninstall the v1.0.0 debug-signed build before upgrading.
+> **Upgrading from v1.0.0:** since v1.0.1 the APK uses a dedicated Android release certificate, so it cannot overwrite the v1.0.0 debug-signed build — uninstall the old version first. Uninstalling clears the local SQLite ledger (pet profiles, saved cards, feedback): in v1.0.0 go to "History" → "Export JSON to clipboard" and save the backup first (not needed if you enabled remote storage). After installing v1.0.1, use "History" → "Import JSON from clipboard". Imports are append-only, so import into a fresh, empty ledger.
 
 ### Web
 

@@ -20,7 +20,7 @@
 ## 快速开始
 
 **直接用（Android）**：到 [v1.0.1 Release](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.1) 下载 `yushi-1.0.1-release.apk` 侧载安装
-（允许「安装未知来源应用」；自 v1.0.1 起使用独立的 Android release 证书签名，可覆盖安装 v1.0.0）。
+（允许「安装未知来源应用」；自 v1.0.1 起使用独立的 Android release 证书签名，无法直接覆盖 v1.0.0 的 debug 签名，升级前请先按 [使用手册](USAGE.md) 导出账本 JSON 备份再卸载旧版）。
 
 **用浏览器**：`cd app && flutter pub get && flutter run -d chrome`，或 `flutter build web` 后托管 `build/web`。
 
@@ -160,7 +160,7 @@ dart test/run_golden.dart   # 35 项，需先 flutter pub get 生成 package_con
 | # | 事项 | 状态 |
 |---|---|---|
 | 1 | 更新服务托管 | **已托管在仓库**：`update/manifest.json` + `update/params-pack.json`（`params-1.2.0`，含 `kb-1.1.0` / 583 条，Ed25519 签名；**已推送**），发布 APK 内置 `YUSHI_UPDATE_MANIFEST=https://raw.githubusercontent.com/ymf-vet/DT-PT-XM/main/update/manifest.json`。raw.githubusercontent.com 返回 `Access-Control-Allow-Origin: *`，Web 端也可直接跨域一键更新。**后续发参数包**：改 `params/` → `dart tool/build_param_pack.dart --out ../update/params-pack.json --version params-x.y.z` → `dart tool/sign_manifest.dart --key <私钥> --pkg ../update/params-pack.json --version params-x.y.z --url https://raw.githubusercontent.com/ymf-vet/DT-PT-XM/main/update/params-pack.json --min-app 1.0.0 --out ../update/manifest.json` → 提交并推送 `update/`，用户在 App 内点「一键更新」即可（约 1–2 分钟内生效） |
-| 2 | Android / iOS / 鸿蒙安装包 | **Android release 签名已配好**：`app/android/app/build.gradle.kts` 读取本地 `app/android/key.properties`（gitignored）配置 release 签名；缺省时回退 debug 签名以便公开源码构建。本机已生成 RSA-4096 keystore（本地 `dist/deploy/keys/`，不入库）并产出 release 签名 APK（`1.0.1+9`，v2 签名，内置 `kb-1.1.0`；**已在 v1.0.1 Release 发布**）；已发布的 v1.0.0 包仍是 debug 签名，需注意签名证书不同，覆盖安装会提示先卸载旧版。iOS IPA 需 macOS + Xcode；鸿蒙 HAP 需 OpenHarmony 工具链 |
+| 2 | Android / iOS / 鸿蒙安装包 | **Android release 签名已配好**：`app/android/app/build.gradle.kts` 读取本地 `app/android/key.properties`（gitignored）配置 release 签名；缺省时回退 debug 签名以便公开源码构建。本机已生成 RSA-4096 keystore（本地 `dist/deploy/keys/`，不入库）并产出 release 签名 APK（`1.0.1+9`，v2 签名，内置 `kb-1.1.0`；**已在 v1.0.1 Release 发布**）；已发布的 v1.0.0 包仍是 debug 签名，需注意签名证书不同，升级前须先导出账本 JSON 再卸载旧版（见 `USAGE.md`）。iOS IPA 需 macOS + Xcode；鸿蒙 HAP 需 OpenHarmony 工具链 |
 | 3 | 首屏可交互计时 | **已实测**：Dart 入口到首屏约 469–508 ms（开关 `YUSHI_SHOW_TIMING`，默认关）；资源 TTFB ≈ 22 ms，JS 下载 ≈ 320 ms |
 | 4 | 知识库热更 | **已完成**：`kb.json` 进入 schema 2 统一包，更新/回滚与三册同步；浏览器实测 KB 版本与首条摘要内容均随包变化 |
 
