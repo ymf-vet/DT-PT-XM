@@ -1,7 +1,7 @@
 name: yushi
 description: DT-PT-XM 喻式法 · 猫犬养宠本地程序（吃 / 药 / 训）
 publish_to: none
-version: 1.0.0+8
+version: 1.0.1+9
 
 environment:
   sdk: ">=3.5.0 <4.0.0"

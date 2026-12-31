@@ -1,8 +1,8 @@
 # 更新日志
 
-## v1.0.1（开发中 · 2026-12-31，未发布）
+## v1.0.1（2027-01-01）
 
-- **Android release 签名**：`app/android/app/build.gradle.kts` 增加可选 `key.properties` 读取（本地 gitignored，公开源码构建缺省回退 debug 签名，文件内仅放占位示例）；本机生成 RSA-4096 / SHA384withRSA / 有效期至 2054 的 release keystore（本地 `dist/deploy/keys/yushi-release.jks`，不入库），`flutter build apk --release` 产出 v2 签名 APK（证书 SHA-256 `8597ad92…`），`apksigner verify` 通过。
+- **Android release 签名与发布**：`app/android/app/build.gradle.kts` 增加可选 `key.properties` 读取（本地 gitignored，公开源码构建缺省回退 debug 签名，文件内仅放占位示例）；本机生成 RSA-4096 / SHA384withRSA / 有效期至 2054 的 release keystore（本地 `dist/deploy/keys/yushi-release.jks`，不入库），`flutter build apk --release` 产出 v2 签名 APK（证书 SHA-256 `8597ad92…`），`apksigner verify` 通过。版本升 `1.0.1+9`（`kAppVersion=1.0.1`），Release **[v1.0.1](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.1)** 附件 `yushi-1.0.1-release.apk`（60,816,456 字节，sha256 `26881409bc40a7e1391561b79be4dc8f2339675fdd728964459e21a410c5704f`）；与 v1.0.0 的 debug 证书不同，覆盖安装前需先卸载旧版。
 - **历史文件名去重 wiki 字样**：`tools/kb/additions/20_wiki_*` / `21_wiki_*` / `22_wiki_*` 重命名为 `20_toxins_emergencies.json` / `21_symptoms_diseases.json` / `22_nutrition_care_behavior.json`，`tools/wiki_topics.json` → `tools/topics_legacy.json`；同步 `tools/fetch_kb_sources.py` 路径引用，重命名前后 `python tools/build_kb.py` 产物哈希一致。
 
 - **聚焦犬猫，移除家畜科普**：删除 `tools/kb/additions/40_livestock.json` 及 `params/kb.json`、`app/assets/kb/kb.json` 中 12 条 `cat=家畜` / `species=livestock` 条目；知识库 `kb-1.0.0`（595 条 / 13 类）→ **`kb-1.0.1`（583 条 / 12 类）**。`tools/build_kb.py` 的 `CATS` / `SPECIES` / `LICENSE_NOTE` 同步收紧，`app/lib/ui/kb.dart` 移除「家畜」标签/绿色/图标；`app/test/kb_test.dart` 与 `params_hot_test.dart` 更新为 583 条并显式断言不含家畜分类。执业兽医考试预览中的「家畜」字样属考试大纲与历年真题内容，保留不动。

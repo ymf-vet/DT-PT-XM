@@ -3,7 +3,7 @@ import 'update.dart';
 
 const String kUpdateManifestUrl = String.fromEnvironment('YUSHI_UPDATE_MANIFEST', defaultValue: '');
 const String kUpdatePubKey = String.fromEnvironment('YUSHI_UPDATE_PUBKEY', defaultValue: '');
-const String kAppVersion = '1.0.0';
+const String kAppVersion = '1.0.1';
 
 bool get updateConfigured => false;
 

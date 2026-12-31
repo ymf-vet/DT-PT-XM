@@ -1,6 +1,6 @@
 # Yushi (喻式法) · Usage Guide
 
-> Version 1.0.0 · Public pet-care reference for dogs and cats · No account, no upload, works offline
+> Version 1.0.1 · Public pet-care reference for dogs and cats · No account, no upload, works offline
 > 中文版：[USAGE.md](USAGE.md) · Project README: [README_EN.md](README_EN.md)
 
 ## 1. What this is
@@ -15,13 +15,13 @@ The theoretical basis is the three species-general sheets of **Yu Ma Fen (喻马
 
 ### Android
 
-1. Download `yushi-1.0.0-release.apk` from this repository's Releases page.
+1. Download `yushi-1.0.1-release.apk` from the [v1.0.1 Release](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.1) page.
 2. Open the APK on your phone; when prompted, allow "install unknown apps".
 3. Follow the on-screen steps to install, then open "喻式法" (Yushi) from the launcher.
 
 The APK bundles the three parameter books (DT / PT / XM) and the knowledge base, so it **works offline right after install**. All data stays on your device by default.
 
-> The current APK is signed with an Android debug certificate for direct sideloading; it is not a Google Play release signature.
+> Since v1.0.1 the APK is signed with a dedicated Android release certificate for direct sideloading; uninstall the v1.0.0 debug-signed build before upgrading.
 
 ### Web
 

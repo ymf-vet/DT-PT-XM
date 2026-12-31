@@ -1,6 +1,6 @@
 # 喻式法 · 使用手册
 
-> 版本 v1.0.0 · 面向猫犬的公众养宠参考 · 无账号、不上传、可离线使用
+> 版本 v1.0.1 · 面向猫犬的公众养宠参考 · 无账号、不上传、可离线使用
 > English: [USAGE_EN.md](USAGE_EN.md) · 项目说明：[README.md](README.md)
 
 ## 一、这是什么
@@ -15,13 +15,13 @@
 
 ### Android
 
-1. 到本仓库的 Releases 页下载 `yushi-1.0.0-release.apk`。
+1. 到本仓库的 [v1.0.1 Release](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.1) 下载 `yushi-1.0.1-release.apk`。
 2. 在手机上打开该安装包；系统提示时允许「安装未知来源应用 / 安装未知应用」。
 3. 按提示点击安装，完成后在桌面打开「喻式法」。
 
 安装包已内置三册参数（吃 / 药 / 训）与养宠知识库，**装好断网也能用**；所有数据默认只保存在本机。
 
-> 当前 APK 使用 Android debug 证书签名，可直接侧载；这不是 Google Play 上架签名。
+> 自 v1.0.1 起 APK 使用独立的 Android release 证书签名，可直接侧载；与 v1.0.0 的 debug 签名不同，覆盖安装前需先卸载旧版。
 
 ### Web 版
 

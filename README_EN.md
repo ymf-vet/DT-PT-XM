@@ -4,8 +4,8 @@ An offline-first, evidence-linked pet-care companion for dogs and cats, covering
 **medication safety (PT)** and **training/behaviour (XM)**. The theoretical basis is the three
 species-general sheets of Yu Ma Fen (喻马分): U-DTC, UPS and UXMC.
 
-> **Status:** v1.0.0 · 212 tests passing · Android APK verified on Android 16 and Android 15 devices · Web build verified in Chrome (incl. one-click update)
-> **Download:** [v1.0.0 Release · APK](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.0) (sha256 `4de6c1a0c70140730866941e8622c14a853353f34d0dd5aee56cfe2c8b0148a6`)
+> **Status:** v1.0.1 · 212 tests passing · release-signed Android APK published · Web build verified in Chrome (incl. one-click update)
+> **Download:** [v1.0.1 Release · APK](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.1) (sha256 `26881409bc40a7e1391561b79be4dc8f2339675fdd728964459e21a410c5704f`)
 > Release notes: [CHANGELOG.md](CHANGELOG.md) · Licences: [LICENSE](LICENSE) / [NOTICE.md](NOTICE.md)
 > Usage guide: [English](USAGE_EN.md) / [中文](USAGE.md) · 中文文档：[README.md](README.md)
 
@@ -49,8 +49,8 @@ theory built on three sheets: **U-DTC** (diet therapy), **UPS** (medication ther
 
 ## Quick start
 
-**Android:** download `yushi-1.0.0-release.apk` from the [v1.0.0 Release](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.0) page and sideload
-it ("install unknown apps" must be allowed). The current build uses an Android debug certificate.
+**Android:** download `yushi-1.0.1-release.apk` from the [v1.0.1 Release](https://github.com/ymf-vet/DT-PT-XM/releases/tag/v1.0.1) page and sideload
+it ("install unknown apps" must be allowed). Since v1.0.1 the APK uses a dedicated release certificate; uninstall the v1.0.0 debug-signed build first.
 
 **Web:** `cd app && flutter pub get && flutter run -d chrome`, or build with
 `flutter build web` and serve `app/build/web` with any static server.
